@@ -77,6 +77,15 @@ Hand off `evaluator/<chain-id>/` privately to the assigned Domain Reviewer / mai
 - `geography` — Geography & Earth Sciences
 - *(Other natural sciences such as Earth, ocean, climate, or environmental science are welcome when independently verifiable.)*
 
+### Domain Review Board (6 Reviewers)
+Submissions across the scientific tracks are reviewed, independently replayed, and merged by our Domain Review Board:
+- **Pengbin Feng** (University of Southern California)
+- **Xinge Liu** (University of Toronto)
+- **Jingwei Shi** (The Hong Kong Polytechnic University)
+- **Jingwei Song** (Shanghai Jiao Tong University)
+- **Wanyi Chen** (Soochow University)
+- **Qingnan Ren** (Gradient)
+
 ---
 
 ## 5. Authorship & Contribution Tiers
