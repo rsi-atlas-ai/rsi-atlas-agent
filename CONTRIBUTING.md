@@ -66,25 +66,20 @@ Hand off `evaluator/<chain-id>/` privately to the assigned Domain Reviewer / mai
 
 ---
 
-## 4. Open Scientific Tracks (Target: ≥50 Tasks / Track)
+## 4. Open Scientific Tracks & Domain Review Board (8 Tracks · Policy v0.4)
 
-- `physics` — Physics
-- `chemistry` — Chemistry
-- `biology` — Biology
-- `medicine` — Medicine & Healthcare
-- `life-sciences` — Life Sciences
-- `mathematics` — Mathematics
-- `geography` — Geography & Earth Sciences
-- *(Other natural sciences such as Earth, ocean, climate, or environmental science are welcome when independently verifiable.)*
+| Track | Slug | Domain Reviewer | Affiliation |
+|---|---|---|---|
+| **Mathematics** | `mathematics` | **Pengbin Feng** | University of Southern California |
+| **Physics** | `physics` | **Xinge Liu** | University of Toronto |
+| **Chemistry** | `chemistry` | **Jingwei Shi** | The Hong Kong Polytechnic University |
+| **Medicine & Healthcare** | `medicine` | **Jingwei Song** | Shanghai Jiao Tong University |
+| **Biology** | `biology` | **Wanyi Chen** | Soochow University |
+| **Life Sciences** | `life-sciences` | **Wanyi Chen** | Soochow University |
+| **Geography** | `geography` | **Qingnan Ren** | Gradient |
+| **Other Natural Sciences** | `other-natural-sciences` | **Qingnan Ren** | Gradient |
 
-### Domain Review Board (6 Reviewers)
-Submissions across the scientific tracks are reviewed, independently replayed, and merged by our Domain Review Board:
-- **Pengbin Feng** (University of Southern California)
-- **Xinge Liu** (University of Toronto)
-- **Jingwei Shi** (The Hong Kong Polytechnic University)
-- **Jingwei Song** (Shanghai Jiao Tong University)
-- **Wanyi Chen** (Soochow University)
-- **Qingnan Ren** (Gradient)
+*(Earth, ocean, climate, environmental, and interdisciplinary chains are welcome under `other-natural-sciences` whenever independently verifiable.)*
 
 ---
 
