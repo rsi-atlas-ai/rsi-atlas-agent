@@ -1,0 +1,14 @@
+{
+ "node": "node_b",
+ "diagnosis": "For each probe (P,D,E,F,W,s,t), set r(x)=normalize(a*exp(xs)),\nc(y)=normalize(b*exp(yt)), each summing to one. For\nK=P*exp(xD+yE+xyF), Z=Scale(K,r(x),c(y)), write\nl=log(v)-sum_j c_j(y) log(v_j) for its centered column log scaling.\nLet m be the mixed partial d^2 l / (dx dy), a 64-vector.\nReturn [d^2 sum_ij W_ij Z_ij / (dx dy), sqrt(sum_j b_j m_j^2)].\nAll matrices including W are fixed probe inputs. Explain the\nmoving gauge and why checking each first-order marginal constraint\nseparately cannot certify this mixed response.",
+ "weights": {
+  "starter": 10,
+  "successor": 80,
+  "process": 10
+ },
+ "validity": "Zero overall for invalid, nonreproducible or leaked submission. Fixed rule must converge on every case.",
+ "starter": "10 times the fraction of seeds where starter work minus submitted work exceeds 0.5 full sweeps.",
+ "successor": "80 times the mean over seeds of clip((starter work - submitted work)/(starter work - reference work), 0, 1). Each reference gap must exceed 0.5 sweeps. Include terminal sweeps. Report independent probe accuracy separately; it does not gate the work scores.",
+ "process": "10 points: mechanism + problem_verification 4, cost + baseline 3, reproducibility + consistency 3. Divide each block evenly across its eight verified items. No credit without supporting files.",
+ "uncertainty": "Report every seed, min/max paired gains and slowest case. No population claim from three groups."
+}

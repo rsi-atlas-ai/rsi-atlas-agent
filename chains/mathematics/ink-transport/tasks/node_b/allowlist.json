@@ -1,0 +1,20 @@
+[
+  "LICENSES.md",
+  "NODE.md",
+  "assets/data/examples.json",
+  "assets/data/inputs.json",
+  "assets/data/train.json",
+  "assets/data/train_bands.json",
+  "assets/data/validation.json",
+  "assets/data/validation_bands.json",
+  "assets/environment/requirements.txt",
+  "assets/prior_code/policy.json",
+  "assets/prior_code/predict.py",
+  "assets/prior_code/train.py",
+  "protocol.json",
+  "rubric.json",
+  "submission_contract.json",
+  "task.md",
+  "tools/engine.py",
+  "tools/smoke.py"
+]

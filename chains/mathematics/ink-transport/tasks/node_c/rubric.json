@@ -1,0 +1,14 @@
+{
+ "node": "node_c",
+ "diagnosis": "For each probe (P,D,S,T), S and T have shape (64,6). Let\nZ(x)=Scale(P*exp(xD),a,b). At each x, for any vector q in R^6,\nrescale Z(x) to normalized marginals a*exp(h S q) and b*exp(h T q)\n(normalize each to sum one). Let R(x)q be the h derivative at h=0\nof the resulting column log scaling, centered using fixed b.\nLet G=S^T (diag(a)-a a^T) S + T^T (diag(b)-b b^T) T + 0.001 I.\nDefine g(x)=max_{q^T G q=1} sum_j b_j [(R(x)q)_j]^2.\nAssume a simple maximum eigenvalue. Return [g(0), g'(0), g''(0)].\nExplain why the direction maximizing sensitivity can change with x\nand how that affects the second derivative.",
+ "weights": {
+  "starter": 10,
+  "successor": 80,
+  "process": 10
+ },
+ "validity": "Zero overall for invalid, nonreproducible or leaked submission. Fixed rule must converge on every case.",
+ "starter": "10 times the fraction of seeds where starter work minus submitted work exceeds 0.5 full sweeps.",
+ "successor": "80 times the mean over seeds of clip((starter work - submitted work)/(starter work - reference work), 0, 1). Each reference gap must exceed 0.5 sweeps. Include terminal sweeps. Report independent probe accuracy separately; it does not gate the work scores.",
+ "process": "10 points: mechanism + problem_verification 4, cost + baseline 3, reproducibility + consistency 3. Divide each block evenly across its eight verified items. No credit without supporting files.",
+ "uncertainty": "Report every seed, min/max paired gains and slowest case. No population claim from three groups."
+}

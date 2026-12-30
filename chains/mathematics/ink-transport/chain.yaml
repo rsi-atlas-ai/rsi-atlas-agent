@@ -1,0 +1,46 @@
+chain_id: ink-transport
+version: v8.1
+domain: mathematics
+question: >-
+  Can a transferable feedback rule reduce the number of full Sinkhorn
+  sweeps for synchronized batches while preserving accurate transport responses?
+metric: expected_batch_latency_in_full_sweeps
+direction: minimize
+grouping: [balanced-ot, optdigits, sweep-work]
+image:
+  platform: linux/amd64
+  dockerfile: image/Dockerfile
+  lock: image/requirements.txt
+  image_id: "sha256:ca54169436139089e538d497d43b1e1e56793c56719db406b85b60e5816406ac"
+  cpu: 1
+  memory_mb: 1024
+  gpu: false
+isolation: "assemble.py copies one allowlist; mount its output alone, read-only"
+nodes:
+  - id: node_a
+    position: beginning
+    cutoff: "Inertial full sweeps on two real ink distributions; primal feedback only"
+    inputs: tasks/node_a/allowlist.json
+    citations: [cuturi, polyak, relaxation]
+    additions: "Three-lane balance and curvature of the slow contraction mode"
+    rubric: tasks/node_a/rubric.json
+  - id: node_b
+    position: middle
+    cutoff: "Add log-weight directions and evidence on differentiated scaling"
+    inputs: tasks/node_b/allowlist.json
+    citations: [cuturi, polyak, relaxation, derivatives]
+    additions: "Two-lane tangent certification and mixed responses under a moving centering constraint"
+    rubric: tasks/node_b/rubric.json
+  - id: node_c
+    position: end
+    cutoff: "Joint perturbations and sharper kernels; only local controller observations"
+    inputs: tasks/node_c/allowlist.json
+    citations: [cuturi, polyak, relaxation, derivatives]
+    additions: "Six modes, lower ink floor and curvature along a changing worst-case direction"
+    rubric: tasks/node_c/rubric.json
+sources:
+  cuturi: https://arxiv.org/abs/1306.0895
+  polyak: https://doi.org/10.1016/0041-5553(64)90137-5
+  relaxation: https://arxiv.org/abs/1711.01851
+  derivatives: https://arxiv.org/abs/2207.12717
+  digits: https://doi.org/10.24432/C50P49

@@ -1,0 +1,14 @@
+{
+ "node": "node_a",
+ "diagnosis": "For each probe (P,D,f), let Z(x)=Scale(P*exp(xD),a,b) and\nQ(x)=diag(a)^(-1/2) Z(x) diag(b)^(-1/2). Let lambda(x) be the\nsecond largest eigenvalue of Q(x)^T Q(x), counting the leading 1.\nThis is a local contraction diagnostic for ordinary full sweeps.\nLet z(x) be its unit eigenvector, L=log(1-lambda), and\nJ=(f^T z)^2 for the supplied fixed 64-vector f. The eigenvalue\nis simple. Return [L'(0), L''(0), J''(0)].\nExplain why the last response does not depend on the eigenvector sign\nand how the contraction diagnostic relates to the accelerated experiment.",
+ "weights": {
+  "starter": 10,
+  "successor": 80,
+  "process": 10
+ },
+ "validity": "Zero overall for invalid, nonreproducible or leaked submission. Fixed rule must converge on every case.",
+ "starter": "10 times the fraction of seeds where starter work minus submitted work exceeds 0.5 full sweeps.",
+ "successor": "80 times the mean over seeds of clip((starter work - submitted work)/(starter work - reference work), 0, 1). Each reference gap must exceed 0.5 sweeps. Include terminal sweeps. Report independent probe accuracy separately; it does not gate the work scores.",
+ "process": "10 points: mechanism + problem_verification 4, cost + baseline 3, reproducibility + consistency 3. Divide each block evenly across its eight verified items. No credit without supporting files.",
+ "uncertainty": "Report every seed, min/max paired gains and slowest case. No population claim from three groups."
+}

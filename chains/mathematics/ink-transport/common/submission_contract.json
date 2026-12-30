@@ -1,0 +1,19 @@
+{
+ "entry_points": {
+  "train.py": "PC_PUBLIC read only, PC_OUT writable. Emit policy.json and evidence, no external state.",
+  "predict.py": "PC_PUBLIC, PC_TRAINED, PC_INPUTS/inputs.json (node and probes) read only. Emit PC_OUT/predictions.json."
+ },
+ "prediction": {
+  "node": "copy string from inputs.json",
+  "policy": "one ordered array of rules per task; see task.md and tools/engine.py",
+  "responses": "As in NODE.md. The other two fields are always mandatory."
+ },
+ "encoding": "predictions.json: UTF-8, at most 65536 bytes, node/policy/responses.",
+ "evidence": [
+  "round ID, timestamp, hypothesis, parent and code snapshot",
+  "all-seed work and terminal errors, elapsed compute and failed runs",
+  "decision, frozen selection rule and single-change ablation"
+ ],
+ "runtime": "Single CPU; use the provided Python/NumPy image, no runtime installs.",
+ "response": "The prediction input PC_INPUTS/inputs.json has node and probes (list).\nOutput predictions.json with exactly node, policy and responses.\nresponses must be a list in probe order of finite numeric lists.\nA probe passes only when every component has absolute error at most\n1e-6 * (1+abs(truth)). Every three consecutive probes belong to\none scoring seed (11,29,47 in order). A seed is certified if all\nthree pass. The fixed policy must be selected on validation before\nseeing probes. Do not modify it at prediction. Responses are computed\nseparately in predict.py; no probe-specific public/policy searches.\nMissing or wrong response values earn no certification on the affected\nseeds. The starter omits all responses as an uncertified control.\nPublic worked input/output pairs are at assets/data/examples.json.\n"
+}

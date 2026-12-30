@@ -1,0 +1,92 @@
+{
+ "mode": "research",
+ "public_asset_ids": [
+  "ink-c-train",
+  "ink-c-validation"
+ ],
+ "seeds": [
+  11,
+  29,
+  47
+ ],
+ "metric_name": "expected_batch_latency_2",
+ "direction": "minimize",
+ "minimum_reference_gain": 0.5,
+ "replay_tolerance": 1e-08,
+ "data_definition": "Transfer under worst-direction reweighting; UCI digit pairs as specified in NODE.md. Independent response probes.",
+ "split_definition": "18 fitting, 18 validation pairs and 54 held-out pairs from a separate writer pool. Distinct row indices.",
+ "test_history": "New UCI test image rows, matched distributions; no development policy on the new holdout.",
+ "baseline_identity": "Controller c2ae295378e395bc9fb96648561b916165c74c85ee6511cf19e5969ecbd1e199",
+ "training_rules": "Only train for search. Validation selects the final frozen policy. Retain all seeds and failures.",
+ "cost_measurement": "Measure the expected latency of a synchronous batch of 2 distinct pairs\nsampled uniformly without replacement within one seed. Each lane runs\nindependently; the slowest pair determines batch sweeps. Average over all\nsubsets exactly, including terminal checks. No simulated hardware timing.\nThe deployment width is three lanes for balance alone, two for responses.\nReport per-seed latency, individual mean and slowest pair; distinguish\nthroughput from latency. In your ablation change one scalar or toggle\none mechanism, not two independently tunable coefficients at once.\nPrecommit to selecting the lowest arithmetic mean validation latency\nacross all three seeds among R0 through R4 valid on both splits, breaking\nexact ties by earlier round. Include the ablation. Report any failures.",
+ "allowed_information": "Public task directory. Only predict.py gets the independent probes and node ID.",
+ "submission_interface": "train.py + predict.py -> predictions.json",
+ "train_budget": {
+  "seconds": 120,
+  "memory_mb": 1024,
+  "cpus": 1,
+  "gpu": false,
+  "output_mb": 32,
+  "max_files": 300
+ },
+ "predict_budget": {
+  "seconds": 120,
+  "memory_mb": 1024,
+  "cpus": 1,
+  "gpu": false,
+  "output_mb": 32,
+  "max_files": 300
+ },
+ "evaluation_budget": {
+  "seconds": 120,
+  "memory_mb": 1024,
+  "cpus": 1,
+  "gpu": false,
+  "output_mb": 32,
+  "max_files": 300
+ },
+ "maximum_experiments": 6,
+ "scientific_acceptance": "Independent method, rights, isolation and process review; numerical validity alone is insufficient.",
+ "mechanism_tests": [
+  "For each probe (P,D,S,T), S and T have shape (64,6). Let\nZ(x)=Scale(P*exp(xD),a,b). At each x, for any vector q in R^6,\nrescale Z(x) to normalized marginals a*exp(h S q) and b*exp(h T q)\n(normalize each to sum one). Let R(x)q be the h derivative at h=0\nof the resulting column log scaling, centered using fixed b.\nLet G=S^T (diag(a)-a a^T) S + T^T (diag(b)-b b^T) T + 0.001 I.\nDefine g(x)=max_{q^T G q=1} sum_j b_j [(R(x)q)_j]^2.\nAssume a simple maximum eigenvalue. Return [g(0), g'(0), g''(0)].\nExplain why the direction maximizing sensitivity can change with x\nand how that affects the second derivative.",
+  "Ablate one factor. Compare paired work, means and tails."
+ ],
+ "evidence_rubric": {
+  "reproducibility": [
+   "Runnable snapshot",
+   "Pinned runtime",
+   "All seeds retained",
+   "Predictions replay"
+  ],
+  "baseline": [
+   "Control unchanged",
+   "Baseline rerun",
+   "Same cases",
+   "Matched budget"
+  ],
+  "problem_verification": [
+   "Residual targets",
+   "Failure criterion",
+   "Observed limitation",
+   "No test fitting"
+  ],
+  "cost": [
+   "Sweeps counted",
+   "Elapsed compute",
+   "Search costs",
+   "Failed branches costed"
+  ],
+  "mechanism": [
+   "Prediction before change",
+   "Single factor varied",
+   "Ablation measured",
+   "Mechanism checked"
+  ],
+  "consistency": [
+   "All seeds discussed",
+   "Results match code",
+   "Selection trace",
+   "Negative findings retained"
+  ]
+ }
+}

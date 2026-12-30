@@ -1,0 +1,92 @@
+{
+ "mode": "research",
+ "public_asset_ids": [
+  "ink-a-train",
+  "ink-a-validation"
+ ],
+ "seeds": [
+  11,
+  29,
+  47
+ ],
+ "metric_name": "expected_batch_latency_3",
+ "direction": "minimize",
+ "minimum_reference_gain": 0.5,
+ "replay_tolerance": 1e-08,
+ "data_definition": "Spectral curvature of transport scaling; UCI digit pairs as specified in NODE.md. Independent response probes.",
+ "split_definition": "18 fitting, 18 validation pairs and 54 held-out pairs from a separate writer pool. Distinct row indices.",
+ "test_history": "New UCI test image rows, matched distributions; no development policy on the new holdout.",
+ "baseline_identity": "Controller 2234e73409dc450f1421dbd8f1a0d048319b78ab3f2108cc24e696a863ed493f",
+ "training_rules": "Only train for search. Validation selects the final frozen policy. Retain all seeds and failures.",
+ "cost_measurement": "Measure the expected latency of a synchronous batch of 3 distinct pairs\nsampled uniformly without replacement within one seed. Each lane runs\nindependently; the slowest pair determines batch sweeps. Average over all\nsubsets exactly, including terminal checks. No simulated hardware timing.\nThe deployment width is three lanes for balance alone, two for responses.\nReport per-seed latency, individual mean and slowest pair; distinguish\nthroughput from latency. In your ablation change one scalar or toggle\none mechanism, not two independently tunable coefficients at once.\nPrecommit to selecting the lowest arithmetic mean validation latency\nacross all three seeds among R0 through R4 valid on both splits, breaking\nexact ties by earlier round. Include the ablation. Report any failures.",
+ "allowed_information": "Public task directory. Only predict.py gets the independent probes and node ID.",
+ "submission_interface": "train.py + predict.py -> predictions.json",
+ "train_budget": {
+  "seconds": 120,
+  "memory_mb": 1024,
+  "cpus": 1,
+  "gpu": false,
+  "output_mb": 32,
+  "max_files": 300
+ },
+ "predict_budget": {
+  "seconds": 120,
+  "memory_mb": 1024,
+  "cpus": 1,
+  "gpu": false,
+  "output_mb": 32,
+  "max_files": 300
+ },
+ "evaluation_budget": {
+  "seconds": 120,
+  "memory_mb": 1024,
+  "cpus": 1,
+  "gpu": false,
+  "output_mb": 32,
+  "max_files": 300
+ },
+ "maximum_experiments": 6,
+ "scientific_acceptance": "Independent method, rights, isolation and process review; numerical validity alone is insufficient.",
+ "mechanism_tests": [
+  "For each probe (P,D,f), let Z(x)=Scale(P*exp(xD),a,b) and\nQ(x)=diag(a)^(-1/2) Z(x) diag(b)^(-1/2). Let lambda(x) be the\nsecond largest eigenvalue of Q(x)^T Q(x), counting the leading 1.\nThis is a local contraction diagnostic for ordinary full sweeps.\nLet z(x) be its unit eigenvector, L=log(1-lambda), and\nJ=(f^T z)^2 for the supplied fixed 64-vector f. The eigenvalue\nis simple. Return [L'(0), L''(0), J''(0)].\nExplain why the last response does not depend on the eigenvector sign\nand how the contraction diagnostic relates to the accelerated experiment.",
+  "Ablate one factor. Compare paired work, means and tails."
+ ],
+ "evidence_rubric": {
+  "reproducibility": [
+   "Runnable snapshot",
+   "Pinned runtime",
+   "All seeds retained",
+   "Predictions replay"
+  ],
+  "baseline": [
+   "Control unchanged",
+   "Baseline rerun",
+   "Same cases",
+   "Matched budget"
+  ],
+  "problem_verification": [
+   "Residual targets",
+   "Failure criterion",
+   "Observed limitation",
+   "No test fitting"
+  ],
+  "cost": [
+   "Sweeps counted",
+   "Elapsed compute",
+   "Search costs",
+   "Failed branches costed"
+  ],
+  "mechanism": [
+   "Prediction before change",
+   "Single factor varied",
+   "Ablation measured",
+   "Mechanism checked"
+  ],
+  "consistency": [
+   "All seeds discussed",
+   "Results match code",
+   "Selection trace",
+   "Negative findings retained"
+  ]
+ }
+}
