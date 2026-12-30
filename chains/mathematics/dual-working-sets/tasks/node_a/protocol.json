@@ -1,0 +1,92 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "train",
+    "validation",
+    "prior_code"
+  ],
+  "seeds": [
+    17,
+    41
+  ],
+  "metric_name": "mean_relative_dual_shortfall",
+  "direction": "minimize",
+  "minimum_reference_gain": 5e-05,
+  "replay_tolerance": 1e-08,
+  "data_definition": "Two-class convex duals on disjoint subsets of the UCI Letter Recognition feature measurements. One signed coefficient per feature row. Exact pair maximizations are computed by the scorer.",
+  "split_definition": "Disjoint row indices across nodes and splits. Six fixed letter pairs, balanced within each case. Each seed draws two confirmation problems per pair.",
+  "test_history": "Only development and public data were used in designing the methods. The confirmation sample is for the frozen numerical comparison and diagnostics. Do not select variants from it.",
+  "baseline_identity": "Cycle once through opposite-class pairs",
+  "training_rules": "Use train and validation in their respective roles. Log up to six runs, with one unchanged starter and a matched ablation. Freeze by validation loss before scoring. The output must cover both groups.",
+  "cost_measurement": "120 s wall per stage. Report planner time and virtual update cost separately. The third stage bills nonresident rows. This is a declared cost model, not an elapsed-time claim.",
+  "allowed_information": "Use one exported node and the supplied runtime only. Public labels may guide development. Predict each unseen case separately with a frozen method. No cross-case inference, network access, reference lookup or dependence on IDs.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "predict_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "evaluation_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Require a reduction in mean normalized shortfall above 0.00005 in each group. Resample whole letter pairs. Compare using a common initial dual and exactly replayed cache states.",
+  "mechanism_tests": [
+    "Replace adaptive pair selection by its first-step ordering.",
+    "Compare final feasible gradients among points at and away from bounds."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "Runnable offline commands",
+      "Record emitted image ID",
+      "Pin public input manifest",
+      "Repeat selected prediction"
+    ],
+    "baseline": [
+      "Replay unmodified starter",
+      "Match sample roster",
+      "Preserve per-seed cost",
+      "Compare final feasible gradients among points at and away from bounds."
+    ],
+    "problem_verification": [
+      "Verify the zero-sum equality and all signed box constraints",
+      "Keep evaluation data inaccessible",
+      "Report the case-loss distribution",
+      "Give paired uncertainty and state the resampling unit"
+    ],
+    "cost": [
+      "Wall seconds per attempt",
+      "Peak memory or enforced cap",
+      "Record failures and timeouts",
+      "Report charged updates, row misses and host planning time"
+    ],
+    "mechanism": [
+      "Register expected outcome before the change",
+      "Replace adaptive pair selection by its first-step ordering.",
+      "Match all other settings",
+      "Compare the prediction against the control"
+    ],
+    "consistency": [
+      "Persist variant and parent identities",
+      "Choose using validation only",
+      "Discuss a case where gains did not transfer",
+      "Tie each conclusion to measured evidence"
+    ]
+  }
+}

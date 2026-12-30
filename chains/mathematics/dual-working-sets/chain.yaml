@@ -1,0 +1,40 @@
+id: dual-working-sets
+question: How should a kernel SVM select its next two coordinates when curvature, box constraints and a limited
+  kernel-row cache compete?
+domain: mathematics
+version: candidate-v1
+metric: mean_relative_dual_shortfall
+direction: minimize
+seeds:
+- 17
+- 41
+platform: linux/amd64
+verified_image_id: sha256:6b51c76f661d28450acc4299ffdd903ad216297fa5bd1dc16e9fd28e3647c5a0
+manifest_digest: sha256:47f783dd7ea603fd5b0f507265e7a550354457cf0788385a02020e568142ee60
+distribution: Disjoint row indices across nodes and splits. Six fixed letter pairs, balanced within each case. Each
+  seed draws two confirmation problems per pair.
+nodes:
+- id: node_a
+  position: beginning
+  starter: Cycle once through opposite-class pairs
+  change: A regularized radial kernel and a common box bound. Sixteen updates.
+  cutoff: A cyclic schedule and first principles of the SVM dual.
+  sources:
+  - https://doi.org/10.24432/C5ZP40
+  - https://www.csie.ntu.edu.tw/~cjlin/papers/libsvm.pdf
+- id: node_b
+  position: middle
+  starter: Most-violating feasible gradient pair
+  change: Radial plus quadratic kernel, unequal penalties and 24 steps.
+  cutoff: The first stage's gradient-based policy and exact line maximization.
+  sources:
+  - https://www.csie.ntu.edu.tw/~cjlin/papers/libsvm.pdf
+  - https://www.csie.ntu.edu.tw/~cjlin/papers/quadworkset.pdf
+- id: node_c
+  position: end
+  starter: Largest exact feasible one-step gain
+  change: Four slots for kernel rows and 88 work units replace the fixed update count.
+  cutoff: Second-order policy, row billing and the cache transition law.
+  sources:
+  - https://www.csie.ntu.edu.tw/~cjlin/papers/quadworkset.pdf
+  - https://www.csie.ntu.edu.tw/~cjlin/papers/libsvm.pdf
