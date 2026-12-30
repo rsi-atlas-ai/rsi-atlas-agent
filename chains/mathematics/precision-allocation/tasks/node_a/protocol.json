@@ -1,0 +1,92 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "train",
+    "validation",
+    "prior_code"
+  ],
+  "seeds": [
+    17,
+    41
+  ],
+  "metric_name": "row_batch_rmse_millikelvin",
+  "direction": "minimize",
+  "minimum_reference_gain": 0.05,
+  "replay_tolerance": 1e-08,
+  "data_definition": "Batches of 24 weighted averages built from measured material descriptors and critical temperatures. A policy gets aggregate row statistics and low-precision probes, not the underlying arrays.",
+  "split_definition": "Source descriptors deduplicated and partitioned into disjoint pools. Each pool supplies 264 supports and 96 queries. Four different batches per pool, split over two seeds. Parent pools are shared only within a node and split.",
+  "test_history": "Only development and public data were used in designing the methods. The confirmation sample is for the frozen numerical comparison and diagnostics. Do not select variants from it.",
+  "baseline_identity": "Give the twelve tree slots to the longest rows",
+  "training_rules": "Use train and validation in their respective roles. Log up to six runs, with one unchanged starter and a matched ablation. Freeze by validation loss before scoring. The output must cover both groups.",
+  "cost_measurement": "120 s wall per stage, including planning. Tree and promotion allowances are logical resource caps. Separately count probe passes, actual promotions and backend cost.",
+  "allowed_information": "Use one exported node and the supplied runtime only. Public labels may guide development. Predict each unseen case separately with a frozen method. No cross-case inference, network access, reference lookup or dependence on IDs.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "predict_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "evaluation_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Require a reduction over 0.05 mK on both groups within the exact declared budgets. Report the largest row error and sensitivity to pilot overhead.",
+  "mechanism_tests": [
+    "Replace order sensitivity by length alone at equal tree count.",
+    "Report the error distribution for odd and even widths."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "Runnable offline commands",
+      "Record emitted image ID",
+      "Pin public input manifest",
+      "Repeat selected prediction"
+    ],
+    "baseline": [
+      "Replay unmodified starter",
+      "Match sample roster",
+      "Preserve per-seed cost",
+      "Report the error distribution for odd and even widths."
+    ],
+    "problem_verification": [
+      "Verify the rounding order and treatment of odd tails",
+      "Keep evaluation data inaccessible",
+      "Report the case-loss distribution",
+      "Give paired uncertainty and state the resampling unit"
+    ],
+    "cost": [
+      "Wall seconds per attempt",
+      "Peak memory or enforced cap",
+      "Record failures and timeouts",
+      "Count diagnostics separately from the policy's precision credits"
+    ],
+    "mechanism": [
+      "Register expected outcome before the change",
+      "Replace order sensitivity by length alone at equal tree count.",
+      "Match all other settings",
+      "Compare the prediction against the control"
+    ],
+    "consistency": [
+      "Persist variant and parent identities",
+      "Choose using validation only",
+      "Discuss a case where gains did not transfer",
+      "Tie each conclusion to measured evidence"
+    ]
+  }
+}
