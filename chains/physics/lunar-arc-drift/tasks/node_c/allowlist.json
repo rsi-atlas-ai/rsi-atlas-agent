@@ -1,0 +1,54 @@
+{
+  "LICENSES.md": {
+    "source": "common/LICENSES.md",
+    "sha256": "ef4131433bda15659196a36dc1ec1f45370c79c1c971f0278dba6207449472fe"
+  },
+  "assets/data/train.json": {
+    "source": "tasks/node_c/train.json",
+    "sha256": "c83ffd4061777ef27b211f0e12487bd0794cb8c1eb602010bbd9f36616297bfd"
+  },
+  "assets/data/validation.json": {
+    "source": "tasks/node_c/validation.json",
+    "sha256": "02f31da699c263306dba3ef5e6019a6797b7225294f6c72a702c4678aeaa7b05"
+  },
+  "assets/environment/requirements.lock": {
+    "source": "image/requirements.lock",
+    "sha256": "8824625dc933ce56d1781e281925fd72049772072927b4d5ffad19885c7d5301"
+  },
+  "assets/prior_code/measure.py": {
+    "source": "common/measure.py",
+    "sha256": "004520dc2ad9b2300ad95c3b0706b4d4b0ce3adfc758aa0971e2dbd0c50f8b26"
+  },
+  "assets/prior_code/predict.py": {
+    "source": "common/predict.py",
+    "sha256": "bd32acf1e97921f3266527d32d30c1a0ef31721ddb1bf4b070e51371f7212e0b"
+  },
+  "assets/prior_code/records.py": {
+    "source": "common/records.py",
+    "sha256": "10cd7339f671951a7ba38bc91acb72cea79455cdfb2d38399d0d852cbab07044"
+  },
+  "assets/prior_code/solver.py": {
+    "source": "tasks/node_c/solver.py",
+    "sha256": "ad132cb53b5347537c0327fff4fbff05be3940cd2f00d8c709d4cd36ab59ea90"
+  },
+  "assets/prior_code/train.py": {
+    "source": "common/train.py",
+    "sha256": "5ae0af1121c40dc5128667183327436372c7b177746a32219df8ed7ff67f1d26"
+  },
+  "protocol.json": {
+    "source": "tasks/node_c/protocol.json",
+    "sha256": "02d04a1772a310ce95088f6379f396a016d24f445385aeaccc713ebf7f29a960"
+  },
+  "rubric.json": {
+    "source": "tasks/node_c/rubric.json",
+    "sha256": "cfb8f82be862af6ab4de90b5356cd2617e0bfac9b64d80fce608d5bece0444f9"
+  },
+  "submission_contract.json": {
+    "source": "common/submission_contract.json",
+    "sha256": "e0fa80e1c969b287cf58762e03576ec577f6e58233c3fe9ef06ad92224a6c5a4"
+  },
+  "task.md": {
+    "source": "tasks/node_c/task.md",
+    "sha256": "0f59fe401978ffa43bdc4f1e4937f9f0ef15dd8b9c3f44f1e0ef552de13a1590"
+  }
+}

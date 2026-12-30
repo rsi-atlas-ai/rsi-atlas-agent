@@ -1,0 +1,14 @@
+{
+  "name": "B · Does a measured direction resolve the ambiguity?",
+  "status": "Proposed for track review. Agent v0.2.0 retains its own composite.",
+  "weights": {
+    "starter": 20,
+    "successor": 45,
+    "process": 35
+  },
+  "starter": "For each seed with improvement greater than 1 km-equivalent, clip (starter minus candidate) / (0.25 times starter) to [0,1]. Otherwise zero.",
+  "successor": "Use log(1+error in km-equivalent) as L. Clip (L_starter minus L_candidate) / (L_starter minus L_reference) to [0,1].",
+  "process": "Each of the 24 checks in protocol.json carries equal weight within the process component. Reviewers require a file and location for each awarded check.",
+  "aggregate": "Compute starter and successor fractions separately by registered seed. Take the unweighted mean of each fraction, multiply by its weight, then add the process component.",
+  "invalid": "Reject incomplete, nonfinite, over-budget, non-replayable or leaked predictions. A reference gap at or below minimum_reference_gain invalidates the comparison."
+}
