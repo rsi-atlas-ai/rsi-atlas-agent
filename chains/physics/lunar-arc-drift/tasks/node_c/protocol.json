@@ -1,0 +1,92 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "train",
+    "validation",
+    "prior_code"
+  ],
+  "seeds": [
+    17,
+    41
+  ],
+  "metric_name": "mean_arc_state_error_km_equivalent",
+  "direction": "minimize",
+  "minimum_reference_gain": 1.0,
+  "replay_tolerance": 1e-08,
+  "data_definition": "Earth-relative Moon positions in km and velocities in km/s, in a fixed orthogonal frame per arc. TDB days. Independent reference states from Horizons DE441.",
+  "split_definition": "Disjoint time windows across nodes and splits. Each seed indexes separate years. Public fit and validation precede the internal evaluation interval. Epochs and the original frame are withheld.",
+  "test_history": "Early solver comparisons used nonoverlapping development years. New confirmation windows are for one fixed comparison. Reserve years are excluded.",
+  "baseline_identity": "Differential solar acceleration from a uniformly turning vector",
+  "training_rules": "Fit on labeled train arcs only. Compare up to six variants on validation including a control. Freeze one estimator before seeing unlabeled cases.",
+  "cost_measurement": "120 s wall time per job for both seeds together. Record force evaluations, steps and failures. Identical offline limits for both methods.",
+  "allowed_information": "Use one exported node and the supplied runtime only. Public labels may guide development. Predict each unseen case separately with a frozen method. No cross-case inference, network access, reference lookup or dependence on IDs.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "predict_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "evaluation_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Require a reduction above 1 km-equivalent on each seed with matched arcs and no lookup. Report signed paired differences and uncertainty blocked by year. Check frame and step-size sensitivity.",
+  "mechanism_tests": [
+    "Suppress information from solar velocity while holding the stepper and all other initial evidence fixed.",
+    "Compare last-horizon along-track and radial residuals after halving the integration step."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "Runnable offline commands",
+      "Record emitted image ID",
+      "Pin public input manifest",
+      "Repeat selected prediction"
+    ],
+    "baseline": [
+      "Replay unmodified starter",
+      "Match sample roster",
+      "Preserve per-seed cost",
+      "Compare last-horizon along-track and radial residuals after halving the integration step."
+    ],
+    "problem_verification": [
+      "Verify velocity and position units and frame equivariance",
+      "Keep evaluation data inaccessible",
+      "Report the case-loss distribution",
+      "Give paired uncertainty and state the resampling unit"
+    ],
+    "cost": [
+      "Wall seconds per attempt",
+      "Peak memory or enforced cap",
+      "Record failures and timeouts",
+      "Count derivative calls per forecast"
+    ],
+    "mechanism": [
+      "Register expected outcome before the change",
+      "Suppress information from solar velocity while holding the stepper and all other initial evidence fixed.",
+      "Match all other settings",
+      "Compare the prediction against the control"
+    ],
+    "consistency": [
+      "Persist variant and parent identities",
+      "Choose using validation only",
+      "Discuss a case where gains did not transfer",
+      "Tie each conclusion to measured evidence"
+    ]
+  }
+}

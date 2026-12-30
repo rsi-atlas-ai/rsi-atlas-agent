@@ -1,0 +1,43 @@
+id: lunar-arc-drift
+question: How much of a lunar trajectory error comes from an inadequate model of the perturbation rather than integration
+  error?
+domain: physics
+version: candidate-v1
+metric: mean_arc_state_error_km_equivalent
+direction: minimize
+seeds:
+- 17
+- 41
+platform: linux/amd64
+verified_image_id: sha256:6b51c76f661d28450acc4299ffdd903ad216297fa5bd1dc16e9fd28e3647c5a0
+manifest_digest: sha256:47f783dd7ea603fd5b0f507265e7a550354457cf0788385a02020e568142ee60
+distribution: Disjoint time windows across nodes and splits. Each seed indexes separate years. Public fit and validation
+  precede the internal evaluation interval. Epochs and the original frame are withheld.
+nodes:
+- id: node_a
+  position: beginning
+  starter: Apply yesterday's residual acceleration as a constant
+  change: Only the last two relative states are disclosed. Forecast through day 3.
+  cutoff: Geocentric two-body equation and empirical residual only.
+  sources:
+  - https://doi.org/10.3847/1538-3881/abd414
+  - https://ssd.jpl.nasa.gov/horizons/manual.html
+  - https://ssd.jpl.nasa.gov/astro_par.html
+- id: node_b
+  position: middle
+  starter: A stationary trace-free tidal tensor inferred from consecutive states
+  change: Supply the initial geocentric Sun vector and ecliptic pole. Extend the forecast to day 14.
+  cutoff: The short-arc tensor is available. Solar velocity is withheld.
+  sources:
+  - https://farside.ph.utexas.edu/teaching/celestial/Celestialhtml/node100.html
+  - https://ssd.jpl.nasa.gov/astro_par.html
+  - https://doi.org/10.3847/1538-3881/abd414
+- id: node_c
+  position: end
+  starter: Differential solar acceleration from a uniformly turning vector
+  change: Disclose instantaneous solar velocity. Forecast joint state through day 84.
+  cutoff: The circular approximation is available. No future measurements.
+  sources:
+  - https://farside.ph.utexas.edu/teaching/celestial/Celestialhtml/node101.html
+  - https://farside.ph.utexas.edu/teaching/celestial/Celestialhtml/node102.html
+  - https://doi.org/10.3847/1538-3881/abd414
