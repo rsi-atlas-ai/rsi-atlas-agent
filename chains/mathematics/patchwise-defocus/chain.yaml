@@ -1,0 +1,40 @@
+id: patchwise-defocus
+question: When is an inverse filter still useful after measurements disappear and the point-spread function varies
+  across the field?
+domain: mathematics
+version: candidate-v1
+metric: mean_patch_rmse_u8
+direction: minimize
+seeds:
+- 17
+- 41
+platform: linux/amd64
+verified_image_id: sha256:6b51c76f661d28450acc4299ffdd903ad216297fa5bd1dc16e9fd28e3647c5a0
+manifest_digest: sha256:47f783dd7ea603fd5b0f507265e7a550354457cf0788385a02020e568142ee60
+distribution: Separate public, development and internal confirmation source images. Different nodes and seeds use
+  nonoverlapping crops. Noise, masks and blur parameters are independent of pixel values.
+nodes:
+- id: node_a
+  position: beginning
+  starter: Constant-ratio inverse filter with DC normalization
+  change: Full data and stationary blur at known noise level.
+  cutoff: One supplied PSF width. Fixed scalar stabilization.
+  sources:
+  - https://www.imm.dtu.dk/~pcha/HNO/chap1.pdf
+  - https://scikit-image.org/docs/stable/api/skimage.data.html
+- id: node_b
+  position: middle
+  starter: Row interpolation followed by a gradient-regularized Fourier filter
+  change: Point defects, missing columns and rectangular detector islands remove samples.
+  cutoff: Stationary blur and the binary observation mask. No spatial calibration.
+  sources:
+  - https://www.imm.dtu.dk/~pcha/HNO/chap1.pdf
+  - https://doi.org/10.5201/ipol.2012.g-tvd
+- id: node_c
+  position: end
+  starter: Masked least squares with a single average Gaussian and a quadratic gradient penalty
+  change: A known calibration map blends two different blurred images before noise and masking.
+  cutoff: Two PSF widths and their map are now supplied. The comparison method remains sealed.
+  sources:
+  - https://www.imm.dtu.dk/~pcha/HNO/chap1.pdf
+  - https://doi.org/10.5201/ipol.2012.g-tvd
