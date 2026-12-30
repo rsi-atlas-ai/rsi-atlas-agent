@@ -1,0 +1,40 @@
+id: bay-gauge-outages
+question: When does local tidal fitting stop being enough to recover a missing segment of the Alameda gauge record?
+domain: geography
+version: candidate-v1
+metric: mean_outage_rmse_mm
+direction: minimize
+seeds:
+- 17
+- 41
+platform: linux/amd64
+verified_image_id: sha256:6b51c76f661d28450acc4299ffdd903ad216297fa5bd1dc16e9fd28e3647c5a0
+manifest_digest: sha256:47f783dd7ea603fd5b0f507265e7a550354457cf0788385a02020e568142ee60
+distribution: Separate 38-day records from disjoint periods. Public fit and validation precede the local confirmation
+  period. The two seed groups contain different years.
+nodes:
+- id: node_a
+  position: beginning
+  starter: M2 and K1 plus an intercept by least squares
+  change: A 12-hour gap in an otherwise complete record
+  cutoff: Alameda series only. Two constituent frequencies supplied.
+  sources:
+  - https://tidesandcurrents.noaa.gov/stationhome.html?id=9414750
+  - https://tidesandcurrents.noaa.gov/publications/Tidal_Analysis_and_Predictions.pdf
+- id: node_b
+  position: middle
+  starter: Four constituents with residual means over 25 hours on either side
+  change: The contiguous gap grows to 72 hours and spans several tidal cycles.
+  cutoff: One station. Four-constituent A comparator and its edge correction.
+  sources:
+  - https://tidesandcurrents.noaa.gov/publications/Tidal_Analysis_and_Predictions.pdf
+  - https://www.po.gso.uri.edu/~codiga/utide/2011Codiga-UTide-Report.pdf
+- id: node_c
+  position: end
+  starter: Ten-constituent regression with a short local residual bridge
+  change: A week is missing. Simultaneous water levels at San Francisco are now available.
+  cutoff: Complete adjacent gauge and the longer single-station baseline. No held-out target heights.
+  sources:
+  - https://tidesandcurrents.noaa.gov/stationhome.html?id=9414750
+  - https://tidesandcurrents.noaa.gov/stationhome.html?id=9414290
+  - https://www.po.gso.uri.edu/~codiga/utide/2011Codiga-UTide-Report.pdf

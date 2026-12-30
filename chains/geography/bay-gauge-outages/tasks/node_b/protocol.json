@@ -1,0 +1,92 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "train",
+    "validation",
+    "prior_code"
+  ],
+  "seeds": [
+    17,
+    41
+  ],
+  "metric_name": "mean_outage_rmse_mm",
+  "direction": "minimize",
+  "minimum_reference_gain": 1.0,
+  "replay_tolerance": 1e-08,
+  "data_definition": "NOAA hourly heights at station 9414750. Metres relative to local mean sea level, regular GMT hours. Consecutive observations have been removed from the target gauge.",
+  "split_definition": "Separate 38-day records from disjoint periods. Public fit and validation precede the local confirmation period. The two seed groups contain different years.",
+  "test_history": "Development excluded all confirmation years. Separate years remain unused. No tuning on evaluation labels.",
+  "baseline_identity": "Four constituents with residual means over 25 hours on either side",
+  "training_rules": "Fit on train only, select by mean validation outage RMSE. Treat each record as an independent retrospective reconstruction. No archive access.",
+  "cost_measurement": "120 s CPU job budget per stage including all cases. Report count of fitted components and runtime per outage alongside both seed scores.",
+  "allowed_information": "Use one exported node and the supplied runtime only. Public labels may guide development. Predict each unseen case separately with a frozen method. No cross-case inference, network access, reference lookup or dependence on IDs.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "predict_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "evaluation_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Require more than 1 mm improvement on each seed. Report paired uncertainty blocked by calendar year in the review analysis. Also report the largest error near an extremum and case regressions.",
+  "mechanism_tests": [
+    "Hold the residual bridge fixed and change only the harmonic basis.",
+    "Report conditioning and maximum level error on the 72-hour gap."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "Runnable offline commands",
+      "Record emitted image ID",
+      "Pin public input manifest",
+      "Repeat selected prediction"
+    ],
+    "baseline": [
+      "Replay unmodified starter",
+      "Match sample roster",
+      "Preserve per-seed cost",
+      "Report conditioning and maximum level error on the 72-hour gap."
+    ],
+    "problem_verification": [
+      "Verify hour order, local vertical datum and units",
+      "Keep evaluation data inaccessible",
+      "Report the case-loss distribution",
+      "Give paired uncertainty and state the resampling unit"
+    ],
+    "cost": [
+      "Wall seconds per attempt",
+      "Peak memory or enforced cap",
+      "Record failures and timeouts",
+      "Count refits and candidate frequency sets"
+    ],
+    "mechanism": [
+      "Register expected outcome before the change",
+      "Hold the residual bridge fixed and change only the harmonic basis.",
+      "Match all other settings",
+      "Compare the prediction against the control"
+    ],
+    "consistency": [
+      "Persist variant and parent identities",
+      "Choose using validation only",
+      "Discuss a case where gains did not transfer",
+      "Tie each conclusion to measured evidence"
+    ]
+  }
+}
