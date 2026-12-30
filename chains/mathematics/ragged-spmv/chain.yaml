@@ -1,0 +1,40 @@
+id: ragged-spmv
+question: How should sparse matrix-vector kernels balance padding against gathered vector reads when layout and
+  dimensions change?
+domain: mathematics
+version: candidate-v1
+metric: padded_and_gather_work_per_nonzero
+direction: minimize
+seeds:
+- 17
+- 41
+platform: linux/amd64
+verified_image_id: sha256:6b51c76f661d28450acc4299ffdd903ad216297fa5bd1dc16e9fd28e3647c5a0
+manifest_digest: sha256:47f783dd7ea603fd5b0f507265e7a550354457cf0788385a02020e568142ee60
+distribution: Disjoint parent matrices across nodes, public and confirmation phases. Four extractions per parent
+  across two groups. Submatrices of one parent can overlap.
+nodes:
+- id: node_a
+  position: beginning
+  starter: Retain the supplied order
+  change: Eight lanes per slice, cheap gathers and fixed vector order.
+  cutoff: CSR order and padded-slice cost.
+  sources:
+  - https://doi.org/10.1145/2049662.2049663
+  - https://mgarland.org/files/papers/nvr-2008-004.pdf
+- id: node_b
+  position: middle
+  starter: Stable ordering by decreasing row length
+  change: Gather price rises, width varies and columns are fixed.
+  cutoff: Length ordering and the supplied gather model.
+  sources:
+  - https://mgarland.org/files/papers/nvr-2008-004.pdf
+  - https://arxiv.org/abs/1307.6209
+- id: node_c
+  position: end
+  starter: Plan rows for the current column layout
+  change: Vector permutation is allowed and the initial storage order of columns is perturbed.
+  cutoff: The row planner and an explicit choice of vector layout.
+  sources:
+  - https://arxiv.org/abs/1307.6209
+  - https://mgarland.org/files/papers/nvr-2008-004.pdf

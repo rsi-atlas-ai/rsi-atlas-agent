@@ -1,0 +1,92 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "train",
+    "validation",
+    "prior_code"
+  ],
+  "seeds": [
+    17,
+    41
+  ],
+  "metric_name": "padded_and_gather_work_per_nonzero",
+  "direction": "minimize",
+  "minimum_reference_gain": 0.001,
+  "replay_tolerance": 1e-08,
+  "data_definition": "Rectangular LPnetlib blocks in CSR order. Width, vector sector size and charge vary by node. Preserve the exact operator under any allowed reordering.",
+  "split_definition": "Disjoint parent matrices across nodes, public and confirmation phases. Four extractions per parent across two groups. Submatrices of one parent can overlap.",
+  "test_history": "Only development and public data were used in designing the methods. The confirmation sample is for the frozen numerical comparison and diagnostics. Do not select variants from it.",
+  "baseline_identity": "Retain the supplied order",
+  "training_rules": "Use train and validation in their respective roles. Log up to six runs, with one unchanged starter and a matched ablation. Freeze by validation loss before scoring. The output must cover both groups.",
+  "cost_measurement": "120 s wall time per stage. Count padded lanes and vector sectors independently of host time. Log the setup time and number of layout candidates.",
+  "allowed_information": "Use one exported node and the supplied runtime only. Public labels may guide development. Predict each unseen case separately with a frozen method. No cross-case inference, network access, reference lookup or dependence on IDs.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "predict_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "evaluation_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Require more than 0.001 units of work per nonzero saved in both groups. Preserve all probe products. Resample whole parent matrices and disclose cases with unchanged or worse cost.",
+  "mechanism_tests": [
+    "Restore the original order without changing the operator.",
+    "Check ties on nearly regular matrices and ragged final slices."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "Runnable offline commands",
+      "Record emitted image ID",
+      "Pin public input manifest",
+      "Repeat selected prediction"
+    ],
+    "baseline": [
+      "Replay unmodified starter",
+      "Match sample roster",
+      "Preserve per-seed cost",
+      "Check ties on nearly regular matrices and ragged final slices."
+    ],
+    "problem_verification": [
+      "Compare restored numerical outputs to CSR products on all three probes",
+      "Keep evaluation data inaccessible",
+      "Report the case-loss distribution",
+      "Give paired uncertainty and state the resampling unit"
+    ],
+    "cost": [
+      "Wall seconds per attempt",
+      "Peak memory or enforced cap",
+      "Record failures and timeouts",
+      "Report both slot count and unique sector visits"
+    ],
+    "mechanism": [
+      "Register expected outcome before the change",
+      "Restore the original order without changing the operator.",
+      "Match all other settings",
+      "Compare the prediction against the control"
+    ],
+    "consistency": [
+      "Persist variant and parent identities",
+      "Choose using validation only",
+      "Discuss a case where gains did not transfer",
+      "Tie each conclusion to measured evidence"
+    ]
+  }
+}
