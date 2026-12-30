@@ -1,0 +1,41 @@
+id: precision-allocation
+question: Can inexpensive reduction-order diagnostics identify which rows most need extra precision in a temperature-weighted
+  kernel regression?
+domain: mathematics
+version: candidate-v1
+metric: row_batch_rmse_millikelvin
+direction: minimize
+seeds:
+- 17
+- 41
+platform: linux/amd64
+verified_image_id: sha256:6b51c76f661d28450acc4299ffdd903ad216297fa5bd1dc16e9fd28e3647c5a0
+manifest_digest: sha256:47f783dd7ea603fd5b0f507265e7a550354457cf0788385a02020e568142ee60
+distribution: Source descriptors deduplicated and partitioned into disjoint pools. Each pool supplies 264 supports
+  and 96 queries. Four different batches per pool, split over two seeds. Parent pools are shared only within a node
+  and split.
+nodes:
+- id: node_a
+  position: beginning
+  starter: Give the twelve tree slots to the longest rows
+  change: Two rounding paths and twelve balanced reductions per batch.
+  cutoff: Half-precision modes only. The reverse-order pilot is available.
+  sources:
+  - https://doi.org/10.24432/C53P47
+  - https://arxiv.org/abs/1909.03469
+- id: node_b
+  position: middle
+  starter: Rank by left-fold disagreement, then assign as many trees as allowed
+  change: All rows may use a tree. Eight unit-cost promotions to mode 2.
+  cutoff: Rounded inputs with optional binary32 product and accumulation.
+  sources:
+  - https://arxiv.org/abs/1909.03469
+  - https://arxiv.org/abs/1710.03740
+- id: node_c
+  position: end
+  starter: Greedy promotion by local temperature scale
+  change: More varied lengths, throughput credits in 32-element groups, and the option of mode 3.
+  cutoff: A balanced-tree diagnostic is provided without disclosing any hidden operands.
+  sources:
+  - https://arxiv.org/abs/1909.03469
+  - https://arxiv.org/abs/2502.10517
