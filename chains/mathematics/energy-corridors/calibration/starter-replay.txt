@@ -1,0 +1,27 @@
+Node a
+{
+  "rows": 8,
+  "identical_replay": true,
+  "mean_loss": {
+    "17": 0.883319931,
+    "41": 0.901722393
+  }
+}
+Node b
+{
+  "rows": 8,
+  "identical_replay": true,
+  "mean_loss": {
+    "17": 0.893488091,
+    "41": 0.895847379
+  }
+}
+Node c
+{
+  "rows": 8,
+  "identical_replay": true,
+  "mean_loss": {
+    "17": 0.975506002,
+    "41": 0.985560808
+  }
+}
