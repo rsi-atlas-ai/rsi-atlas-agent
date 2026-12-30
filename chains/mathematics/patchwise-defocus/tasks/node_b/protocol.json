@@ -1,0 +1,92 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "train",
+    "validation",
+    "prior_code"
+  ],
+  "seeds": [
+    17,
+    41
+  ],
+  "metric_name": "mean_patch_rmse_u8",
+  "direction": "minimize",
+  "minimum_reference_gain": 0.1,
+  "replay_tolerance": 1e-08,
+  "data_definition": "Real 64 by 64 gray image patches under a specified optical simulation. The target is the unblurred source crop. Values are in [0,1] before degradation.",
+  "split_definition": "Separate public, development and internal confirmation source images. Different nodes and seeds use nonoverlapping crops. Noise, masks and blur parameters are independent of pixel values.",
+  "test_history": "Development tuning used different images. Confirmation crops were excluded from tuning and are retained only for this candidate review.",
+  "baseline_identity": "Row interpolation followed by a gradient-regularized Fourier filter",
+  "training_rules": "Fit on labeled public train patches only. At most six experiments including a matched control. Select lowest validation error and freeze before evaluating unseen patches.",
+  "cost_measurement": "120 s wall budget per job for both seeds together. Record application counts for the blur and its adjoint, convergence criteria and clipped fraction.",
+  "allowed_information": "Use one exported node and the supplied runtime only. Public labels may guide development. Predict each unseen case separately with a frozen method. No cross-case inference, network access, reference lookup or dependence on IDs.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "predict_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "evaluation_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Require paired improvement above 0.10 intensity units on both seeds. Report uncertainty over source scenes plus errors on high-gradient regions and lost measurements. Check that results do not depend on target pixel clipping.",
+  "mechanism_tests": [
+    "Make interpolated samples enter the fidelity term while holding the prior fixed.",
+    "Report errors at observed and unobserved positions separately."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "Runnable offline commands",
+      "Record emitted image ID",
+      "Pin public input manifest",
+      "Repeat selected prediction"
+    ],
+    "baseline": [
+      "Replay unmodified starter",
+      "Match sample roster",
+      "Preserve per-seed cost",
+      "Report errors at observed and unobserved positions separately."
+    ],
+    "problem_verification": [
+      "Check intensity units, periodic boundary and array orientation",
+      "Keep evaluation data inaccessible",
+      "Report the case-loss distribution",
+      "Give paired uncertainty and state the resampling unit"
+    ],
+    "cost": [
+      "Wall seconds per attempt",
+      "Peak memory or enforced cap",
+      "Record failures and timeouts",
+      "Count applications of the display model and its transpose"
+    ],
+    "mechanism": [
+      "Register expected outcome before the change",
+      "Make interpolated samples enter the fidelity term while holding the prior fixed.",
+      "Match all other settings",
+      "Compare the prediction against the control"
+    ],
+    "consistency": [
+      "Persist variant and parent identities",
+      "Choose using validation only",
+      "Discuss a case where gains did not transfer",
+      "Tie each conclusion to measured evidence"
+    ]
+  }
+}
