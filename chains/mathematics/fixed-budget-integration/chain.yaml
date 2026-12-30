@@ -1,0 +1,42 @@
+id: fixed-budget-integration
+question: How accurately can an agent integrate a 64-dimensional optical similarity response from fixed evaluations
+  as the influential channels disappear from view and the response localizes?
+domain: mathematics
+version: candidate-v1
+metric: mean_squared_integral_error
+direction: minimize
+seeds:
+- 17
+- 41
+platform: linux/amd64
+verified_image_id: sha256:6b51c76f661d28450acc4299ffdd903ad216297fa5bd1dc16e9fd28e3647c5a0
+manifest_digest: sha256:47f783dd7ea603fd5b0f507265e7a550354457cf0788385a02020e568142ee60
+distribution: Disjoint UCI optical test descriptors across nodes and splits. The separate UCI training partition
+  defines the prototype bank. Two sets of descriptors and designs are registered as seed groups. Balance digit classes
+  within each group.
+nodes:
+- id: node_a
+  position: beginning
+  starter: Arithmetic mean
+  change: Five uncertain channels are supplied for a broad response.
+  cutoff: Simple Monte Carlo on the original fixed design.
+  sources:
+  - https://doi.org/10.24432/C50P49
+  - https://artowen.su.domains/mc/#ch2
+- id: node_b
+  position: middle
+  starter: Two-fold linear corrections on all coordinates
+  change: High-uncertainty channels are hidden and similarity is more curved.
+  cutoff: Linear correction with disjoint fitting and evaluation halves.
+  sources:
+  - https://doi.org/10.24432/C50P49
+  - https://doi.org/10.1007/978-3-642-56046-0_3
+  - https://doi.org/10.1017/jpr.2019.78
+- id: node_c
+  position: end
+  starter: Cross-fitted polynomial controls on adaptively screened coordinates
+  change: Narrow optical responses produce hidden interactions and sparse high values.
+  cutoff: Low-order interactions and marginal Legendre screening. No private comparison.
+  sources:
+  - https://doi.org/10.24432/C50P49
+  - https://doi.org/10.1007/s11222-021-10011-z
