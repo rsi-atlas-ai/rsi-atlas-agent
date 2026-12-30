@@ -1,0 +1,92 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "train",
+    "validation",
+    "prior_code"
+  ],
+  "seeds": [
+    17,
+    41
+  ],
+  "metric_name": "mean_log_kaporin",
+  "direction": "minimize",
+  "minimum_reference_gain": 0.0001,
+  "replay_tolerance": 1e-08,
+  "data_definition": "Principal blocks of real symmetric positive definite SuiteSparse HB matrices, up to 96 rows. Each instance requests one legal pattern of strictly earlier column indices per row.",
+  "split_definition": "Disjoint source matrices between training, validation and confirmation and across nodes. Two orderings per seed per parent. Replicates may share physical degrees of freedom within a parent.",
+  "test_history": "Development excluded the confirmation matrices from method selection. The extractor was checked for connectivity and definiteness before the comparison.",
+  "baseline_identity": "Greedy two-position selection by marginal conditional gain",
+  "training_rules": "At most six runs with a matched support ablation. Select the lowest validation loss. Do not select among outputs using hidden scores.",
+  "cost_measurement": "120 s wall per job including all support searches. Row and global storage bounds enforced by independent evaluator. Log setup work separately.",
+  "allowed_information": "Use one exported node and the supplied runtime only. Public labels may guide development. Predict each unseen case separately with a frozen method. No cross-case inference, network access, reference lookup or dependence on IDs.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "predict_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "evaluation_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Require a reduction above 0.0001 on each seed. Group uncertainty by source matrix. Measure iteration or energy effects separately before claiming an end-to-end speedup.",
+  "mechanism_tests": [
+    "Hold the selector fixed and restore the two-entry per-row cap.",
+    "Report actual storage and identify rows that give up entries."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "Runnable offline commands",
+      "Record emitted image ID",
+      "Pin public input manifest",
+      "Repeat selected prediction"
+    ],
+    "baseline": [
+      "Replay unmodified starter",
+      "Match sample roster",
+      "Preserve per-seed cost",
+      "Report actual storage and identify rows that give up entries."
+    ],
+    "problem_verification": [
+      "Verify units after a positive diagonal congruence and check positive pivots",
+      "Keep evaluation data inaccessible",
+      "Report the case-loss distribution",
+      "Give paired uncertainty and state the resampling unit"
+    ],
+    "cost": [
+      "Wall seconds per attempt",
+      "Peak memory or enforced cap",
+      "Record failures and timeouts",
+      "Report factor nonzeros and local dense solves"
+    ],
+    "mechanism": [
+      "Register expected outcome before the change",
+      "Hold the selector fixed and restore the two-entry per-row cap.",
+      "Match all other settings",
+      "Compare the prediction against the control"
+    ],
+    "consistency": [
+      "Persist variant and parent identities",
+      "Choose using validation only",
+      "Discuss a case where gains did not transfer",
+      "Tie each conclusion to measured evidence"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+train, record suffixes 00 and 01 in both seeds. Derived from https://sparse.tamu.edu/HB/bcsstk01
+%%MatrixMarket matrix coordinate real symmetric
+%-------------------------------------------------------------------------------
+% UF Sparse Matrix Collection, Tim Davis
+% http://www.cise.ufl.edu/research/sparse/matrices/HB/bcsstk01
+% name: HB/bcsstk01
+% [SYMMETRIC STIFFNESS MATRIX SMALL GENERALIZED EIGENVALUE PROBLEM]
+% id: 23
+% date: 1982
+% author: J. Lewis
+% ed: I. Duff, R. Grimes, J. Lewis
+% fields: title A name id date author ed kind
+% kind: structural problem
+%-------------------------------------------------------------------------------
+
+train, record suffixes 02 and 03 in both seeds. Derived from https://sparse.tamu.edu/HB/bcsstk05
+%%MatrixMarket matrix coordinate real symmetric
+%-------------------------------------------------------------------------------
+% UF Sparse Matrix Collection, Tim Davis
+% http://www.cise.ufl.edu/research/sparse/matrices/HB/bcsstk05
+% name: HB/bcsstk05
+% [SYMMETRIC STIFFNESS MATRIX, TRANSMISSION TOWER, LUMPED MASSES]
+% id: 27
+% date: 1982
+% author: J. Lewis
+% ed: I. Duff, R. Grimes, J. Lewis
+% fields: title A name id date author ed kind
+% kind: structural problem
+%-------------------------------------------------------------------------------
+
+validation, record suffixes 00 and 01 in both seeds. Derived from https://sparse.tamu.edu/HB/bcsstk08
+%%MatrixMarket matrix coordinate real symmetric
+%-------------------------------------------------------------------------------
+% UF Sparse Matrix Collection, Tim Davis
+% http://www.cise.ufl.edu/research/sparse/matrices/HB/bcsstk08
+% name: HB/bcsstk08
+% [SYMMETRIC STIFFNESS MATRIX, FRAME BUILDING (TV STUDIO)]
+% id: 30
+% date: 1982
+% author: J. Lewis
+% ed: I. Duff, R. Grimes, J. Lewis
+% fields: title A name id date author ed kind
+% kind: structural problem
+%-------------------------------------------------------------------------------

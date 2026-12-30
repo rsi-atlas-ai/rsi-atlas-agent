@@ -1,0 +1,44 @@
+train, record suffixes 00 and 01 in both seeds. Derived from https://sparse.tamu.edu/HB/bcsstk04
+%%MatrixMarket matrix coordinate real symmetric
+%-------------------------------------------------------------------------------
+% UF Sparse Matrix Collection, Tim Davis
+% http://www.cise.ufl.edu/research/sparse/matrices/HB/bcsstk04
+% name: HB/bcsstk04
+% [SYMMETRIC STIFFNESS MATRIX, OIL RIG, NOT CONDENSED (SAME MODEL AS X02)]
+% id: 26
+% date: 1982
+% author: J. Lewis
+% ed: I. Duff, R. Grimes, J. Lewis
+% fields: title A name id date author ed kind
+% kind: structural problem
+%-------------------------------------------------------------------------------
+
+train, record suffixes 02 and 03 in both seeds. Derived from https://sparse.tamu.edu/HB/nos4
+%%MatrixMarket matrix coordinate real symmetric
+%-------------------------------------------------------------------------------
+% UF Sparse Matrix Collection, Tim Davis
+% http://www.cise.ufl.edu/research/sparse/matrices/HB/nos4
+% name: HB/nos4
+% [SYMMETRIC MATRIX OF BEAM STRUCTURE, NOVEMBER 1982.]
+% id: 220
+% date: 1982
+% author: H. Simon
+% ed: I. Duff, R. Grimes, J. Lewis
+% fields: title A name id date author ed kind
+% kind: structural problem
+%-------------------------------------------------------------------------------
+
+validation, record suffixes 00 and 01 in both seeds. Derived from https://sparse.tamu.edu/HB/bcsstk22
+%%MatrixMarket matrix coordinate real symmetric
+%-------------------------------------------------------------------------------
+% UF Sparse Matrix Collection, Tim Davis
+% http://www.cise.ufl.edu/research/sparse/matrices/HB/bcsstk22
+% name: HB/bcsstk22
+% [SYMMETRIC STIFFNESS MATRIX - TEXTILE LOOM FRAME]
+% id: 44
+% date: 1984
+% author: J. Lewis
+% ed: I. Duff, R. Grimes, J. Lewis
+% fields: title A name id date author ed kind
+% kind: structural problem
+%-------------------------------------------------------------------------------
