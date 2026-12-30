@@ -1,0 +1,44 @@
+id: stiffness-fill
+question: Under a fixed total storage allowance, which local entries of a triangular approximate inverse are worth
+  keeping?
+domain: mathematics
+version: candidate-v1
+metric: mean_log_kaporin
+direction: minimize
+seeds:
+- 17
+- 41
+platform: linux/amd64
+verified_image_id: sha256:6b51c76f661d28450acc4299ffdd903ad216297fa5bd1dc16e9fd28e3647c5a0
+manifest_digest: sha256:47f783dd7ea603fd5b0f507265e7a550354457cf0788385a02020e568142ee60
+distribution: Disjoint source matrices between training, validation and confirmation and across nodes. Two orderings
+  per seed per parent. Replicates may share physical degrees of freedom within a parent.
+nodes:
+- id: node_a
+  position: beginning
+  starter: Retain up to two largest absolute earlier incident entries per row
+  change: Only existing edges can be retained. Two off-diagonal slots per row.
+  cutoff: Raw-magnitude rule and independent pattern scorer.
+  sources:
+  - https://doi.org/10.1145/2049662.2049663
+  - https://doi.org/10.1137/0614004
+  - https://doi.org/10.1002/nla.1680010208
+- id: node_b
+  position: middle
+  starter: Diagonal-normalized strongest two incident couplings
+  change: Two-hop fill is now legal. Per-row capacity remains two.
+  cutoff: Normalized direct-edge ranking and the common scoring functional.
+  sources:
+  - https://doi.org/10.1145/2049662.2049663
+  - https://doi.org/10.1137/0614004
+  - https://doi.org/10.1002/nla.1680010208
+- id: node_c
+  position: end
+  starter: Greedy two-position selection by marginal conditional gain
+  change: Unused row capacity can be reassigned. Up to five entries in any one row, at most 2n-3 total.
+  cutoff: Earlier two-position policy and two-hop graph. No global allocation rule supplied.
+  sources:
+  - https://doi.org/10.1145/2049662.2049663
+  - https://doi.org/10.1137/0614004
+  - https://doi.org/10.1002/nla.1680010208
+  - https://www.netlib.org/templates/templates.pdf

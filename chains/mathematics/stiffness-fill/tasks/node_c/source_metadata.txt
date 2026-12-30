@@ -1,0 +1,44 @@
+train, record suffixes 00 and 01 in both seeds. Derived from https://sparse.tamu.edu/HB/bcsstk03
+%%MatrixMarket matrix coordinate real symmetric
+%-------------------------------------------------------------------------------
+% UF Sparse Matrix Collection, Tim Davis
+% http://www.cise.ufl.edu/research/sparse/matrices/HB/bcsstk03
+% name: HB/bcsstk03
+% [SYMMETRIC STIFFNESS MATRIX, SMALL TEST STRUCTURE]
+% id: 25
+% date: 1982
+% author: J. Lewis
+% ed: I. Duff, R. Grimes, J. Lewis
+% fields: title A name id date author ed kind
+% kind: structural problem
+%-------------------------------------------------------------------------------
+
+train, record suffixes 02 and 03 in both seeds. Derived from https://sparse.tamu.edu/HB/nos1
+%%MatrixMarket matrix coordinate integer symmetric
+%-------------------------------------------------------------------------------
+% UF Sparse Matrix Collection, Tim Davis
+% http://www.cise.ufl.edu/research/sparse/matrices/HB/nos1
+% name: HB/nos1
+% [SYMMETRIC MATRIX, FE APPROXIMATION TO BIHARMONIC OPERATOR ON BEAM.]
+% id: 217
+% date: 1982
+% author: H. Simon
+% ed: I. Duff, R. Grimes, J. Lewis
+% fields: title A name id date author ed kind
+% kind: structural problem
+%-------------------------------------------------------------------------------
+
+validation, record suffixes 00 and 01 in both seeds. Derived from https://sparse.tamu.edu/HB/bcsstk21
+%%MatrixMarket matrix coordinate real symmetric
+%-------------------------------------------------------------------------------
+% UF Sparse Matrix Collection, Tim Davis
+% http://www.cise.ufl.edu/research/sparse/matrices/HB/bcsstk21
+% name: HB/bcsstk21
+% [SYMMETRIC STIFFNESS MATRIX - CLAMPED SQUARE PLATE]
+% id: 43
+% date: 1984
+% author: J. Lewis
+% ed: I. Duff, R. Grimes, J. Lewis
+% fields: title A name id date author ed kind
+% kind: structural problem
+%-------------------------------------------------------------------------------
