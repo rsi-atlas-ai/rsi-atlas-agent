@@ -1,0 +1,92 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "train",
+    "validation",
+    "prior_code"
+  ],
+  "seeds": [
+    17,
+    41
+  ],
+  "metric_name": "mean_fraction_of_station_checks",
+  "direction": "minimize",
+  "minimum_reference_gain": 0.0001,
+  "replay_tolerance": 1e-08,
+  "data_definition": "NOAA GHCN-Daily station metadata, transformed to Earth-centered coordinates on a sphere. Layouts are planned without the subsequent batch of query stations.",
+  "split_definition": "Deduplicated horizontal station locations, then disjoint candidate and query groups across all nodes. Five shuffled groups support matched uncertainty checks. They do not represent five independent climates.",
+  "test_history": "Only development and public data were used in designing the methods. The confirmation sample is for the frozen numerical comparison and diagnostics. Do not select variants from it.",
+  "baseline_identity": "Coarse latitude strips preserving input order within bands",
+  "training_rules": "Use train and validation in their respective roles. Log up to six runs, with one unchanged starter and a matched ablation. Freeze by validation loss before scoring. The output must cover both groups.",
+  "cost_measurement": "120 s CPU wall per stage. Report layout construction cost and the time needed to amortize it. Exact point checks are a proxy. All methods inspect the same number of boxes for one index.",
+  "allowed_information": "Use one exported node and the supplied runtime only. Public labels may guide development. Predict each unseen case separately with a frozen method. No cross-case inference, network access, reference lookup or dependence on IDs.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "predict_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "evaluation_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Require a reduction above 0.0001 on both groups and exact minimum distances for every query to the prescribed numerical tolerance. Report the 95th percentile of scans as a separate outcome.",
+  "mechanism_tests": [
+    "Compare against the same candidate set with order removed within each band.",
+    "Check nearest-distance equality at the antimeridian."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "Runnable offline commands",
+      "Record emitted image ID",
+      "Pin public input manifest",
+      "Repeat selected prediction"
+    ],
+    "baseline": [
+      "Replay unmodified starter",
+      "Match sample roster",
+      "Preserve per-seed cost",
+      "Check nearest-distance equality at the antimeridian."
+    ],
+    "problem_verification": [
+      "Verify the minimum distance with a full scan including the partial final block",
+      "Keep evaluation data inaccessible",
+      "Report the case-loss distribution",
+      "Give paired uncertainty and state the resampling unit"
+    ],
+    "cost": [
+      "Wall seconds per attempt",
+      "Peak memory or enforced cap",
+      "Record failures and timeouts",
+      "Report block count, exact checks and index construction seconds"
+    ],
+    "mechanism": [
+      "Register expected outcome before the change",
+      "Compare against the same candidate set with order removed within each band.",
+      "Match all other settings",
+      "Compare the prediction against the control"
+    ],
+    "consistency": [
+      "Persist variant and parent identities",
+      "Choose using validation only",
+      "Discuss a case where gains did not transfer",
+      "Tie each conclusion to measured evidence"
+    ]
+  }
+}
