@@ -1,0 +1,14 @@
+[
+  "LICENSES.md",
+  "assets/data/train.json",
+  "assets/data/validation.json",
+  "assets/environment/requirements.txt",
+  "assets/prior_code/design.py",
+  "assets/prior_code/predict.py",
+  "assets/prior_code/solver.py",
+  "assets/prior_code/train.py",
+  "protocol.json",
+  "rubric.json",
+  "submission_contract.json",
+  "task.md"
+]

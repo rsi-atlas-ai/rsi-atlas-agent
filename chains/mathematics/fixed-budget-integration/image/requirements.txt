@@ -1,0 +1,1 @@
+# No third-party dependencies. CPython 3.11.18, pinned by the image digest.

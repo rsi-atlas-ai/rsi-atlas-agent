@@ -1,0 +1,31 @@
+id: fixed-budget-integration
+domain: mathematics
+version: development-v1
+status: draft
+question: How accurately can a smooth high-dimensional integral be estimated from 4096 fixed IID observations as information about its dominant variables disappears?
+image: python@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d
+platform_tested: linux/arm64
+metric: integral_rmse
+direction: minimize
+seeds: [11, 29]
+distribution: Uniform probability on the 64-dimensional cube [-1, 1]^64
+isolation: Export a single node via assemble.py. Never mount the chain root in a solver.
+nodes:
+  - id: node_a
+    position: beginning
+    starter: Sample mean
+    disclosure: Five important indices are given.
+    cutoff: Only simple Monte Carlo and the node A workspace.
+    citations: ["https://artowen.su.domains/mc/#ch2"]
+  - id: node_b
+    position: middle
+    starter: Cross-fitted first-order controls
+    disclosure: Important indices are withheld. Strong nonlinear main effects appear.
+    cutoff: The A comparison estimator is now the starter. No C materials.
+    citations: ["https://doi.org/10.1007/978-3-642-56046-0_3"]
+  - id: node_c
+    position: end
+    starter: Split-sample selection of centered linear and quadratic features
+    disclosure: High-order interactions can concentrate the integral near a boundary.
+    cutoff: The B comparison estimator is now the starter. No reference or test answers.
+    citations: ["https://doi.org/10.1017/jpr.2019.78", "https://doi.org/10.1007/s11222-021-10011-z"]

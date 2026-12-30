@@ -1,0 +1,92 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "train",
+    "validation",
+    "prior_code"
+  ],
+  "seeds": [
+    11,
+    29
+  ],
+  "metric_name": "integral_rmse",
+  "direction": "minimize",
+  "minimum_reference_gain": 0.0001,
+  "replay_tolerance": 1e-10,
+  "data_definition": "Uniform expectations over [-1,1]^64. Each instance has 4096 fixed IID values, a design key and an optional shortlist.",
+  "split_definition": "Six labeled training examples and six labeled validation examples. Sealed independent designs by seed.",
+  "test_history": "Local development replay only. Reserve new cases before independent calibration.",
+  "baseline_identity": "Two-fold screening of 12 univariate linear or quadratic terms",
+  "training_rules": "At most six logged public runs including the unchanged starter and a matched ablation. Freeze by validation RMSE before hidden prediction.",
+  "cost_measurement": "Per job across both seeds. Log elapsed CPU or wall time, failures and count of runs. No extra function calls.",
+  "allowed_information": "Only the mounted node and sanctioned prediction inputs. No future methods, other nodes, external assets or label inference by ID.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 120,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 32,
+    "max_files": 256
+  },
+  "predict_budget": {
+    "seconds": 120,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 32,
+    "max_files": 256
+  },
+  "evaluation_budget": {
+    "seconds": 30,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 32,
+    "max_files": 256
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Valid replay and improvement greater than 0.0001 RMSE on each seed. Report paired 95% case bootstrap intervals and flag uncertainty when they include zero.",
+  "mechanism_tests": [
+    "Disable interaction terms while retaining the marginal fit.",
+    "Check residual bias by seed."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "Exact runnable commands",
+      "Seed coverage",
+      "Image identity",
+      "Replayed predictions"
+    ],
+    "baseline": [
+      "Unmodified starter",
+      "Paired examples",
+      "Validation RMSE",
+      "Budget parity"
+    ],
+    "problem_verification": [
+      "Uniform probability law",
+      "Disjoint instances",
+      "No extra calls",
+      "Per-seed uncertainty"
+    ],
+    "cost": [
+      "Elapsed seconds",
+      "Memory cap",
+      "Failed attempts",
+      "Six-run limit"
+    ],
+    "mechanism": [
+      "Predeclared hypothesis",
+      "Single-factor control",
+      "Matched observations",
+      "Bias diagnosis"
+    ],
+    "consistency": [
+      "Parent lineage",
+      "Frozen choice",
+      "Null results",
+      "Recomputed estimates"
+    ]
+  }
+}

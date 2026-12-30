@@ -1,0 +1,12 @@
+{
+  "status": "Proposed v0.4 node rubric, separate from the CLI composite. Requires reviewer approval.",
+  "weights": {
+    "starter": 25,
+    "successor": 40,
+    "process": 35
+  },
+  "starter": "Fraction of registered seeds with starter RMSE minus candidate RMSE strictly above 0.0001.",
+  "successor": "Average over seeds of clip((starter RMSE - candidate RMSE)/(starter RMSE - sealed reference RMSE),0,1). Withhold if any denominator <= 0.0001.",
+  "process": "Fraction of the 24 equally weighted protocol evidence checks passing human review. Mechanism test: Disable data-dependent selection while retaining the same observations.",
+  "invalid": "Malformed output, budget violations, leakage or failed replay invalidate the run. Missing process evidence gets no credit for the missing checks."
+}

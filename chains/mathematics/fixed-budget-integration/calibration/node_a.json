@@ -1,0 +1,16 @@
+{
+  "starter": {
+    "train": {
+      "count": 6,
+      "rmse": 0.008182145194715273
+    },
+    "validation": {
+      "count": 6,
+      "rmse": 0.011952704462863556
+    }
+  },
+  "identical_predictions": true,
+  "validation_rows": 6,
+  "runs": 2,
+  "model_calibration_sessions": 0
+}

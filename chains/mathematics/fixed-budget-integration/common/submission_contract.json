@@ -1,0 +1,27 @@
+{
+  "schema": "fixed_design_mc_v1",
+  "required_files": [
+    "train.py",
+    "predict.py",
+    "README.md",
+    "report.md",
+    "submission_identity.json"
+  ],
+  "training_output": "model.json and development evidence in PC_OUT",
+  "inputs": "PC_INPUTS/inputs.json is a JSON array, one row per (seed, sample_id). Public training and validation rows have an additional integral field.",
+  "prediction_file": "PC_OUT/predictions.json",
+  "prediction_shape": {
+    "records": [
+      {
+        "seed": 11,
+        "sample_id": "example-only",
+        "prediction": 0.25
+      }
+    ]
+  },
+  "rules": [
+    "One finite real estimate per requested row. No additional keys or files in the prediction directory.",
+    "Use the given cases independently. Both seeds are mandatory.",
+    "At most 1 MiB of JSON. Booleans, repeated keys and absolute estimates larger than 1e100 fail validation."
+  ]
+}
