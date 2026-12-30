@@ -1,0 +1,40 @@
+id: station-batch-search
+question: How should climate stations be packed into equal-width blocks to prune distance calculations without losing
+  a nearest site?
+domain: geography
+version: candidate-v1
+metric: mean_fraction_of_station_checks
+direction: minimize
+seeds:
+- 17
+- 41
+platform: linux/amd64
+verified_image_id: sha256:6b51c76f661d28450acc4299ffdd903ad216297fa5bd1dc16e9fd28e3647c5a0
+manifest_digest: sha256:47f783dd7ea603fd5b0f507265e7a550354457cf0788385a02020e568142ee60
+distribution: Deduplicated horizontal station locations, then disjoint candidate and query groups across all nodes.
+  Five shuffled groups support matched uncertainty checks. They do not represent five independent climates.
+nodes:
+- id: node_a
+  position: beginning
+  starter: Coarse latitude strips preserving input order within bands
+  change: Fixed width eight, globally distributed candidates, partial final block.
+  cutoff: Basic chord metric and coarse latitude ordering.
+  sources:
+  - https://doi.org/10.7289/V5D21VHZ
+  - https://doi.org/10.1175/JTECH-D-11-00103.1
+- id: node_b
+  position: middle
+  starter: Sort by northward Cartesian component
+  change: Variable block width and candidate count. Some global bands contain dense regional clusters.
+  cutoff: Station points and block width. No subsequent query batch.
+  sources:
+  - https://doi.org/10.1145/361002.361007
+  - https://www.cs.umd.edu/~mount/ANN/Files/1.1.2/ANNmanual_1.1.pdf
+- id: node_c
+  position: end
+  starter: Recursive widest-axis split on horizontal geometry
+  change: Elevation now contributes to the search metric with a supplied weight.
+  cutoff: The B layout and a fourth coordinate. No query coordinates are supplied at prediction.
+  sources:
+  - https://doi.org/10.7289/V5D21VHZ
+  - https://www.cs.umd.edu/~mount/ANN/Files/1.1.2/ANNmanual_1.1.pdf
