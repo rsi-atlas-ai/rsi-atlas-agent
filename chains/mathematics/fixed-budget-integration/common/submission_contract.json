@@ -1,27 +1,27 @@
 {
-  "schema": "fixed_design_mc_v1",
-  "required_files": [
+  "files": [
     "train.py",
     "predict.py",
     "README.md",
     "report.md",
     "submission_identity.json"
   ],
-  "training_output": "model.json and development evidence in PC_OUT",
-  "inputs": "PC_INPUTS/inputs.json is a JSON array, one row per (seed, sample_id). Public training and validation rows have an additional integral field.",
-  "prediction_file": "PC_OUT/predictions.json",
-  "prediction_shape": {
+  "training_output": "model.json plus development evidence in PC_OUT",
+  "input": "PC_INPUTS/inputs.json with optional numeric inputs.npz sidecar. See records.py. Only seed, sample_id and x are given.",
+  "output": "PC_OUT/predictions.json",
+  "envelope": {
     "records": [
       {
-        "seed": 11,
-        "sample_id": "example-only",
-        "prediction": 0.25
+        "seed": 17,
+        "sample_id": "example",
+        "prediction": "One real scalar per requested case in kernel score units"
       }
     ]
   },
-  "rules": [
-    "One finite real estimate per requested row. No additional keys or files in the prediction directory.",
-    "Use the given cases independently. Both seeds are mandatory.",
-    "At most 1 MiB of JSON. Booleans, repeated keys and absolute estimates larger than 1e100 fail validation."
+  "constraints": [
+    "One complete record per requested (seed, sample_id)",
+    "No repeated keys, NaNs, auxiliary scores or undeclared fields",
+    "Maximum 32 MiB JSON. No identifiers as predictors",
+    "Use the agent binding step for submission_identity.json"
   ]
 }

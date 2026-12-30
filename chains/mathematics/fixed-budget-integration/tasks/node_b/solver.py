@@ -1,10 +1,24 @@
-"""Starter B. Cross-fit centered linear controls with unit-population moments."""
+"""Fixed observation design used by every solver. No function-evaluation API."""
 
 from math import fsum
 from operator import mul
+from random import Random
+
+DIMENSION = 64
+BUDGET = 4096
 
 
-def estimate(columns, values, known):
+def columns(key):
+    """Regenerate the transposed point matrix in column-major draw order."""
+    rng = Random(key)
+    return [[2.0 * rng.random() - 1.0 for _ in range(BUDGET)] for _ in range(DIMENSION)]
+
+
+def estimate(obs, model):
+    return compute(columns(obs["design_key"]), obs["values"].tolist(), obs["known"])
+
+
+def compute(columns, values, known):
     half = len(values) // 2
     folds = [slice(0, half), slice(half, None)]
 
@@ -21,3 +35,8 @@ def estimate(columns, values, known):
         return fsum(values[apply]) / half - adjustment
 
     return (correct(*folds) + correct(*reversed(folds))) / 2.0
+
+
+def fit(rows):
+    """Parameter-free starter. No validation labels are used for estimation."""
+    return {}

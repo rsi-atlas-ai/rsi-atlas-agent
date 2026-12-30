@@ -1,17 +1,15 @@
-# Public starter replay
+# Optical integration checks
 
-Measured in Linux ARM64 containers with CPython 3.11.18, one CPU, 768 MiB, a read-only root filesystem and no network. The Dockerfile and runner pin the same base digest.
+Each validation split contains twenty queries with one descriptor per class per seed. The public comparison unit is mean squared error in score units squared. The two prediction replays matched byte for byte.
 
-```
-python@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d
-```
+| Starter | Seed 17 | Seed 41 |
+| --- | ---: | ---: |
+| Sample mean | 0.020424136 | 0.019997597 |
+| Linear correction | 0.003342373 | 0.010974249 |
+| Screened polynomial correction | 0.000385854 | 0.001111285 |
 
-| Node | Public training RMSE | Public validation RMSE | Two prediction runs |
-| --- | ---: | ---: | --- |
-| [A](node_a.json) | 0.00818215 | 0.01195270 | Identical |
-| [B](node_b.json) | 0.01566910 | 0.01234475 | Identical |
-| [C](node_c.json) | 0.01137752 | 0.00691075 | Identical |
+See the [public log](starter-replay.txt) for exact values. Checked 120 additional query records in disjoint splits. The Gaussian formula and independent product quadrature agreed to an absolute tolerance of 1e-10. Two isolated training and evaluation runs per estimator matched exactly. The default upstream structural validator accepted each local package. Domain eligibility remains for the maintainers to decide.
 
-Each split contains six distinct examples. These values check the code path. Different nodes use different examples and starters, so their absolute errors cannot be read as a difficulty ranking. Validation labels are removed from the prediction input by the smoke test. These are public development checks.
+All six seed means improved, but 6/40, 8/40 and 4/40 individual cases regressed at A, B and C respectively. At A the estimator using the shortlist beat the same estimator without it on just 21/40 cases. Replacing the screened coordinates with five fixed coordinates at B and C increased error on 37/40 cases at each node. These are exploratory controls on the same comparisons. The shared source bank and lack of per-query writer IDs preclude treating all cases as independent people.
 
-The proposed per-node weights for starter gain, successor gain and process evidence are 35/35/30, 25/40/35 and 20/45/35. The generic agent CLI still computes its built-in 10/30/60 composite. A track reviewer would need to approve the proposed rubric before using it. No model calibration sessions have been run. No model difficulty or separation result is claimed.
+No model calibration, quality score or scientific sign-off is claimed. Proposed starter/successor/process points are 25/40/35, 22/43/35 and 20/45/35. Hidden descriptors, labels, method code for the final comparison and evaluator material stay outside this tree.

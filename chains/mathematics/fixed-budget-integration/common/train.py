@@ -1,29 +1,23 @@
-"""Parameter-free starter. Record development checks on the two public splits."""
+"""Reproduce the supplied estimator without fitting on validation outcomes."""
 
 import json
 import os
-from math import fsum, sqrt
 from pathlib import Path
 
-from design import solve_row
-from solver import estimate
+from measure import loss
+from records import load
+from solver import estimate, fit
 
-
-def main():
-    public = Path(os.environ["PC_PUBLIC"])
-    out = Path(os.environ["PC_OUT"])
-    report = {}
-    for split in ("train", "validation"):
-        rows = json.loads((public / "assets" / "data" / (split + ".json")).read_text())
-        errors = [solve_row(estimate, row) - row["integral"] for row in rows]
-        report[split] = {
-            "count": len(rows),
-            "rmse": sqrt(fsum(e * e for e in errors) / len(rows)),
-        }
-    (out / "model.json").write_text(json.dumps({"fit": "per-instance"}))
-    (out / "validation.json").write_text(json.dumps(report, allow_nan=False, indent=2))
-    print(json.dumps(report, allow_nan=False))
-
-
-if __name__ == "__main__":
-    main()
+public = Path(os.environ["PC_PUBLIC"])
+out = Path(os.environ["PC_OUT"])
+train = load(public / "assets/data", "train")
+model = fit(train)
+(out / "model.json").write_text(json.dumps(model, allow_nan=False))
+validation = load(public / "assets/data", "validation")
+report = []
+for r in validation:
+    pred = estimate(r["x"], model)
+    report.append(
+        {"seed": r["seed"], "sample_id": r["sample_id"], "loss": loss(pred, r["y"])}
+    )
+(out / "validation.json").write_text(json.dumps(report, allow_nan=False, indent=2))

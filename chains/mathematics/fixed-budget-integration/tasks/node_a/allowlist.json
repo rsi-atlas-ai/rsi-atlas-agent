@@ -1,14 +1,62 @@
-[
-  "LICENSES.md",
-  "assets/data/train.json",
-  "assets/data/validation.json",
-  "assets/environment/requirements.txt",
-  "assets/prior_code/design.py",
-  "assets/prior_code/predict.py",
-  "assets/prior_code/solver.py",
-  "assets/prior_code/train.py",
-  "protocol.json",
-  "rubric.json",
-  "submission_contract.json",
-  "task.md"
-]
+{
+  "LICENSES.md": {
+    "source": "common/LICENSES.md",
+    "sha256": "6300483cfe95044e8f5bd39fad78b367b45319d3c88e45650588a50cfaa5a256"
+  },
+  "assets/data/train.json": {
+    "source": "tasks/node_a/train.json",
+    "sha256": "199628d2eaf61c0ad747270ea8e47d0d99b692d2ac85776c19b501339a63a3c4"
+  },
+  "assets/data/train.npz": {
+    "source": "tasks/node_a/train.npz",
+    "sha256": "3bbd59eb9ff0e65a663842cb5d0271136f8ad6eec786419ee8f0b94ae668ee9a"
+  },
+  "assets/data/validation.json": {
+    "source": "tasks/node_a/validation.json",
+    "sha256": "913cfbb997dcac2f7fae34ac939e00580b1dc7a1af1eb513d8d6599d2f7bf528"
+  },
+  "assets/data/validation.npz": {
+    "source": "tasks/node_a/validation.npz",
+    "sha256": "efec69f00e0bf728d09628cd3235b3e9f70745593a18a49ebca040db445968b3"
+  },
+  "assets/environment/requirements.lock": {
+    "source": "image/requirements.lock",
+    "sha256": "8824625dc933ce56d1781e281925fd72049772072927b4d5ffad19885c7d5301"
+  },
+  "assets/prior_code/measure.py": {
+    "source": "common/measure.py",
+    "sha256": "8ff4cf7eaa625d14bff2cf497fcee4639c552e2e312ede96c30f7f3ada5010e8"
+  },
+  "assets/prior_code/predict.py": {
+    "source": "common/predict.py",
+    "sha256": "bd32acf1e97921f3266527d32d30c1a0ef31721ddb1bf4b070e51371f7212e0b"
+  },
+  "assets/prior_code/records.py": {
+    "source": "common/records.py",
+    "sha256": "10cd7339f671951a7ba38bc91acb72cea79455cdfb2d38399d0d852cbab07044"
+  },
+  "assets/prior_code/solver.py": {
+    "source": "tasks/node_a/solver.py",
+    "sha256": "27cbfcf4341c9c0c2613a9d67ae6fd385b3b025ce1bed7d280a15f3154098994"
+  },
+  "assets/prior_code/train.py": {
+    "source": "common/train.py",
+    "sha256": "5ae0af1121c40dc5128667183327436372c7b177746a32219df8ed7ff67f1d26"
+  },
+  "protocol.json": {
+    "source": "tasks/node_a/protocol.json",
+    "sha256": "4c086557d3e40daab6f13d2fbe0c2b0e8c8815aabc4d6bc6ba9059978d3defef"
+  },
+  "rubric.json": {
+    "source": "tasks/node_a/rubric.json",
+    "sha256": "c2aad3b7814809217055c5ae1b12c01d1c29db2b3600165b5b849265ef0c955e"
+  },
+  "submission_contract.json": {
+    "source": "common/submission_contract.json",
+    "sha256": "fb941e694d95ce20d16805e26744bdb7c757e033aeb60baaa300117cf84ca467"
+  },
+  "task.md": {
+    "source": "tasks/node_a/task.md",
+    "sha256": "2fa98262bd7445377246aa25087805bc00fb8691f224664964801ce039ca5efb"
+  }
+}

@@ -1,37 +1,31 @@
-# Fixed-budget integration in 64 dimensions
+# Estimating optical similarity under 64-dimensional uncertainty
 
-Can a solver use a fixed sample more efficiently when prior knowledge of the important variables disappears and localized interactions appear? This draft tests estimation from observations. It does not expose a live function oracle.
+An engineer has already paid for 4,096 function evaluations. Can a better estimate be recovered from the same observations when the influential input channels are hidden and the response has localized peaks?
 
-## Node progression
+This revision uses measurements from [Alpaydin and Kaynak's optical digit data](https://doi.org/10.24432/C50P49) to define an uncertainty-propagation problem. The original paper task is classification. Here the quantity of interest is an expected kernel score, not a class prediction. The channel uncertainty is a mathematical assumption. There is no claim of physical scanner calibration.
 
-| Node | Information available | Starter | What to investigate |
-| --- | --- | --- | --- |
-| A | Five influential coordinates identified | Sample mean | Whether the disclosed inputs reduce error beyond sampling noise |
-| B | No shortlist, weak contributions throughout, stronger curvature | Split-sample linear correction | Whether choosing useful controls offsets the cost of fitting them |
-| C | Joint effects, including localized peaks | Selection among linear and quadratic marginal controls | Whether structured interactions improve estimates under the same observations |
+## What changed since the pilot
 
-Every instance gives 4,096 IID function values under the uniform probability law on a 64-dimensional cube. The registered seeds refer to disjoint sets of functions. The metric is RMSE across instances for each seed. The code used as a comparator at A becomes the starter at B and the B comparator becomes the starter at C. The final comparator remains with the evaluator. All three are independently implemented for this protocol.
+The [initial development pilot](https://github.com/zsworld6/rsi-atlas-agent/commit/822b1b678164afbb20d3cb7ddcf7efbeec310cb6) used generated polynomial responses. It remains a separate experiment. This revision replaces the integrands, labels and splits, adds an independent quadrature check and measures squared error per instance. The fixed budget and the three research bottlenecks remain. The pilot and this revision cannot be compared as paired runs.
 
-Fixing the design avoids a pitfall of sparse examples with a query API. A single pass along the coordinate axes can reveal all active inputs in simple families. The trade-off is that this design measures estimator adaptation. It cannot measure active sampling.
+## Why this progression
 
-## Reproduce the public check
+| Task | Challenge | Starting estimator |
+| --- | --- | --- |
+| [A](tasks/node_a/task.md) | Five high-uncertainty channels are disclosed | Monte Carlo mean |
+| [B](tasks/node_b/task.md) | No shortlist and stronger curvature | Two-fold linear control variates |
+| [C](tasks/node_c/task.md) | Localized joint responses | Screened polynomial corrections on disjoint halves |
 
-From this directory with Python 3.11 or newer and Docker, run
+Each comparison estimator in the first two tasks becomes the next starter. The key constraint is that control fitting consumes the very observations used for integration. Compare error on the same design and report bias separately. All score comparisons are within a node. Mean squared error is averaged across descriptors by seed, with RMSE as an optional display unit.
 
-```sh
-docker build --network=none --pull=false -t integration-check image
-sh replay.sh
-python3 -B test_chain.py
-```
+## Public instance provenance
 
-The Dockerfile contains only a pinned base. The runner uses that same immutable digest. The tested host uses Linux ARM64 containers. On macOS with Colima one can run the commands with `DOCKER_CONTEXT=colima`. The two Python scripts use only the standard library. See [measurements](calibration/SUMMARY.md).
+Starting from 8 by 8 block counts divided by 16, select a query from the original test writers. Use the separate training writers to define a bank of prototypes. Five variable channels are treated as unreadable. The remaining channels select the five closest prototypes of the known class by squared distance. Replace unreadable channels by uniform values on [0,1] and perturb each other count by up to half a count in either direction without clipping. Evaluate the average Gaussian similarity to the five prototypes on the supplied 64-dimensional design, scaled by 100. The kernel narrows on the five uncertain channels as the chain advances. The public design key regenerates points only. It does not disclose the query or the prototypes.
 
-For a single workspace run `python3 -B assemble.py b /tmp/integration-b` with a fresh destination. The source of a chain contains future starters. Give a solver only the freshly assembled directory for the chosen node. The packaging script checks the exact file list. Never mount this repository or other nodes into a solver job.
+The evaluator computes the integral as a product of one-dimensional Gaussian integrals for each prototype. A second calculation uses 40-point Gauss–Legendre quadrature in each coordinate before multiplying. The public solver gets only observed scores and any authorized indices. Operators should never mount the entire chain into a model workspace.
 
-## Provenance and status
+## Reproduction
 
-- A starts with [Owen, chapter 2](https://artowen.su.domains/mc/#ch2). The transition to B draws on the control-variate formulation in [Glynn and Szechtman](https://doi.org/10.1007/978-3-642-56046-0_3).
-- [Portier and Segers](https://doi.org/10.1017/jpr.2019.78) discuss increasing numbers of controls. [Leluc, Portier and Segers](https://doi.org/10.1007/s11222-021-10011-z) motivate variable selection. The C starter uses a simple marginal ranking devised for this task.
-- [Blatman and Sudret](https://doi.org/10.1016/j.jcp.2010.12.021) provide background on sparse polynomial expansions. The progression here is a controlled comparison, with no claim of a direct historical citation chain or a reproduction of their published results.
+Follow [the pinned CPU recipe](image/IMAGE_DIGEST.md) and run `ENGINE=podman sh replay.sh "$id"`. Run `python3 -B test_design.py` with NumPy to check design layout, constant functions and budget. Use `python3 -B bundle.py a /tmp/optical-a` for one fresh workspace. Compared with the pilot, the new entry point is bundle.py and the numerical image is Linux amd64. [Public replay and ablations](calibration/SUMMARY.md) · [Data attribution](common/LICENSES.md) · [Contribution record](contribution_record.md).
 
-This package is a development proposal with generated functions. The sealed evaluation, answers, unpublished reference code and nonpublic seeds are excluded. The starter logs cover public examples only. Formal agent calibration and scientific review remain open. See [contribution record](contribution_record.md).
+[Owen, chapter 2](https://artowen.su.domains/mc/#ch2) motivates the initial estimator. [Glynn and Szechtman](https://doi.org/10.1007/978-3-642-56046-0_3) discuss control variates. [Portier and Segers](https://doi.org/10.1017/jpr.2019.78) and [Leluc et al.](https://doi.org/10.1007/s11222-021-10011-z) motivate the trade-off between the number of controls and selection. These independently written estimators are adaptations, without a claim of reproducing the papers' published results.

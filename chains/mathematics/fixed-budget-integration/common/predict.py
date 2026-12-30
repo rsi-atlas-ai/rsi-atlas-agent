@@ -1,32 +1,25 @@
-"""A prediction is a finite integral estimate, never a score."""
+"""Generate one prediction for each requested seed and instance."""
 
 import json
 import os
 from pathlib import Path
 
-from design import solve_row
+from records import load
 from solver import estimate
 
-
-def main():
-    inputs = Path(os.environ["PC_INPUTS"])
-    trained = Path(os.environ["PC_TRAINED"])
-    out = Path(os.environ["PC_OUT"])
-    if json.loads((trained / "model.json").read_text()) != {"fit": "per-instance"}:
-        raise ValueError("Unexpected starter artifact")
-    rows = json.loads((inputs / "inputs.json").read_text())
-    records = [
+model = json.loads((Path(os.environ["PC_TRAINED"]) / "model.json").read_text())
+rows = load(Path(os.environ["PC_INPUTS"]), "inputs")
+result = []
+for r in rows:
+    if "y" in r:
+        raise ValueError("Unexpected target")
+    result.append(
         {
             "seed": r["seed"],
             "sample_id": r["sample_id"],
-            "prediction": solve_row(estimate, r),
+            "prediction": estimate(r["x"], model),
         }
-        for r in rows
-    ]
-    (out / "predictions.json").write_text(
-        json.dumps({"records": records}, allow_nan=False)
     )
-
-
-if __name__ == "__main__":
-    main()
+(Path(os.environ["PC_OUT"]) / "predictions.json").write_text(
+    json.dumps({"records": result}, allow_nan=False)
+)

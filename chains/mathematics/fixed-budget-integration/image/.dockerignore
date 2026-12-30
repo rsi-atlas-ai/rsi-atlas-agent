@@ -1,2 +1,5 @@
 *
+!requirements.lock
+!wheelhouse
+!wheelhouse/*.whl
 !Dockerfile

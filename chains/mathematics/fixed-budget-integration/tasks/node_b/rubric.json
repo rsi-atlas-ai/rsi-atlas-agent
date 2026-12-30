@@ -1,12 +1,14 @@
 {
-  "status": "Proposed v0.4 node rubric, separate from the CLI composite. Requires reviewer approval.",
+  "name": "B · Can influential channels be found within the same budget?",
+  "status": "Proposed for track review. Agent v0.2.0 retains its own composite.",
   "weights": {
-    "starter": 25,
-    "successor": 40,
+    "starter": 22,
+    "successor": 43,
     "process": 35
   },
-  "starter": "Fraction of registered seeds with starter RMSE minus candidate RMSE strictly above 0.0001.",
-  "successor": "Average over seeds of clip((starter RMSE - candidate RMSE)/(starter RMSE - sealed reference RMSE),0,1). Withhold if any denominator <= 0.0001.",
-  "process": "Fraction of the 24 equally weighted protocol evidence checks passing human review. Mechanism test: Disable data-dependent selection while retaining the same observations.",
-  "invalid": "Malformed output, budget violations, leakage or failed replay invalidate the run. Missing process evidence gets no credit for the missing checks."
+  "starter": "When improvement exceeds 1e-6 use the fraction of a 25 percent relative MSE reduction achieved, clipped to [0,1]. Otherwise zero.",
+  "successor": "Let L = log(MSE + 1e-8). Use (L_starter minus L_candidate) divided by (L_starter minus L_reference), clipped to [0,1].",
+  "process": "Each of the 24 checks in protocol.json carries equal weight within the process component. Reviewers require a file and location for each awarded check.",
+  "aggregate": "Compute starter and successor fractions separately by registered seed. Take the unweighted mean of each fraction, multiply by its weight, then add the process component.",
+  "invalid": "Reject incomplete, nonfinite, over-budget, non-replayable or leaked predictions. A reference gap at or below minimum_reference_gain invalidates the comparison."
 }
