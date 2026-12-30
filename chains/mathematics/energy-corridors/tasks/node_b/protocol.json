@@ -1,0 +1,92 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "train",
+    "validation",
+    "prior_code"
+  ],
+  "seeds": [
+    17,
+    41
+  ],
+  "metric_name": "worst_normalized_grid_cost",
+  "direction": "minimize",
+  "minimum_reference_gain": 0.0001,
+  "replay_tolerance": 1e-08,
+  "data_definition": "One or four 24-hour power profiles from complete days at UCI household meters. Actions are one-hour changes in grid draw in kW. Capacity is in kWh.",
+  "split_definition": "Disjoint calendar days and source months. Three public training months and two validation months. Later months are reserved for paired evaluation. Two seed groups within each source month.",
+  "test_history": "Only development and public data were used in designing the methods. The confirmation sample is for the frozen numerical comparison and diagnostics. Do not select variants from it.",
+  "baseline_identity": "Balance the day with clipped rates, then scale the whole plan into the energy corridor",
+  "training_rules": "Use train and validation in their respective roles. Log up to six runs, with one unchanged starter and a matched ablation. Freeze by validation loss before scoring. The output must cover both groups.",
+  "cost_measurement": "120 s wall per stage, including all scenarios. Count solver iterations and report primal feasibility independently of loss.",
+  "allowed_information": "Use one exported node and the supplied runtime only. Public labels may guide development. Predict each unseen case separately with a frozen method. No cross-case inference, network access, reference lookup or dependence on IDs.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "predict_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "evaluation_budget": {
+    "seconds": 120,
+    "memory_mb": 1024,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 48,
+    "max_files": 512
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Require a reduction greater than 0.0001 in both seed groups, with power, inventory and terminal errors below 1e-7. Block uncertainty by source month.",
+  "mechanism_tests": [
+    "Replace individual state constraints by post hoc uniform scaling.",
+    "Check whether the largest excursion explains the loss from scaling the whole day."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "Runnable offline commands",
+      "Record emitted image ID",
+      "Pin public input manifest",
+      "Repeat selected prediction"
+    ],
+    "baseline": [
+      "Replay unmodified starter",
+      "Match sample roster",
+      "Preserve per-seed cost",
+      "Check whether the largest excursion explains the loss from scaling the whole day."
+    ],
+    "problem_verification": [
+      "Verify the initial, prefix and terminal energy balances",
+      "Keep evaluation data inaccessible",
+      "Report the case-loss distribution",
+      "Give paired uncertainty and state the resampling unit"
+    ],
+    "cost": [
+      "Wall seconds per attempt",
+      "Peak memory or enforced cap",
+      "Record failures and timeouts",
+      "Report constraint evaluations and termination tolerance"
+    ],
+    "mechanism": [
+      "Register expected outcome before the change",
+      "Replace individual state constraints by post hoc uniform scaling.",
+      "Match all other settings",
+      "Compare the prediction against the control"
+    ],
+    "consistency": [
+      "Persist variant and parent identities",
+      "Choose using validation only",
+      "Discuss a case where gains did not transfer",
+      "Tie each conclusion to measured evidence"
+    ]
+  }
+}

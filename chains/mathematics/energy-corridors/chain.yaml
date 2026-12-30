@@ -1,0 +1,40 @@
+id: energy-corridors
+question: How much does a load-leveling schedule lose when cumulative energy limits become active and a single plan
+  must handle several days?
+domain: mathematics
+version: candidate-v1
+metric: worst_normalized_grid_cost
+direction: minimize
+seeds:
+- 17
+- 41
+platform: linux/amd64
+verified_image_id: sha256:6b51c76f661d28450acc4299ffdd903ad216297fa5bd1dc16e9fd28e3647c5a0
+manifest_digest: sha256:47f783dd7ea603fd5b0f507265e7a550354457cf0788385a02020e568142ee60
+distribution: Disjoint calendar days and source months. Three public training months and two validation months.
+  Later months are reserved for paired evaluation. Two seed groups within each source month.
+nodes:
+- id: node_a
+  position: beginning
+  starter: Balance disjoint pairs of neighboring hours
+  change: One measured day and ample energy capacity, with power and terminal constraints.
+  cutoff: A feasible adjacent-pair schedule.
+  sources:
+  - https://doi.org/10.24432/C58K54
+  - https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf
+- id: node_b
+  position: middle
+  starter: Balance the day with clipped rates, then scale the whole plan into the energy corridor
+  change: Cumulative energy boundaries now bind during the day.
+  cutoff: A single-level balancing policy with uniform contraction.
+  sources:
+  - https://web.stanford.edu/~boyd/papers/pdf/dyn_ener_man.pdf
+  - https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf
+- id: node_c
+  position: end
+  starter: Solve the constrained quadratic program on the average profile
+  change: The same schedule must cover four different observed days. Each is normalized by its own cost.
+  cutoff: A mean-day optimizer and the individual scenario observations.
+  sources:
+  - https://web.stanford.edu/~boyd/papers/pdf/dyn_ener_man.pdf
+  - https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf
