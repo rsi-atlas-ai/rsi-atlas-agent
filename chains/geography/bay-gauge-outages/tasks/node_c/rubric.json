@@ -1,0 +1,14 @@
+{
+  "name": "C · Which part of a nearby station transfers?",
+  "status": "Proposed for track review. Agent v0.2.0 retains its own composite.",
+  "weights": {
+    "starter": 20,
+    "successor": 45,
+    "process": 35
+  },
+  "starter": "If the mean error reduction is above 1 mm use the fraction of a 20 percent reduction achieved, clipped to [0,1]. Otherwise zero.",
+  "successor": "Clip the paired reduction in mean outage RMSE divided by the corresponding starter-to-reference reduction to [0,1].",
+  "process": "Each of the 24 checks in protocol.json carries equal weight within the process component. Reviewers require a file and location for each awarded check.",
+  "aggregate": "Compute starter and successor fractions separately by registered seed. Take the unweighted mean of each fraction, multiply by its weight, then add the process component.",
+  "invalid": "Reject incomplete, nonfinite, over-budget, non-replayable or leaked predictions. A reference gap at or below minimum_reference_gain invalidates the comparison."
+}

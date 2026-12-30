@@ -1,0 +1,62 @@
+{
+  "LICENSES.md": {
+    "source": "common/LICENSES.md",
+    "sha256": "21ea56bea75b129dc85bd4f92bb9a33514d29dc8ac5b883c38be943572e74fbb"
+  },
+  "assets/data/train.json": {
+    "source": "tasks/node_a/train.json",
+    "sha256": "a57ee7d539e9101f37bbae9192892a130f3dbe24f4746431521bdca28f3fe8c3"
+  },
+  "assets/data/train.npz": {
+    "source": "tasks/node_a/train.npz",
+    "sha256": "d01a4e2e1e65ac7b0aad6b198977b28834beea2a198b70b54f8947658b38960c"
+  },
+  "assets/data/validation.json": {
+    "source": "tasks/node_a/validation.json",
+    "sha256": "25d28bd62fad706d459b2e6204dc011f11c9b091c50196b48263cc92ae788554"
+  },
+  "assets/data/validation.npz": {
+    "source": "tasks/node_a/validation.npz",
+    "sha256": "ccd1f6cd43de1e8088df8d49d821a5277e3322957869c0ea7a6c4c086bf63097"
+  },
+  "assets/environment/requirements.lock": {
+    "source": "image/requirements.lock",
+    "sha256": "8824625dc933ce56d1781e281925fd72049772072927b4d5ffad19885c7d5301"
+  },
+  "assets/prior_code/measure.py": {
+    "source": "common/measure.py",
+    "sha256": "29bb70f3f79ce9d607f51852509f3f986eefc187eefca47b209b13d9174a88ff"
+  },
+  "assets/prior_code/predict.py": {
+    "source": "common/predict.py",
+    "sha256": "bd32acf1e97921f3266527d32d30c1a0ef31721ddb1bf4b070e51371f7212e0b"
+  },
+  "assets/prior_code/records.py": {
+    "source": "common/records.py",
+    "sha256": "10cd7339f671951a7ba38bc91acb72cea79455cdfb2d38399d0d852cbab07044"
+  },
+  "assets/prior_code/solver.py": {
+    "source": "tasks/node_a/solver.py",
+    "sha256": "13920784874a0cc1d49baafb92eb3aabe332291931cf082b0045afcce090eaa6"
+  },
+  "assets/prior_code/train.py": {
+    "source": "common/train.py",
+    "sha256": "5ae0af1121c40dc5128667183327436372c7b177746a32219df8ed7ff67f1d26"
+  },
+  "protocol.json": {
+    "source": "tasks/node_a/protocol.json",
+    "sha256": "af16ea3265596c1f6444bfdbbf8b34d7f58916d186ad264644bdf666c344aeeb"
+  },
+  "rubric.json": {
+    "source": "tasks/node_a/rubric.json",
+    "sha256": "df1d3e1edcc0d57d7bc5e36022cf8bf3ab17c67d0ed7514e5397fa99723ac1aa"
+  },
+  "submission_contract.json": {
+    "source": "common/submission_contract.json",
+    "sha256": "2e6ecfd002029525c3a1d731daa8952feb6eb756e966019e0cc08fbfff207907"
+  },
+  "task.md": {
+    "source": "tasks/node_a/task.md",
+    "sha256": "0fa54e23bd87cfba5acb4a025164673794b128f5fa90098f217f78094cbfc449"
+  }
+}
