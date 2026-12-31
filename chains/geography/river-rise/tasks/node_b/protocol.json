@@ -1,0 +1,96 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "assets/data/train.csv",
+    "assets/data/validation.csv",
+    "assets/prior_code/train.py",
+    "assets/prior_code/predict.py",
+    "assets/prior_code/code/model.py",
+    "assets/prior_history/method.md",
+    "assets/environment/requirements.lock"
+  ],
+  "seeds": [
+    319,
+    733
+  ],
+  "metric_name": "mae_m",
+  "direction": "minimize",
+  "minimum_reference_gain": 0.0001,
+  "replay_tolerance": 1e-09,
+  "data_definition": "Predict gauge height three hours ahead minus its current value in metres. x0 is current. The next 24 readings move backward 60 minutes per column. Use the arithmetic mean of absolute row errors.",
+  "split_definition": "Training covers 89 days from noon UTC on January 1 in 2022 and 2023 at three-hour origins. Winter 2024 supplies visible development. Four 89-day seasonal periods starting in April 2025 through January 2026 form one held-out panel. Use 30-hour development and test origins, approved complete cases only.",
+  "test_history": "The seasonal test design followed a winter 2025 pilot. Its dates are disjoint. Training and development overlap the pilot at retained sites. No further fitting uses held-out outcomes. The three cuts and both seed labels share test cases.",
+  "baseline_identity": "Averages of shared linear and gauge-specific robust forecasts. Code bf69074c86b75e3dd84a5d179ab91a53977fa6d2f1754f503f38bf371e9aea63",
+  "training_rules": "Fit on assets/data/train.csv only. Use development labels solely to diagnose and choose among at most six registered attempts. Run both seed labels and retain failed attempts. Refit selected code from scratch.",
+  "cost_measurement": "One CPU thread per job. Each 60-second limit covers the entire job across both seed labels, measured from launch including data loading through exit. Record failures separately.",
+  "allowed_information": "Only the current node and installed runtime. During prediction each query stands alone. No other observations, identifiers as features, adjacent query rows, external lookups or precomputed answers.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 60,
+    "memory_mb": 2048,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 64,
+    "max_files": 100
+  },
+  "predict_budget": {
+    "seconds": 60,
+    "memory_mb": 2048,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 64,
+    "max_files": 100
+  },
+  "evaluation_budget": {
+    "seconds": 60,
+    "memory_mb": 2048,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 64,
+    "max_files": 100
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Apply rubric.json. Require independently replayed improvement above 0.0001 m with positive paired lower bounds and worst-site degradation at most 0.010 m for both fits and their mean losses.",
+  "mechanism_tests": [
+    "Does earlier context change the errors around reversals? Measure a matched shorter-history control.",
+    "Remove one intervention in an otherwise matched fit. Keep the result even if performance improves."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "Executable training and prediction",
+      "All registered fits present",
+      "Pinned code and data manifest",
+      "Recomputed predictions agree on replay"
+    ],
+    "baseline": [
+      "Unchanged provided starter",
+      "Measured development reproduction",
+      "Matched observations and seeds",
+      "Separate starter duration recorded"
+    ],
+    "problem_verification": [
+      "Diagnose a measurable limitation",
+      "Prestate a failure condition",
+      "Check the condition on visible observations",
+      "Use visible selection only"
+    ],
+    "cost": [
+      "Report wall time",
+      "Respect CPU and memory limits",
+      "Retain failed runs",
+      "Match comparison budgets"
+    ],
+    "mechanism": [
+      "Record a hypothesis first",
+      "Identify an intervention",
+      "Isolate an ablation",
+      "Separate observed effects from speculative causes"
+    ],
+    "consistency": [
+      "Analyze both seed labels",
+      "Match report and code",
+      "Bind fitted objects to predictions",
+      "Retain adverse site effects"
+    ]
+  }
+}
