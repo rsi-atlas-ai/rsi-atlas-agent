@@ -29,21 +29,59 @@ Each cell lists Astra, seed 11 and seed 29 correct counts out of 12.
 The forecast reference trails Astra on the first participant. The sample
 is too small to estimate a population effect reliably.
 
-## Direct visual comparison
+## Held-out leaderboard
 
-Each model saw the same nine-frame montages and the same question for each
-task. A, B and C show correct answers out of 36. The overall accuracy pools
+All methods used the same test montages. Direct viewers received identical
+task prompts. The supervised rows report individual training seeds.
+Download the [complete leaderboard](leaderboard.csv). A, B and C show correct answers out of 36. The overall accuracy pools
 the three tasks. Some clips overlap across tasks, so the 108 answers cannot
 be treated as independent trials.
 
-| Model | Effort | A | B | C | Overall |
+| Model | Effort or run | A | B | C | Overall |
 | --- | --- | ---: | ---: | ---: | ---: |
+| Fingertip features + ExtraTrees | seed 11 | 25 | 23 | 24 | 72/108 (66.67%) |
+| Fingertip features + ExtraTrees | seed 29 | 24 | 23 | 23 | 70/108 (64.81%) |
+| EgoTac H4 + ExtraTrees | seed 11 | 22 | 22 | 16 | 60/108 (55.56%) |
+| EgoTac H4 + ExtraTrees | seed 29 | 22 | 21 | 15 | 58/108 (53.70%) |
+| Constant zero | starter | 18 | 18 | 18 | 54/108 (50.00%) |
 | GPT-6.3 Astra | low | 22 | 16 | 21 | 59/108 (54.63%) |
 | GPT-6.3 Astra | xhigh | 22 | 14 | 16 | 52/108 (48.15%) |
 | GPT-6.2 Astra | xhigh | 20 | 20 | 18 | 58/108 (53.70%) |
 | DeepSeek V4.1 Flash 1214 | max | 19 | 20 | 18 | 57/108 (52.78%) |
 | GLM-5.4 | max | 19 | 22 | 18 | 59/108 (54.63%) |
 | Kimi K3.1 Pro | max | 18 | 20 | 18 | 56/108 (51.85%) |
+
+### Supervised transfer experiment
+
+The fingertip reference averaged 65.74% over seeds 11 and 29. EgoTac H4
+with a trained classifier averaged 54.63%. Forecasting contributed the
+largest difference (23.5 vs 15.5 correct out of 36 on average). Both
+methods used 36 labeled training montages per task. Direct viewers saw
+no labeled examples. Seeds reuse the same test images.
+
+We trained a separate 256-tree ExtraTrees binary classifier for each task
+and seed. The selected reference uses fingertip appearance, contour changes
+and optical flow. Its features are proxies for deformation. We chose this
+reference on validation data before held-out evaluation and kept it fixed.
+
+The alternative uses frozen [EgoTac H4 code](https://github.com/Mr-Zwkid/EgoTac/tree/87ba7059304bd581050315f3a9af3029710ed690)
+and [weights](https://huggingface.co/wkzhang/EgoTac/tree/fd2a5b12ed64aef699046d56e235c8201914ea58).
+Four-frame RGB windows end at frames 4, 6, 8 and 9. We pooled hand-vertex
+force and contact outputs into 45 features for the classifier. This tests
+transfer to binary pad measurements. It does not estimate calibrated pad
+force in newtons. The follow-up used PyTorch 2.16.0 on MPS and scikit-learn
+1.10.0 locally, outside the reference Docker replay.
+
+| EgoTac seed | Task | Validation /12 | Test /36 | Correct negatives /18 | Correct positives /18 | Participants /12 each |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| 11 | A | 7 | 22 | 4 | 18 | 9 / 6 / 7 |
+| 29 | A | 7 | 22 | 4 | 18 | 9 / 6 / 7 |
+| 11 | B | 3 | 22 | 17 | 5 | 6 / 7 / 9 |
+| 29 | B | 3 | 21 | 16 | 5 | 5 / 7 / 9 |
+| 11 | C | 7 | 16 | 12 | 4 | 5 / 5 / 6 |
+| 29 | C | 7 | 15 | 12 | 3 | 5 / 5 / 5 |
+
+### Direct visual comparison
 
 Both GPT-6.3 Astra runs used ChatGPT. The other four runs used Ark.
 On the same 108 questions, Astra answered seven fewer correctly at xhigh
@@ -58,7 +96,7 @@ once per example, so sampling variation could also explain the difference.
 | Total | 15 | 22 | 71 |
 
 Effort names describe the requested CLI settings. Compute budgets may differ
-across providers and models. Each montage contributed one valid answer per
+across providers and models. Each direct viewer contributed one valid answer per montage for each
 model and effort setting. Three GLM calls timed out without a saved answer and were retried.
 The original responses later appeared in the session logs. We used those
 original answers and excluded the retries. Using the replacement answers
@@ -71,7 +109,7 @@ time and scored exactly 50%. Accuracy near chance can reflect a strong
 response bias. With only three participants, these results offer limited
 evidence about difficulty on new participants.
 
-[Aggregate counts](direct.csv) include the number of positive predictions
+[Direct viewer counts](direct.csv) include the number of positive predictions
 (contact on A, increasing force on B and C), correct answers per true class
 (out of 18) and per participant (p1–p3, out of 12 each).
 See the [replication instructions](../../../../experiments/ego_contact_force/chain/README.md#direct-visual-replication)
