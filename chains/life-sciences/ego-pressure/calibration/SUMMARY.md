@@ -12,8 +12,9 @@ Reserve new participants before independent calibration.
 | B · recent loading | 18 | 16 | 23 | 23 | 22 | 21 |
 | C · future loading | 18 | 21 | 24 | 23 | 18 | 17 |
 
-All entries are correct answers out of 36. The two reference columns are
-training seeds on the same images. Each control changes the visual input
+All entries are correct answers out of 36. The two reference columns use the
+fingertip ExtraTrees classifier trained on three participants with different
+random seeds. Each control changes the visual input
 at prediction time only, as specified in chain.yaml. Masking input tiles
 can itself shift the image distribution. On B, reversing history costs just
 one or two correct answers, so temporal order alone is a weak explanation
@@ -30,6 +31,22 @@ The forecast reference trails Astra on the first participant. The sample
 is too small to estimate a population effect reliably.
 
 ## Held-out leaderboard
+
+**Fingertip features + ExtraTrees** uses scikit-learn 1.10.0's
+`sklearn.ensemble.ExtraTreesClassifier` (256 extremely randomized decision
+trees) trained from scratch. There is no pretrained backbone. A fixed
+image-processing pipeline converts nine RGB frames to 376 values. Of
+these, 240 summarize fingertip appearance and contour changes, and 136
+describe motion using Lucas–Kanade optical flow and fingertip displacement.
+These visual cues approximate deformation. The only fitted component is
+the classifier, which averages the trees' class probabilities.
+
+We fit a separate binary classifier for each task and seed (11 and 29),
+using 36 or 72 labeled clips per task. A predicts contact, B predicts a
+recent force increase and C predicts a future increase. Sensor readings
+supply the training labels only. The **EgoTac H4 + ExtraTrees** rows use
+the same classifier settings with 45 features from frozen EgoTac weights.
+The **constant zero** starter always returns 0.
 
 All methods used the same test montages. Direct viewers received identical
 task prompts. The supervised rows report individual training seeds.
@@ -94,10 +111,8 @@ largest difference (23.5 vs 15.5 correct out of 36 on average). Both
 methods used 36 labeled training montages per task. Direct viewers saw
 no labeled examples. Seeds reuse the same test images.
 
-We trained a separate 256-tree ExtraTrees binary classifier for each task
-and seed. The selected reference uses fingertip appearance, contour changes
-and optical flow. Its features are proxies for deformation. We chose this
-reference on validation data before held-out evaluation and kept it fixed.
+We selected the fingertip reference on validation data before held-out
+evaluation and kept the feature design and classifier settings fixed.
 
 The alternative uses frozen [EgoTac H4 code](https://github.com/Mr-Zwkid/EgoTac/tree/87ba7059304bd581050315f3a9af3029710ed690)
 and [weights](https://huggingface.co/wkzhang/EgoTac/tree/fd2a5b12ed64aef699046d56e235c8201914ea58).
