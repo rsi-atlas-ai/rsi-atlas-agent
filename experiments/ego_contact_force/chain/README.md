@@ -70,12 +70,11 @@ the same saved predictions should produce identical scores.
 
 ## Release status
 
-This is a development pilot. The separate offline solver contract registers
-seeds 11 and 29. Formal intake requires a qualified reference above baseline
-for both seeds, a Docker image identity from actual execution and private
-evaluation assets. The nine-frame pilot has no calibrated reference yet.
-The existing four-frame regression controls use a different input and metric.
-Keep raw responses, logs, label maps, evaluator and held-out inputs private.
+The [v2 research chain](../../../chains/life-sciences/ego-pressure/) uses three new
+evaluation participants. All three packages passed local structural checks.
+See the [Docker replay summary](../../../chains/life-sciences/ego-pressure/calibration/SUMMARY.md)
+for reference results and remaining review steps. The following section
+documents the earlier single-participant pilot.
 
 ## Local replay on a fifth participant
 

@@ -83,7 +83,7 @@ def describe(base, node):
         "schema": "rsi_atlas_task_v1",
         "task_id": "egopressure-" + node.lower(),
         "title": title,
-        "version": "pilot-v1",
+        "version": "pilot-v2",
         "synthetic": False,
         "task_type": "generic_research",
         "source_note": f"eth-siplab/EgoPressure@{REVISION}, CC BY-NC-SA 4.0",
@@ -99,8 +99,8 @@ def describe(base, node):
         "minimum_reference_gain": 0.5,
         "replay_tolerance": 1e-6,
         "data_definition": f"9 RGB frames at 30 Hz. Label 1 iff {rule}.",
-        "split_definition": "Three training participants, one validation, one evaluation. No shared participant.",
-        "test_history": "Local development pilot on public data. Retire evaluation clips before a blind release.",
+        "split_definition": "Three training participants, one validation, three different evaluation participants. Twelve samples per person per task.",
+        "test_history": "First evaluation of the frozen candidate on three fresh participants. Retire for subsequent tuning and official calibration.",
         "baseline_identity": "Always output integer zero. Balanced labels give 50 percent accuracy.",
         "training_rules": "Fit on train only. Select on validation only. No network or subject metadata.",
         "paper_protocol_differences": "Binary pad-force tasks replace pressure-map regression.",
@@ -153,8 +153,8 @@ The two independent model calls are repetitions, not training seeds.
 ## Offline research submission
 
 Use assets/train and assets/validation (36 and 12 images respectively).
-Each labels.json maps the JPEG stem to 0 or 1. Evaluation uses 12 unlabeled
-images from another participant. Each hand contributes three cases per class
+Each labels.json maps the JPEG stem to 0 or 1. Evaluation uses 36 unlabeled
+images from three new participants. Each hand contributes three cases per class
 per participant. Use only pixels. Select by validation accuracy in percent
 (higher is better), breaking ties by shorter training time.
 
