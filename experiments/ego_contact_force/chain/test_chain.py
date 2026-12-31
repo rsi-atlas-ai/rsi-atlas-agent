@@ -1,4 +1,7 @@
+import tempfile
 import unittest
+from pathlib import Path
+from unittest.mock import patch
 
 import numpy as np
 
@@ -43,3 +46,33 @@ class DirectAnswers(unittest.TestCase):
         ):
             with self.assertRaises(ValueError):
                 compare(labels, [a, b], bad)
+
+
+class VisualRouting(unittest.TestCase):
+    def test_profile_is_passed_and_checked(self):
+        from chain.infer import infer
+
+        def respond(cmd, **kwargs):
+            self.assertEqual(cmd[cmd.index("-m") + 1], "gpt-6.2-astra")
+            self.assertIn('model_reasoning_effort="xhigh"', cmd)
+            self.assertEqual(Path(cmd[cmd.index("-i") + 1]).name, "clip.jpg")
+            kwargs["stdout"].write(
+                f"model: gpt-6.2-astra\nreasoning effort: {reported}\n"
+            )
+            Path(cmd[cmd.index("-o") + 1]).write_text('{"answer":0}')
+
+        with (
+            tempfile.TemporaryDirectory() as tmp,
+            patch("chain.infer.subprocess.run", side_effect=respond),
+        ):
+            root = Path(tmp)
+            for reported in ("xhigh", "low"):
+                image = root / (reported + ".jpg")
+                image.write_bytes(b"fixture")
+                if reported == "low":
+                    with self.assertRaises(ValueError):
+                        infer(image, "test", root, "astra62")
+                else:
+                    self.assertEqual(
+                        infer(image, "test", root, "astra62")["prediction"], 0
+                    )

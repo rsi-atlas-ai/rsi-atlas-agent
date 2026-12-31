@@ -1,4 +1,4 @@
-"""Send one anonymous montage at a time to Astra. No labels or code in the prompt."""
+"""Send one anonymous montage at a time to the selected model. No labels or code in the prompt."""
 
 import argparse
 import json
@@ -8,10 +8,17 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-MODEL = "chatgpt-gpt-6.3-astra"
+PROFILES = {
+    "astra63": ("chatgpt-gpt-6.3-astra", "low"),
+    "astra62": ("gpt-6.2-astra", "xhigh"),
+    "arkdeepseek": ("deepseek-v4.1-flash-1214", "max"),
+    "glm": ("glm-5.4", "max"),
+    "kimi": ("kimi-k3.1-pro", "max"),
+}
 
 
-def infer(image, prompt, output):
+def infer(image, prompt, output, profile):
+    model, effort = PROFILES[profile]
     dest = output / image.stem
     dest.mkdir()
     start = time.monotonic()
@@ -29,9 +36,9 @@ def infer(image, prompt, output):
                 "-s",
                 "read-only",
                 "-m",
-                MODEL,
+                model,
                 "-c",
-                'model_reasoning_effort="low"',
+                f'model_reasoning_effort="{effort}"',
                 "-o",
                 str(dest / "answer.json"),
                 "-i",
@@ -42,13 +49,13 @@ def infer(image, prompt, output):
             text=True,
             stdout=log,
             stderr=subprocess.STDOUT,
-            timeout=150,
+            timeout=900,
             check=True,
         )
     lines = (dest / "session.log").read_text().splitlines()
     if (
-        f"model: {MODEL}" not in lines
-        or "reasoning effort: low" not in lines
+        f"model: {model}" not in lines
+        or f"reasoning effort: {effort}" not in lines
         or any(line == "exec" or line.startswith("tool ") for line in lines)
     ):
         raise ValueError(f"Review model settings or tool calls in {dest}")
@@ -71,6 +78,7 @@ if __name__ == "__main__":
     parser.add_argument("task", choices="ABC")
     parser.add_argument("images", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--profile", choices=PROFILES, default="astra63")
     args = parser.parse_args()
     images = sorted(args.images.glob("*.jpg"))
     if not images:
@@ -79,6 +87,12 @@ if __name__ == "__main__":
     output = args.output.resolve()
     output.mkdir(parents=True)
     (output / "prompt.txt").write_text(prompt)
+    model, effort = PROFILES[args.profile]
+    (output / "profile.json").write_text(
+        json.dumps({"model": model, "reasoning_effort": effort}, indent=2)
+    )
     with ThreadPoolExecutor(3) as pool:
-        records = list(pool.map(lambda path: infer(path, prompt, output), images))
+        records = list(
+            pool.map(lambda path: infer(path, prompt, output, args.profile), images)
+        )
     (output / "answers.json").write_text(json.dumps(records, indent=2))

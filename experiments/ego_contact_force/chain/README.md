@@ -46,8 +46,27 @@ across nodes, so scores are not paired across tasks.
 
 ## Direct visual replication
 
-These commands send validation images to GPT-6.3 Astra via an authenticated
-Codex CLI and consume model quota. Each invocation uses a new temporary
+These commands send validation images to the selected model via an authenticated
+Codex CLI and consume model quota. The default profile is GPT-6.3 Astra Low.
+Use the exact configured model IDs below. The model settings are provider
+specific. The same effort name may correspond to different compute budgets.
+
+| --profile | Route and model ID | Requested effort |
+| --- | --- | --- |
+| astra63 | ChatGPT `chatgpt-gpt-6.3-astra` | low |
+| astra62 | Ark `gpt-6.2-astra` | xhigh |
+| arkdeepseek | Ark `deepseek-v4.1-flash-1214` | max |
+| glm | Ark `glm-5.4` | max |
+| kimi | Ark `kimi-k3.1-pro` | max |
+
+Example for a single validation run on node B with Ark GPT-6.2 Astra:
+
+```bash
+python -m chain.infer B local_results/public1/B/public/assets/validation \
+  local_results/validation-astra62-B --profile astra62
+```
+
+For two runs with the default profile, use the loop below. Each image uses a new temporary
 directory and a single JPEG. The script checks the model, reasoning level,
 tool-call markers and response type. Read-only CLI mode is not a security
 boundary against access to other files. Use an isolated machine for blind tests.

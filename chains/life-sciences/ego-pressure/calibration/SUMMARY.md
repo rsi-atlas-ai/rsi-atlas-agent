@@ -29,14 +29,50 @@ Each cell lists Astra, seed 11 and seed 29 correct counts out of 12.
 The forecast reference trails Astra on the first participant. The sample
 is too small to estimate a population effect reliably.
 
+## Direct visual comparison
+
+Each model saw the same nine-frame montages and the same question for each
+task. A, B and C show correct answers out of 36. The overall accuracy pools
+the three tasks. Some clips overlap across tasks, so the 108 answers cannot
+be treated as independent trials.
+
+| Model | Effort | A | B | C | Overall |
+| --- | --- | ---: | ---: | ---: | ---: |
+| GPT-6.3 Astra | low | 22 | 16 | 21 | 59/108 (54.63%) |
+| GPT-6.2 Astra | xhigh | 20 | 20 | 18 | 58/108 (53.70%) |
+| DeepSeek V4.1 Flash 1214 | max | 19 | 20 | 18 | 57/108 (52.78%) |
+| GLM-5.4 | max | 19 | 22 | 18 | 59/108 (54.63%) |
+| Kimi K3.1 Pro | max | 18 | 20 | 18 | 56/108 (51.85%) |
+
+The first row reuses the original ChatGPT run. The four new runs used Ark.
+Effort names describe the requested CLI settings. Compute budgets may differ
+across providers and models. Each montage contributed one valid answer per
+model. Three GLM calls timed out without a saved answer and were retried.
+The original responses later appeared in the session logs. We used those
+original answers and excluded the retries. Using the replacement answers
+on B would give 21/36 instead of 22/36.
+Session logs were checked for the model, effort and tool calls.
+
+On A, the four Ark models predicted contact on 34 to 36 of 36 images,
+although only 18 showed measured contact. Kimi answered “contact” every
+time and scored exactly 50%. Accuracy near chance can reflect a strong
+response bias. With only three participants, these results offer limited
+evidence about difficulty on new participants.
+
+[Aggregate counts](direct.csv) include the number of positive predictions
+(contact on A, increasing force on B and C), correct answers per true class
+(out of 18) and per participant (p1–p3, out of 12 each).
+See the [replication instructions](../../../../experiments/ego_contact_force/chain/README.md#direct-visual-replication)
+for model IDs and invocation examples.
+
 ## Protocol and scope
 
 - The supervised reference was chosen using only development data. Train and
   validation used three participants and one participant respectively. The
   prior one-person replication was excluded from this comparison.
-- The direct viewer used Codex CLI 0.163.0, GPT-6.3 Astra Low, a fixed node
+- The original direct viewer used Codex CLI 0.163.0, GPT-6.3 Astra Low, a fixed node
   prompt and one anonymized montage per call. It received no training data.
-  All 108 direct answers parsed. The comparison therefore also reflects access
+  All 108 Astra Low answers parsed. The comparison therefore also reflects access
   to supervision. It does not measure autonomous research performance.
 - The starter and reference each trained once per task with seeds 11 and 29.
   The repository DockerRunner executed two prediction and scoring passes per
