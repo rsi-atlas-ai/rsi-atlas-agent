@@ -39,15 +39,27 @@ be treated as independent trials.
 | Model | Effort | A | B | C | Overall |
 | --- | --- | ---: | ---: | ---: | ---: |
 | GPT-6.3 Astra | low | 22 | 16 | 21 | 59/108 (54.63%) |
+| GPT-6.3 Astra | xhigh | 22 | 14 | 16 | 52/108 (48.15%) |
 | GPT-6.2 Astra | xhigh | 20 | 20 | 18 | 58/108 (53.70%) |
 | DeepSeek V4.1 Flash 1214 | max | 19 | 20 | 18 | 57/108 (52.78%) |
 | GLM-5.4 | max | 19 | 22 | 18 | 59/108 (54.63%) |
 | Kimi K3.1 Pro | max | 18 | 20 | 18 | 56/108 (51.85%) |
 
-The first row reuses the original ChatGPT run. The four new runs used Ark.
+Both GPT-6.3 Astra runs used ChatGPT. The other four runs used Ark.
+On the same 108 questions, Astra answered seven fewer correctly at xhigh
+than at low. Five of those seven came from forecasting. Each setting ran
+once per example, so sampling variation could also explain the difference.
+
+| Task | Wrong at low, correct at xhigh | Correct at low, wrong at xhigh | Same answer |
+| --- | ---: | ---: | ---: |
+| A | 1 | 1 | 34 |
+| B | 7 | 9 | 20 |
+| C | 7 | 12 | 17 |
+| Total | 15 | 22 | 71 |
+
 Effort names describe the requested CLI settings. Compute budgets may differ
 across providers and models. Each montage contributed one valid answer per
-model. Three GLM calls timed out without a saved answer and were retried.
+model and effort setting. Three GLM calls timed out without a saved answer and were retried.
 The original responses later appeared in the session logs. We used those
 original answers and excluded the retries. Using the replacement answers
 on B would give 21/36 instead of 22/36.

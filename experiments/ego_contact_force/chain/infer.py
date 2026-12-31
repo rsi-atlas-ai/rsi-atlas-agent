@@ -10,6 +10,7 @@ from pathlib import Path
 
 PROFILES = {
     "astra63": ("chatgpt-gpt-6.3-astra", "low"),
+    "astra63-xhigh": ("chatgpt-gpt-6.3-astra", "xhigh"),
     "astra62": ("gpt-6.2-astra", "xhigh"),
     "arkdeepseek": ("deepseek-v4.1-flash-1214", "max"),
     "glm": ("glm-5.4", "max"),

@@ -54,10 +54,23 @@ specific. The same effort name may correspond to different compute budgets.
 | --profile | Route and model ID | Requested effort |
 | --- | --- | --- |
 | astra63 | ChatGPT `chatgpt-gpt-6.3-astra` | low |
+| astra63-xhigh | ChatGPT `chatgpt-gpt-6.3-astra` | xhigh |
 | astra62 | Ark `gpt-6.2-astra` | xhigh |
 | arkdeepseek | Ark `deepseek-v4.1-flash-1214` | max |
 | glm | Ark `glm-5.4` | max |
 | kimi | Ark `kimi-k3.1-pro` | max |
+
+To compare GPT-6.3 Astra at low and xhigh on identical validation images,
+run each profile once per task. Each call sends one montage.
+
+```bash
+for profile in astra63 astra63-xhigh; do
+  for task in A B C; do
+    python -m chain.infer "$task" "local_results/public1/$task/public/assets/validation" \
+      "local_results/validation-$profile-$task" --profile "$profile"
+  done
+done
+```
 
 Example for a single validation run on node B with Ark GPT-6.2 Astra:
 
