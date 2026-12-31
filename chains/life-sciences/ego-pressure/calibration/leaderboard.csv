@@ -3,10 +3,6 @@ Fingertip features + ExtraTrees,6 train / seed 11,29,31,26,86,108,79.63,sklearn.
 Fingertip features + ExtraTrees,6 train / seed 29,28,31,25,84,108,77.78,sklearn.ensemble.ExtraTreesClassifier (256 trees),376 handcrafted RGB features (no pretrained backbone)
 EgoTac H4 + ExtraTrees,6 train / seed 11,21,22,20,63,108,58.33,sklearn.ensemble.ExtraTreesClassifier (256 trees),45 frozen EgoTac H4 features
 EgoTac H4 + ExtraTrees,6 train / seed 29,24,22,18,64,108,59.26,sklearn.ensemble.ExtraTreesClassifier (256 trees),45 frozen EgoTac H4 features
-Fingertip features + ExtraTrees,3 train / seed 11,25,23,24,72,108,66.67,sklearn.ensemble.ExtraTreesClassifier (256 trees),376 handcrafted RGB features (no pretrained backbone)
-Fingertip features + ExtraTrees,3 train / seed 29,24,23,23,70,108,64.81,sklearn.ensemble.ExtraTreesClassifier (256 trees),376 handcrafted RGB features (no pretrained backbone)
-EgoTac H4 + ExtraTrees,3 train / seed 11,22,22,16,60,108,55.56,sklearn.ensemble.ExtraTreesClassifier (256 trees),45 frozen EgoTac H4 features
-EgoTac H4 + ExtraTrees,3 train / seed 29,22,21,15,58,108,53.70,sklearn.ensemble.ExtraTreesClassifier (256 trees),45 frozen EgoTac H4 features
 Constant zero,starter,18,18,18,54,108,50.00,,
 GPT-6.3 Astra,low,22,16,21,59,108,54.63,,
 GPT-6.3 Astra,xhigh,22,14,16,52,108,48.15,,
