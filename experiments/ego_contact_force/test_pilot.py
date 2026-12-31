@@ -80,6 +80,20 @@ class Checks(unittest.TestCase):
         rows,_=pilot.causal_features(ids,rgb,np.random.default_rng(7))
         self.assertEqual(rows[:3].tolist(),[7,8,16])
 
+    def test_forecast_cutoff(self):
+        ids = np.arange(24)
+        ids[11:] += 1
+        rgb = np.arange(24, dtype=np.float32)[:, None]
+        rows, features = pilot.causal_features(ids, rgb, np.random.default_rng(7), 3)
+        self.assertEqual(rows.tolist(), [10, 21, 22, 23])
+        np.testing.assert_equal(features['ordered'][0], [7, -1, -3, -7])
+        rgb[8:] = 999
+        _, changed = pilot.causal_features(ids, rgb, np.random.default_rng(7), 3)
+        for mode in pilot.MODES:
+            np.testing.assert_equal(features[mode][0], changed[mode][0])
+        with self.assertRaises(ValueError):
+            pilot.causal_features(ids, rgb, np.random.default_rng(7), -1)
+
     def test_metrics(self):
         y=np.r_[np.arange(1,16),np.arange(14,0,-1)].astype(float)
         frames={'id':np.arange(len(y)),'y':y}

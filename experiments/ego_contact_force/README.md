@@ -1,17 +1,15 @@
-# 第一视角视频能否看出手指在加力还是卸力？
+# RSI for Bio 生物力学预实验
 
-**研究预实验 v0.1 | 2026-12-30 | 单机 CPU**
+仅凭第一视角视频，能否预测手指按压触板时的法向力？我们用 EgoPressure 的头戴相机画面估计当前受力，并预测约 100 毫秒后的受力。触板传感器记录整块板上的法向合力，因此多人或多指同时按压时，无法从这个标签分出单根手指的贡献。
 
-固定在同一块触板上，用食指按压。当手指已经接触表面，按时间顺序观察运动是否比看当前帧或看一组打乱的历史帧更能估准当前的力？这个预实验提供数据读取、5 个轻量对照、评分和合成数据测试。
-
-本目录用于独立研究，尚未完成 RSI-Atlas 正式校准。测试覆盖合成 Parquet 样本和本地计算，真实数据下载与模型效果还未验证。候选假设、指标及对照见[研究设计](protocol.md)。
+实验比较了五种方法，重点考察按时间顺序输入历史帧能否降低持续接触期间的平均绝对误差。详见[研究设计](protocol.md)。本实验独立运行，尚未完成 RSI-Atlas 正式校准。
 
 ## 快速运行
 
 参考环境为 Python 3.12。在线下载需要能访问 Hugging Face，遵循 [数据使用条件](https://huggingface.co/datasets/eth-siplab/EgoPressure)。数据为 CC BY-NC-SA 4.0，按非商业研究用途开展。脚本不请求 MANO 注释。仓库不包含实验数据。
 
 ```bash
-git clone --single-branch --branch research/ego-contact-force https://github.com/shirou10086/rsi-atlas-agent.git
+git clone --single-branch --branch jinli https://github.com/shirou10086/rsi-atlas-agent.git
 cd rsi-atlas-agent/experiments/ego_contact_force
 python3 -m venv .venv
 source .venv/bin/activate
@@ -35,6 +33,12 @@ python pilot.py fetch --preset mini
 python pilot.py run --preset mini
 ```
 
+默认命令估计当前帧的力。要预测 3 帧后的力，可以在同一批数据上运行下面的命令。脚本会把结果单独写入 `local_results/mini_dev_h3`，并在摘要中记录 `horizon_frames`。
+
+```bash
+python pilot.py run --preset mini --horizon 3
+```
+
 **第三步，扩到 21 人。** 完整食指子集请求 126 段的 252 个分片。先看一个人下载的实际大小再安排磁盘空间。训练和验证与 mini 的角色划分不同，测试人员从未出现在 mini 中。
 
 ```bash
@@ -52,6 +56,20 @@ python pilot.py run --preset full --split test
 ```
 
 脚本不会覆盖已有结果。重复运行时用 --out 指定新目录。与默认值不同的参数需在最终测试命令中显式传入。开发流程中请勿将 local_data、local_results、缓存或下载凭证加入公开仓库。
+
+## AutoDL 数据目录
+
+在已安装 Isaac Sim 的机器上，可以用独立的 Python 3.12 虚拟环境运行上述命令。进入本实验目录并激活虚拟环境后，执行以下命令即可将原始分片、下载缓存和实验结果保存在项目代码之外。这里用数据集提交号固定下载版本。
+
+```bash
+work=/root/autodl-tmp/rsi-forbio/jinli
+mkdir -p "$work/egopressure" "$work/runs" "$work/isaacsim"
+export HF_HOME="$work/hf"
+python pilot.py fetch --root "$work/egopressure" --preset smoke --revision cea37de99be44078f0e4b9796fd6f614d9110dc2
+python pilot.py run --root "$work/egopressure" --preset smoke --out "$work/runs/smoke"
+```
+
+`isaacsim/` 留给仿真数据。真实视频实验只读取 `egopressure/`，无需启动仿真器。
 
 ## 结果怎么读
 

@@ -89,18 +89,23 @@ def read_sequence(folder):
     return ids, rgb, force, len(forces)
 
 
-def causal_features(ids, rgb, rng):
+def causal_features(ids, rgb, rng, horizon=0):
     """Only image pixels and frame indices enter this function. No labels or filenames."""
     if (np.diff(ids) <= 0).any():
         raise ValueError('Frame IDs must increase')
-    last = np.arange(max(LAGS), len(ids))
-    last = last[ids[last] - ids[last-max(LAGS)] == max(LAGS)]
+    if horizon < 0:
+        raise ValueError('Forecast horizon cannot be negative')
+    # Require a continuous timeline through the target, but stop pixels at the cutoff.
+    span = max(LAGS) + horizon
+    targets = np.arange(span, len(ids))
+    targets = targets[ids[targets] - ids[targets - span] == span]
+    last = targets - horizon
     now = rgb[last]
     diffs = np.stack([rgb[last - lag] - now for lag in LAGS[1:]], axis=1)
     # Fresh independent permutation per window; keep the current frame fixed.
     perm = rng.random(diffs.shape[:2]).argsort(axis=1)
     shuffled = np.take_along_axis(diffs, perm[:, :, None], axis=1)
-    return last, {'single': now,
+    return targets, {'single': now,
                   'ordered': np.column_stack([now, diffs.reshape(len(last), 3 * rgb.shape[1])]),
                   'pooled': np.column_stack([now, np.tile(diffs.mean(axis=1), (1, 3))]),
                   'shuffled': np.column_stack([now, shuffled.reshape(len(last), 3 * rgb.shape[1])])}
@@ -162,7 +167,7 @@ def write_csv(path, rows):
         w.writerows(rows)
 
 
-def run(root, output, preset, subset, threshold=.2, margin=.2, alpha=10., seed=SEED):
+def run(root, output, preset, subset, threshold=.2, margin=.2, alpha=10., seed=SEED, horizon=0):
     if threshold<=0 or margin<=0 or alpha<=0 or not np.isfinite([threshold,margin,alpha]).all():
         raise ValueError('Thresholds and regularization must be finite and positive')
     if subset == 'test' and preset != 'full':
@@ -176,7 +181,7 @@ def run(root, output, preset, subset, threshold=.2, margin=.2, alpha=10., seed=S
         if role not in ('train',subset):
             continue
         ids, rgb, force, nf = read_sequence(root / rel)
-        rows, xs = causal_features(ids, rgb, rng)
+        rows, xs = causal_features(ids, rgb, rng, horizon)
         y = force[rows]
         ok = np.isfinite(y)
         audit.append(dict(subject=sub, role=role, hand=side, condition=level, rgb=len(ids),
@@ -199,10 +204,10 @@ def run(root, output, preset, subset, threshold=.2, margin=.2, alpha=10., seed=S
                     stats[key][1] += z.T@y[ok]
         else:
             records.append((sub, side, level, dict(id=ids[rows], y=y), xs))
-    output.mkdir(parents=True, exist_ok=True)
+    output.mkdir(parents=True)
     write_csv(output/'audit.csv', audit)
     revfile = root/'pilot_revision.txt'
-    result = dict(preset=preset, subset=subset, lags=LAGS, seed=seed, contact_N=threshold,
+    result = dict(preset=preset, subset=subset, lags=LAGS, horizon_frames=horizon, seed=seed, contact_N=threshold,
                   change_N=margin, alpha=alpha, dataset=REPO,
                   revision=revfile.read_text().strip() if revfile.exists() else 'local/unverified')
     if preset=='smoke':
@@ -269,16 +274,19 @@ def main():
     p.add_argument('--contact', type=float, default=.2)
     p.add_argument('--margin', type=float, default=.2)
     p.add_argument('--alpha', type=float, default=10.)
+    p.add_argument('--horizon', type=int, choices=(0, 3), default=0,
+                   help='Predict normal force this many frames after the last RGB input')
     p.add_argument('--seed', type=int, default=SEED, help='History shuffle seed')
     a=p.parse_args()
     if a.action=='fetch':
         fetch(a.root, a.preset, a.revision)
         return
-    dest=a.out or Path('local_results')/(a.preset+'_'+a.split)
+    suffix = f'_h{a.horizon}' if a.horizon else ''
+    dest=a.out or Path('local_results')/(a.preset+'_'+a.split+suffix)
     if dest.exists():
         p.error('Output exists. Set --out to a fresh path to preserve the previous run.')
     with threadpool_limits(limits=4):
-        print(json.dumps(run(a.root,dest,a.preset,a.split,a.contact,a.margin,a.alpha,a.seed),indent=2))
+        print(json.dumps(run(a.root,dest,a.preset,a.split,a.contact,a.margin,a.alpha,a.seed,a.horizon),indent=2))
 
 
 if __name__=='__main__':
