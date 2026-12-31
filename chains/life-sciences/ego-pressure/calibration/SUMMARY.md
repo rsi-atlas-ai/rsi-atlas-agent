@@ -39,10 +39,14 @@ be treated as independent trials.
 
 | Model | Effort or run | A | B | C | Overall |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Fingertip features + ExtraTrees | seed 11 | 25 | 23 | 24 | 72/108 (66.67%) |
-| Fingertip features + ExtraTrees | seed 29 | 24 | 23 | 23 | 70/108 (64.81%) |
-| EgoTac H4 + ExtraTrees | seed 11 | 22 | 22 | 16 | 60/108 (55.56%) |
-| EgoTac H4 + ExtraTrees | seed 29 | 22 | 21 | 15 | 58/108 (53.70%) |
+| Fingertip features + ExtraTrees | 6 train / seed 11 | 29 | 31 | 26 | 86/108 (79.63%) |
+| Fingertip features + ExtraTrees | 6 train / seed 29 | 28 | 31 | 25 | 84/108 (77.78%) |
+| EgoTac H4 + ExtraTrees | 6 train / seed 11 | 21 | 22 | 20 | 63/108 (58.33%) |
+| EgoTac H4 + ExtraTrees | 6 train / seed 29 | 24 | 22 | 18 | 64/108 (59.26%) |
+| Fingertip features + ExtraTrees | 3 train / seed 11 | 25 | 23 | 24 | 72/108 (66.67%) |
+| Fingertip features + ExtraTrees | 3 train / seed 29 | 24 | 23 | 23 | 70/108 (64.81%) |
+| EgoTac H4 + ExtraTrees | 3 train / seed 11 | 22 | 22 | 16 | 60/108 (55.56%) |
+| EgoTac H4 + ExtraTrees | 3 train / seed 29 | 22 | 21 | 15 | 58/108 (53.70%) |
 | Constant zero | starter | 18 | 18 | 18 | 54/108 (50.00%) |
 | GPT-6.3 Astra | low | 22 | 16 | 21 | 59/108 (54.63%) |
 | GPT-6.3 Astra | xhigh | 22 | 14 | 16 | 52/108 (48.15%) |
@@ -51,7 +55,38 @@ be treated as independent trials.
 | GLM-5.4 | max | 19 | 22 | 18 | 59/108 (54.63%) |
 | Kimi K3.1 Pro | max | 18 | 20 | 18 | 56/108 (51.85%) |
 
-### Supervised transfer experiment
+### Training set expansion
+
+We added three participants to the original three for training only.
+Each task now has 72 labeled examples, with three examples per hand and
+class per participant. Validation (one participant, 12 examples per task)
+and evaluation (three other participants, 36 examples per task) stayed
+fixed. Neither split contributed training samples. We discarded partial
+direct-viewer runs on the added participants from the comparison and
+retained the original six direct-viewer results.
+
+| Features | Training participants | A | B | C | Overall | Change |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Fingertip | 3 | 68.06% | 63.89% | 65.28% | 65.74% | — |
+| Fingertip | 6 | 79.17% | 86.11% | 70.83% | 78.70% | +12.96 pp |
+| EgoTac H4 | 3 | 61.11% | 59.72% | 43.06% | 54.63% | — |
+| EgoTac H4 | 6 | 62.50% | 61.11% | 52.78% | 58.80% | +4.17 pp |
+
+These are means across seeds 11 and 29. Both classifiers retain 256 trees.
+EgoTac weights stayed frozen. For the added training clips we reused
+features from the resized RGB frames before montage JPEG encoding. The
+original training and evaluation features came from decoded JPEGs.
+The comparison therefore also varies preprocessing and participant mix.
+
+The largest change was in recent loading. The fingertip model scored
+31/36 on B for each seed, but only 7/12 and 6/12 on validation. The test
+set had already been scored in the pilot. This local follow-up cannot
+establish generalization to fresh participants. It leaves the original
+three-person training protocol, Docker replay and Stage 9 evidence intact.
+See [six-person training results](training6.csv) for validation and test
+counts by seed and participant. Each p1–p3 column is out of 12.
+
+### Original supervised transfer experiment
 
 The fingertip reference averaged 65.74% over seeds 11 and 29. EgoTac H4
 with a trained classifier averaged 54.63%. Forecasting contributed the
@@ -117,7 +152,7 @@ for model IDs and invocation examples.
 
 ## Protocol and scope
 
-- The supervised reference was chosen using only development data. Train and
+- The original supervised reference was chosen using only development data. Train and
   validation used three participants and one participant respectively. The
   prior one-person replication was excluded from this comparison.
 - The original direct viewer used Codex CLI 0.163.0, GPT-6.3 Astra Low, a fixed node
