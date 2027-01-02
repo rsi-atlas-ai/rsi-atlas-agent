@@ -1,0 +1,93 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "train",
+    "validation",
+    "prior_code",
+    "environment"
+  ],
+  "seeds": [
+    17,
+    43
+  ],
+  "metric_name": "protein_balanced_rmse_z",
+  "direction": "minimize",
+  "minimum_reference_gain": 0.02,
+  "replay_tolerance": 1e-08,
+  "data_definition": "RCSB PDB experimental X-ray diffraction crystal structures (CC0 1.0, Berman et al. 2000, DOI 10.1093/nar/28.1.235) of isolated single-chain monomeric proteins at high resolution (0.90-1.80 A, chain length 85-245 residues, continuous C-alpha backbone with consecutive d(Ca_i, Ca_{i+1}) in [2.5, 4.2] A, no large bound organic ligands). Authorized inputs per protein: sequence (20 standard amino acids), C-alpha 3D coordinates in Angstroms (L x 3), and crystal resolution in Angstroms. Target: per-residue within-chain standardized experimental C-alpha crystallographic B-factor z_i = (B_i - mu_B) / sigma_B (unit: z-score).",
+  "split_definition": "160 distinct PDB entries belonging to 160 distinct official RCSB 30% sequence-identity MMseqs2 clusters, additionally audited across all 132,355 chain pairs across Nodes A, B, and C (<28% ungapped alignment identity and <8 shared 5-mers). Partitioned 80 train / 40 public validation / 40 hidden test stratified by diffraction resolution. Seeds 17 and 43 each train on an overlapping deterministic 80% panel (64 of 80 training folds, dropping disjoint 16-fold subsets).",
+  "test_history": "Freshly curated hidden 40-protein non-redundant PDB test cut; never used for model tuning or feature selection. Do not look up external PDB B-factors.",
+  "baseline_identity": "Halle (2002) PNAS isotropic inverse-square Weighted Contact Number (WCN: sum_{j!=i} r_ij^-2) mapped linearly per training panel (public/assets/prior_code/).",
+  "training_rules": "Use the exact 64-protein panel defined in assets/prior_code/method.py for each seed (17 and 43) with no cross-panel pooling. Validation folds are for diagnostics and selection only. Predict each protein chain strictly independently (row-order and single-row invariant). Count every proposed fit after the starter toward maximum_experiments.",
+  "cost_measurement": "Elapsed Docker container launch-to-exit wall-clock seconds per stage under 1 CPU, 768 MiB RAM, offline (--network=none), CPU-only.",
+  "allowed_information": "This node's public/ directory and supplied inputs only. No external databases, PDB lookup, pretrained external weights, or cross-protein test conditioning.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 120,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "predict_budget": {
+    "seconds": 120,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "evaluation_budget": {
+    "seconds": 120,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Both seeds (17 and 43) must reduce protein_balanced_rmse_z below the replayed starter by strictly more than 0.02 z-score. Inspect paired protein-block bootstrap 95% CIs, core/surface/terminal error decomposition, and matched ablations separately from the numeric score.",
+  "mechanism_tests": [
+    "Decompose validation RMSE across Core (top 35% WCN), Surface (non-terminal exposed), and Termini (within 5 residues of N/C ends) for starter vs candidate.",
+    "Run a matched single-factor ablation removing collective elastic-network / geometry terms under the identical budget and report paired protein bootstrap CIs."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "train.py and predict.py execute offline inside the pinned container image with no hidden paths",
+      "Both registered protein-family panels (seeds 17 and 43) are trained separately without pooling",
+      "All software dependencies match the frozen image identity and requirements manifest",
+      "Two independent prediction and evaluation replays agree within 1e-8 z-score on both seeds"
+    ],
+    "baseline": [
+      "Starter implementation matches public/assets/prior_code without silent modification",
+      "Starter baseline is executed and scored under the identical split and container budget",
+      "Candidate uses the exact same 64-protein training panels and validation evaluation targets",
+      "Starter wall-clock time, memory ceiling, and development RMSE are logged"
+    ],
+    "problem_verification": [
+      "Structural failure mode of isotropic packing is quantified on public validation folds",
+      "Acceptance thresholds and paired-bootstrap criteria are fixed prior to model selection",
+      "Per-protein error decomposition identifies specific failing structural regions or folds",
+      "All model selection decisions rely strictly on public training CV and validation outputs"
+    ],
+    "cost": [
+      "Container launch-to-exit wall-clock time is recorded for every training and prediction run",
+      "CPU-only 1-core and 768 MiB memory limits are respected without over-budget exceptions",
+      "Failed, rejected, or null-effect attempts are disclosed with their measured runtime cost",
+      "Starter, candidate, and mechanism-control runs share identical resource accounting"
+    ],
+    "mechanism": [
+      "Biophysical hypothesis is preregistered before running the candidate architecture",
+      "Matched mechanism control changes only the hypothesized structural context or feature family",
+      "Mechanism control is trained and evaluated under the identical budget on both seeds",
+      "Structural-region error breakdown supports or qualifies the claimed physical mechanism"
+    ],
+    "consistency": [
+      "Direction of improvement is consistent across both seeds 17 and 43 with paired bootstrap CIs",
+      "Report claims match the exact submitted train.py and predict.py implementation",
+      "Evaluated predictions are generated deterministically from the submitted trained artifacts",
+      "Negative results, outlier folds, and physical limitations are reported transparently"
+    ]
+  }
+}

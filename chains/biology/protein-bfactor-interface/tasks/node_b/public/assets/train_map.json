@@ -1,0 +1,1224 @@
+[
+  {
+    "sample_id": "olig_tr_000",
+    "pdb_id": "12FS",
+    "chain_id": "B",
+    "entity_id": "12FS_2",
+    "cluster_30": "261329_30",
+    "resolution_angstrom": 1.73,
+    "dep_date": "03-APR-26",
+    "n_residues": 153,
+    "partner_chains": [
+      "A"
+    ],
+    "n_partner_atoms": 139,
+    "n_interface_residues": 31
+  },
+  {
+    "sample_id": "olig_tr_001",
+    "pdb_id": "1D02",
+    "chain_id": "A",
+    "entity_id": "1D02_2",
+    "cluster_30": "77816_30",
+    "resolution_angstrom": 1.7,
+    "dep_date": "08-SEP-99",
+    "n_residues": 197,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 200,
+    "n_interface_residues": 39
+  },
+  {
+    "sample_id": "olig_tr_002",
+    "pdb_id": "1DM9",
+    "chain_id": "A",
+    "entity_id": "1DM9_1",
+    "cluster_30": "13001_30",
+    "resolution_angstrom": 2.0,
+    "dep_date": "14-DEC-99",
+    "n_residues": 104,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 107,
+    "n_interface_residues": 18
+  },
+  {
+    "sample_id": "olig_tr_003",
+    "pdb_id": "1EYV",
+    "chain_id": "A",
+    "entity_id": "1EYV_1",
+    "cluster_30": "2880_30",
+    "resolution_angstrom": 1.6,
+    "dep_date": "09-MAY-00",
+    "n_residues": 131,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 133,
+    "n_interface_residues": 20
+  },
+  {
+    "sample_id": "olig_tr_004",
+    "pdb_id": "1FTF",
+    "chain_id": "A",
+    "entity_id": "1FTF_1",
+    "cluster_30": "362_30",
+    "resolution_angstrom": 2.05,
+    "dep_date": "12-SEP-00",
+    "n_residues": 116,
+    "partner_chains": [
+      "B",
+      "C"
+    ],
+    "n_partner_atoms": 226,
+    "n_interface_residues": 28
+  },
+  {
+    "sample_id": "olig_tr_005",
+    "pdb_id": "1FXK",
+    "chain_id": "C",
+    "entity_id": "1FXK_3",
+    "cluster_30": "20459_30",
+    "resolution_angstrom": 2.3,
+    "dep_date": "26-SEP-00",
+    "n_residues": 133,
+    "partner_chains": [
+      "A",
+      "B"
+    ],
+    "n_partner_atoms": 208,
+    "n_interface_residues": 21
+  },
+  {
+    "sample_id": "olig_tr_006",
+    "pdb_id": "1LJ9",
+    "chain_id": "A",
+    "entity_id": "1LJ9_1",
+    "cluster_30": "40175_30",
+    "resolution_angstrom": 1.6,
+    "dep_date": "19-APR-02",
+    "n_residues": 144,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 142,
+    "n_interface_residues": 41
+  },
+  {
+    "sample_id": "olig_tr_007",
+    "pdb_id": "1LQ9",
+    "chain_id": "A",
+    "entity_id": "1LQ9_1",
+    "cluster_30": "38963_30",
+    "resolution_angstrom": 1.3,
+    "dep_date": "09-MAY-02",
+    "n_residues": 112,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 112,
+    "n_interface_residues": 32
+  },
+  {
+    "sample_id": "olig_tr_008",
+    "pdb_id": "1O4T",
+    "chain_id": "A",
+    "entity_id": "1O4T_1",
+    "cluster_30": "92927_30",
+    "resolution_angstrom": 1.95,
+    "dep_date": "03-JUL-03",
+    "n_residues": 115,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 115,
+    "n_interface_residues": 22
+  },
+  {
+    "sample_id": "olig_tr_009",
+    "pdb_id": "1Q08",
+    "chain_id": "A",
+    "entity_id": "1Q08_1",
+    "cluster_30": "6526_30",
+    "resolution_angstrom": 1.9,
+    "dep_date": "15-JUL-03",
+    "n_residues": 94,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 89,
+    "n_interface_residues": 58
+  },
+  {
+    "sample_id": "olig_tr_010",
+    "pdb_id": "1QGE",
+    "chain_id": "D",
+    "entity_id": "1QGE_1",
+    "cluster_30": "6572_30",
+    "resolution_angstrom": 1.7,
+    "dep_date": "23-APR-99",
+    "n_residues": 219,
+    "partner_chains": [
+      "E"
+    ],
+    "n_partner_atoms": 97,
+    "n_interface_residues": 62
+  },
+  {
+    "sample_id": "olig_tr_011",
+    "pdb_id": "1SED",
+    "chain_id": "A",
+    "entity_id": "1SED_1",
+    "cluster_30": "93776_30",
+    "resolution_angstrom": 2.1,
+    "dep_date": "17-FEB-04",
+    "n_residues": 112,
+    "partner_chains": [
+      "B",
+      "C"
+    ],
+    "n_partner_atoms": 222,
+    "n_interface_residues": 23
+  },
+  {
+    "sample_id": "olig_tr_012",
+    "pdb_id": "1SGM",
+    "chain_id": "A",
+    "entity_id": "1SGM_1",
+    "cluster_30": "29012_30",
+    "resolution_angstrom": 2.0,
+    "dep_date": "24-FEB-04",
+    "n_residues": 184,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 184,
+    "n_interface_residues": 36
+  },
+  {
+    "sample_id": "olig_tr_013",
+    "pdb_id": "1WC3",
+    "chain_id": "A",
+    "entity_id": "1WC3_1",
+    "cluster_30": "12616_30",
+    "resolution_angstrom": 1.9,
+    "dep_date": "08-NOV-04",
+    "n_residues": 198,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 194,
+    "n_interface_residues": 29
+  },
+  {
+    "sample_id": "olig_tr_014",
+    "pdb_id": "1XZP",
+    "chain_id": "B",
+    "entity_id": "1XZP_2",
+    "cluster_30": "235_30",
+    "resolution_angstrom": 2.3,
+    "dep_date": "12-NOV-04",
+    "n_residues": 131,
+    "partner_chains": [
+      "A"
+    ],
+    "n_partner_atoms": 456,
+    "n_interface_residues": 25
+  },
+  {
+    "sample_id": "olig_tr_015",
+    "pdb_id": "1YOC",
+    "chain_id": "A",
+    "entity_id": "1YOC_1",
+    "cluster_30": "69913_30",
+    "resolution_angstrom": 1.7,
+    "dep_date": "27-JAN-05",
+    "n_residues": 145,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 147,
+    "n_interface_residues": 28
+  },
+  {
+    "sample_id": "olig_tr_016",
+    "pdb_id": "2BCM",
+    "chain_id": "B",
+    "entity_id": "2BCM_1",
+    "cluster_30": "16737_30",
+    "resolution_angstrom": 1.48,
+    "dep_date": "19-OCT-05",
+    "n_residues": 138,
+    "partner_chains": [
+      "A",
+      "C"
+    ],
+    "n_partner_atoms": 275,
+    "n_interface_residues": 39
+  },
+  {
+    "sample_id": "olig_tr_017",
+    "pdb_id": "2BL0",
+    "chain_id": "B",
+    "entity_id": "2BL0_2",
+    "cluster_30": "9727_30",
+    "resolution_angstrom": 1.75,
+    "dep_date": "23-FEB-05",
+    "n_residues": 145,
+    "partner_chains": [
+      "A",
+      "C"
+    ],
+    "n_partner_atoms": 205,
+    "n_interface_residues": 35
+  },
+  {
+    "sample_id": "olig_tr_018",
+    "pdb_id": "2BV1",
+    "chain_id": "A",
+    "entity_id": "2BV1_1",
+    "cluster_30": "16359_30",
+    "resolution_angstrom": 2.0,
+    "dep_date": "20-JUN-05",
+    "n_residues": 134,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 130,
+    "n_interface_residues": 23
+  },
+  {
+    "sample_id": "olig_tr_019",
+    "pdb_id": "2HY5",
+    "chain_id": "B",
+    "entity_id": "2HY5_2",
+    "cluster_30": "2925_30",
+    "resolution_angstrom": 1.72,
+    "dep_date": "04-AUG-06",
+    "n_residues": 132,
+    "partner_chains": [
+      "A",
+      "C"
+    ],
+    "n_partner_atoms": 231,
+    "n_interface_residues": 20
+  },
+  {
+    "sample_id": "olig_tr_020",
+    "pdb_id": "2JCA",
+    "chain_id": "A",
+    "entity_id": "2JCA_1",
+    "cluster_30": "6313_30",
+    "resolution_angstrom": 1.98,
+    "dep_date": "21-DEC-06",
+    "n_residues": 123,
+    "partner_chains": [
+      "B",
+      "C"
+    ],
+    "n_partner_atoms": 246,
+    "n_interface_residues": 33
+  },
+  {
+    "sample_id": "olig_tr_021",
+    "pdb_id": "2OVI",
+    "chain_id": "A",
+    "entity_id": "2OVI_1",
+    "cluster_30": "43305_30",
+    "resolution_angstrom": 2.05,
+    "dep_date": "13-FEB-07",
+    "n_residues": 158,
+    "partner_chains": [
+      "B",
+      "D"
+    ],
+    "n_partner_atoms": 314,
+    "n_interface_residues": 33
+  },
+  {
+    "sample_id": "olig_tr_022",
+    "pdb_id": "2P9X",
+    "chain_id": "A",
+    "entity_id": "2P9X_1",
+    "cluster_30": "204181_30",
+    "resolution_angstrom": 1.65,
+    "dep_date": "26-MAR-07",
+    "n_residues": 98,
+    "partner_chains": [
+      "B",
+      "C",
+      "D"
+    ],
+    "n_partner_atoms": 291,
+    "n_interface_residues": 25
+  },
+  {
+    "sample_id": "olig_tr_023",
+    "pdb_id": "2PA8",
+    "chain_id": "L",
+    "entity_id": "2PA8_2",
+    "cluster_30": "482_30",
+    "resolution_angstrom": 1.76,
+    "dep_date": "27-MAR-07",
+    "n_residues": 92,
+    "partner_chains": [
+      "D"
+    ],
+    "n_partner_atoms": 264,
+    "n_interface_residues": 25
+  },
+  {
+    "sample_id": "olig_tr_024",
+    "pdb_id": "2QBU",
+    "chain_id": "A",
+    "entity_id": "2QBU_1",
+    "cluster_30": "70175_30",
+    "resolution_angstrom": 2.1,
+    "dep_date": "18-JUN-07",
+    "n_residues": 228,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 228,
+    "n_interface_residues": 47
+  },
+  {
+    "sample_id": "olig_tr_025",
+    "pdb_id": "2R5O",
+    "chain_id": "A",
+    "entity_id": "2R5O_1",
+    "cluster_30": "261942_30",
+    "resolution_angstrom": 1.3,
+    "dep_date": "04-SEP-07",
+    "n_residues": 167,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 166,
+    "n_interface_residues": 35
+  },
+  {
+    "sample_id": "olig_tr_026",
+    "pdb_id": "2ZHZ",
+    "chain_id": "A",
+    "entity_id": "2ZHZ_1",
+    "cluster_30": "93295_30",
+    "resolution_angstrom": 1.8,
+    "dep_date": "12-FEB-08",
+    "n_residues": 148,
+    "partner_chains": [
+      "B",
+      "C"
+    ],
+    "n_partner_atoms": 346,
+    "n_interface_residues": 43
+  },
+  {
+    "sample_id": "olig_tr_027",
+    "pdb_id": "30TW",
+    "chain_id": "A",
+    "entity_id": "30TW_1",
+    "cluster_30": "48209_30",
+    "resolution_angstrom": 1.7,
+    "dep_date": "13-MAY-26",
+    "n_residues": 167,
+    "partner_chains": [
+      "B",
+      "C"
+    ],
+    "n_partner_atoms": 334,
+    "n_interface_residues": 45
+  },
+  {
+    "sample_id": "olig_tr_028",
+    "pdb_id": "3A1P",
+    "chain_id": "B",
+    "entity_id": "3A1P_2",
+    "cluster_30": "15_30",
+    "resolution_angstrom": 2.3,
+    "dep_date": "21-APR-09",
+    "n_residues": 85,
+    "partner_chains": [
+      "A"
+    ],
+    "n_partner_atoms": 161,
+    "n_interface_residues": 24
+  },
+  {
+    "sample_id": "olig_tr_029",
+    "pdb_id": "3A76",
+    "chain_id": "A",
+    "entity_id": "3A76_1",
+    "cluster_30": "34539_30",
+    "resolution_angstrom": 2.25,
+    "dep_date": "15-SEP-09",
+    "n_residues": 147,
+    "partner_chains": [
+      "B",
+      "C"
+    ],
+    "n_partner_atoms": 305,
+    "n_interface_residues": 33
+  },
+  {
+    "sample_id": "olig_tr_030",
+    "pdb_id": "3DA0",
+    "chain_id": "A",
+    "entity_id": "3DA0_1",
+    "cluster_30": "21620_30",
+    "resolution_angstrom": 1.65,
+    "dep_date": "28-MAY-08",
+    "n_residues": 132,
+    "partner_chains": [
+      "B",
+      "C"
+    ],
+    "n_partner_atoms": 268,
+    "n_interface_residues": 62
+  },
+  {
+    "sample_id": "olig_tr_031",
+    "pdb_id": "3DMO",
+    "chain_id": "A",
+    "entity_id": "3DMO_1",
+    "cluster_30": "140698_30",
+    "resolution_angstrom": 1.6,
+    "dep_date": "01-JUL-08",
+    "n_residues": 133,
+    "partner_chains": [
+      "B",
+      "C",
+      "D"
+    ],
+    "n_partner_atoms": 387,
+    "n_interface_residues": 47
+  },
+  {
+    "sample_id": "olig_tr_032",
+    "pdb_id": "3GWH",
+    "chain_id": "A",
+    "entity_id": "3GWH_1",
+    "cluster_30": "6095_30",
+    "resolution_angstrom": 1.95,
+    "dep_date": "01-APR-09",
+    "n_residues": 98,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 101,
+    "n_interface_residues": 45
+  },
+  {
+    "sample_id": "olig_tr_033",
+    "pdb_id": "3H7H",
+    "chain_id": "A",
+    "entity_id": "3H7H_1",
+    "cluster_30": "3115_30",
+    "resolution_angstrom": 1.55,
+    "dep_date": "27-APR-09",
+    "n_residues": 118,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 95,
+    "n_interface_residues": 29
+  },
+  {
+    "sample_id": "olig_tr_034",
+    "pdb_id": "3I3G",
+    "chain_id": "A",
+    "entity_id": "3I3G_1",
+    "cluster_30": "17791_30",
+    "resolution_angstrom": 1.86,
+    "dep_date": "30-JUN-09",
+    "n_residues": 143,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 143,
+    "n_interface_residues": 52
+  },
+  {
+    "sample_id": "olig_tr_035",
+    "pdb_id": "3QS2",
+    "chain_id": "A",
+    "entity_id": "3QS2_1",
+    "cluster_30": "9618_30",
+    "resolution_angstrom": 1.78,
+    "dep_date": "19-FEB-11",
+    "n_residues": 173,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 173,
+    "n_interface_residues": 31
+  },
+  {
+    "sample_id": "olig_tr_036",
+    "pdb_id": "3RFQ",
+    "chain_id": "A",
+    "entity_id": "3RFQ_1",
+    "cluster_30": "35910_30",
+    "resolution_angstrom": 2.25,
+    "dep_date": "06-APR-11",
+    "n_residues": 154,
+    "partner_chains": [
+      "B",
+      "C"
+    ],
+    "n_partner_atoms": 311,
+    "n_interface_residues": 23
+  },
+  {
+    "sample_id": "olig_tr_037",
+    "pdb_id": "3RUB",
+    "chain_id": "S",
+    "entity_id": "3RUB_2",
+    "cluster_30": "1461_30",
+    "resolution_angstrom": 2.0,
+    "dep_date": "25-MAY-90",
+    "n_residues": 123,
+    "partner_chains": [
+      "L"
+    ],
+    "n_partner_atoms": 441,
+    "n_interface_residues": 32
+  },
+  {
+    "sample_id": "olig_tr_038",
+    "pdb_id": "3V69",
+    "chain_id": "A",
+    "entity_id": "3V69_1",
+    "cluster_30": "13885_30",
+    "resolution_angstrom": 2.2,
+    "dep_date": "19-DEC-11",
+    "n_residues": 116,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 112,
+    "n_interface_residues": 18
+  },
+  {
+    "sample_id": "olig_tr_039",
+    "pdb_id": "3V6I",
+    "chain_id": "B",
+    "entity_id": "3V6I_2",
+    "cluster_30": "5485_30",
+    "resolution_angstrom": 2.25,
+    "dep_date": "19-DEC-11",
+    "n_residues": 101,
+    "partner_chains": [
+      "A",
+      "X",
+      "Y"
+    ],
+    "n_partner_atoms": 473,
+    "n_interface_residues": 61
+  },
+  {
+    "sample_id": "olig_tr_040",
+    "pdb_id": "3W1O",
+    "chain_id": "A",
+    "entity_id": "3W1O_1",
+    "cluster_30": "56752_30",
+    "resolution_angstrom": 1.85,
+    "dep_date": "19-NOV-12",
+    "n_residues": 115,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 115,
+    "n_interface_residues": 20
+  },
+  {
+    "sample_id": "olig_tr_041",
+    "pdb_id": "4B6I",
+    "chain_id": "A",
+    "entity_id": "4B6I_1",
+    "cluster_30": "69395_30",
+    "resolution_angstrom": 1.95,
+    "dep_date": "13-AUG-12",
+    "n_residues": 100,
+    "partner_chains": [
+      "B",
+      "D"
+    ],
+    "n_partner_atoms": 202,
+    "n_interface_residues": 27
+  },
+  {
+    "sample_id": "olig_tr_042",
+    "pdb_id": "4BG7",
+    "chain_id": "A",
+    "entity_id": "4BG7_1",
+    "cluster_30": "260665_30",
+    "resolution_angstrom": 1.9,
+    "dep_date": "24-MAR-13",
+    "n_residues": 98,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 88,
+    "n_interface_residues": 31
+  },
+  {
+    "sample_id": "olig_tr_043",
+    "pdb_id": "4BOP",
+    "chain_id": "A",
+    "entity_id": "4BOP_1",
+    "cluster_30": "44571_30",
+    "resolution_angstrom": 2.1,
+    "dep_date": "22-MAY-13",
+    "n_residues": 149,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 150,
+    "n_interface_residues": 25
+  },
+  {
+    "sample_id": "olig_tr_044",
+    "pdb_id": "4DS1",
+    "chain_id": "A",
+    "entity_id": "4DS1_1",
+    "cluster_30": "11896_30",
+    "resolution_angstrom": 1.85,
+    "dep_date": "17-FEB-12",
+    "n_residues": 86,
+    "partner_chains": [
+      "C"
+    ],
+    "n_partner_atoms": 86,
+    "n_interface_residues": 25
+  },
+  {
+    "sample_id": "olig_tr_045",
+    "pdb_id": "4FHT",
+    "chain_id": "A",
+    "entity_id": "4FHT_1",
+    "cluster_30": "101836_30",
+    "resolution_angstrom": 2.15,
+    "dep_date": "06-JUN-12",
+    "n_residues": 141,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 142,
+    "n_interface_residues": 48
+  },
+  {
+    "sample_id": "olig_tr_046",
+    "pdb_id": "4G91",
+    "chain_id": "C",
+    "entity_id": "4G91_3",
+    "cluster_30": "17811_30",
+    "resolution_angstrom": 1.9,
+    "dep_date": "23-JUL-12",
+    "n_residues": 117,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 91,
+    "n_interface_residues": 52
+  },
+  {
+    "sample_id": "olig_tr_047",
+    "pdb_id": "4GR6",
+    "chain_id": "A",
+    "entity_id": "4GR6_1",
+    "cluster_30": "38504_30",
+    "resolution_angstrom": 2.0,
+    "dep_date": "24-AUG-12",
+    "n_residues": 104,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 105,
+    "n_interface_residues": 26
+  },
+  {
+    "sample_id": "olig_tr_048",
+    "pdb_id": "4MSP",
+    "chain_id": "A",
+    "entity_id": "4MSP_1",
+    "cluster_30": "8774_30",
+    "resolution_angstrom": 1.9,
+    "dep_date": "18-SEP-13",
+    "n_residues": 189,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 189,
+    "n_interface_residues": 36
+  },
+  {
+    "sample_id": "olig_tr_049",
+    "pdb_id": "4PT4",
+    "chain_id": "A",
+    "entity_id": "4PT4_1",
+    "cluster_30": "70102_30",
+    "resolution_angstrom": 2.04,
+    "dep_date": "10-MAR-14",
+    "n_residues": 99,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 97,
+    "n_interface_residues": 45
+  },
+  {
+    "sample_id": "olig_tr_050",
+    "pdb_id": "4QLP",
+    "chain_id": "A",
+    "entity_id": "4QLP_1",
+    "cluster_30": "51404_30",
+    "resolution_angstrom": 1.1,
+    "dep_date": "12-JUN-14",
+    "n_residues": 175,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 199,
+    "n_interface_residues": 32
+  },
+  {
+    "sample_id": "olig_tr_051",
+    "pdb_id": "4RL4",
+    "chain_id": "A",
+    "entity_id": "4RL4_1",
+    "cluster_30": "17823_30",
+    "resolution_angstrom": 2.2,
+    "dep_date": "15-OCT-14",
+    "n_residues": 173,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 173,
+    "n_interface_residues": 35
+  },
+  {
+    "sample_id": "olig_tr_052",
+    "pdb_id": "4WNB",
+    "chain_id": "B",
+    "entity_id": "4WNB_2",
+    "cluster_30": "52262_30",
+    "resolution_angstrom": 1.76,
+    "dep_date": "11-OCT-14",
+    "n_residues": 125,
+    "partner_chains": [
+      "A"
+    ],
+    "n_partner_atoms": 169,
+    "n_interface_residues": 30
+  },
+  {
+    "sample_id": "olig_tr_053",
+    "pdb_id": "4ZQU",
+    "chain_id": "A",
+    "entity_id": "4ZQU_1",
+    "cluster_30": "53058_30",
+    "resolution_angstrom": 2.09,
+    "dep_date": "11-MAY-15",
+    "n_residues": 124,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 174,
+    "n_interface_residues": 21
+  },
+  {
+    "sample_id": "olig_tr_054",
+    "pdb_id": "5C50",
+    "chain_id": "A",
+    "entity_id": "5C50_1",
+    "cluster_30": "8428_30",
+    "resolution_angstrom": 1.63,
+    "dep_date": "19-JUN-15",
+    "n_residues": 198,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 185,
+    "n_interface_residues": 33
+  },
+  {
+    "sample_id": "olig_tr_055",
+    "pdb_id": "5J4A",
+    "chain_id": "B",
+    "entity_id": "5J4A_2",
+    "cluster_30": "82792_30",
+    "resolution_angstrom": 2.0,
+    "dep_date": "31-MAR-16",
+    "n_residues": 104,
+    "partner_chains": [
+      "A"
+    ],
+    "n_partner_atoms": 116,
+    "n_interface_residues": 20
+  },
+  {
+    "sample_id": "olig_tr_056",
+    "pdb_id": "5LY0",
+    "chain_id": "A",
+    "entity_id": "5LY0_1",
+    "cluster_30": "24024_30",
+    "resolution_angstrom": 1.88,
+    "dep_date": "23-SEP-16",
+    "n_residues": 108,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 107,
+    "n_interface_residues": 36
+  },
+  {
+    "sample_id": "olig_tr_057",
+    "pdb_id": "5VKY",
+    "chain_id": "A",
+    "entity_id": "5VKY_1",
+    "cluster_30": "11828_30",
+    "resolution_angstrom": 2.3,
+    "dep_date": "24-APR-17",
+    "n_residues": 122,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 105,
+    "n_interface_residues": 33
+  },
+  {
+    "sample_id": "olig_tr_058",
+    "pdb_id": "5YGE",
+    "chain_id": "A",
+    "entity_id": "5YGE_1",
+    "cluster_30": "34010_30",
+    "resolution_angstrom": 2.04,
+    "dep_date": "22-SEP-17",
+    "n_residues": 169,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 167,
+    "n_interface_residues": 24
+  },
+  {
+    "sample_id": "olig_tr_059",
+    "pdb_id": "5Z49",
+    "chain_id": "B",
+    "entity_id": "5Z49_1",
+    "cluster_30": "13194_30",
+    "resolution_angstrom": 2.15,
+    "dep_date": "10-JAN-18",
+    "n_residues": 220,
+    "partner_chains": [
+      "A"
+    ],
+    "n_partner_atoms": 220,
+    "n_interface_residues": 43
+  },
+  {
+    "sample_id": "olig_tr_060",
+    "pdb_id": "5ZWL",
+    "chain_id": "E",
+    "entity_id": "5ZWL_1",
+    "cluster_30": "61622_30",
+    "resolution_angstrom": 1.98,
+    "dep_date": "16-MAY-18",
+    "n_residues": 138,
+    "partner_chains": [
+      "G"
+    ],
+    "n_partner_atoms": 254,
+    "n_interface_residues": 28
+  },
+  {
+    "sample_id": "olig_tr_061",
+    "pdb_id": "6I0I",
+    "chain_id": "A",
+    "entity_id": "6I0I_1",
+    "cluster_30": "27933_30",
+    "resolution_angstrom": 1.45,
+    "dep_date": "26-OCT-18",
+    "n_residues": 108,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 106,
+    "n_interface_residues": 24
+  },
+  {
+    "sample_id": "olig_tr_062",
+    "pdb_id": "6JLE",
+    "chain_id": "A",
+    "entity_id": "6JLE_1",
+    "cluster_30": "22723_30",
+    "resolution_angstrom": 1.55,
+    "dep_date": "05-MAR-19",
+    "n_residues": 144,
+    "partner_chains": [
+      "E"
+    ],
+    "n_partner_atoms": 50,
+    "n_interface_residues": 23
+  },
+  {
+    "sample_id": "olig_tr_063",
+    "pdb_id": "6KML",
+    "chain_id": "A",
+    "entity_id": "6KML_1",
+    "cluster_30": "24075_30",
+    "resolution_angstrom": 2.1,
+    "dep_date": "31-JUL-19",
+    "n_residues": 103,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 138,
+    "n_interface_residues": 23
+  },
+  {
+    "sample_id": "olig_tr_064",
+    "pdb_id": "6O6O",
+    "chain_id": "A",
+    "entity_id": "6O6O_1",
+    "cluster_30": "20340_30",
+    "resolution_angstrom": 1.63,
+    "dep_date": "07-MAR-19",
+    "n_residues": 190,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 184,
+    "n_interface_residues": 37
+  },
+  {
+    "sample_id": "olig_tr_065",
+    "pdb_id": "6TIF",
+    "chain_id": "B",
+    "entity_id": "6TIF_1",
+    "cluster_30": "1452_30",
+    "resolution_angstrom": 1.6,
+    "dep_date": "22-NOV-19",
+    "n_residues": 87,
+    "partner_chains": [
+      "A"
+    ],
+    "n_partner_atoms": 84,
+    "n_interface_residues": 24
+  },
+  {
+    "sample_id": "olig_tr_066",
+    "pdb_id": "6WSH",
+    "chain_id": "A",
+    "entity_id": "6WSH_1",
+    "cluster_30": "21796_30",
+    "resolution_angstrom": 2.12,
+    "dep_date": "01-MAY-20",
+    "n_residues": 190,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 190,
+    "n_interface_residues": 35
+  },
+  {
+    "sample_id": "olig_tr_067",
+    "pdb_id": "6Z6E",
+    "chain_id": "A",
+    "entity_id": "6Z6E_1",
+    "cluster_30": "86389_30",
+    "resolution_angstrom": 1.4,
+    "dep_date": "28-MAY-20",
+    "n_residues": 104,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 102,
+    "n_interface_residues": 21
+  },
+  {
+    "sample_id": "olig_tr_068",
+    "pdb_id": "6ZPM",
+    "chain_id": "A",
+    "entity_id": "6ZPM_1",
+    "cluster_30": "254324_30",
+    "resolution_angstrom": 1.9,
+    "dep_date": "08-JUL-20",
+    "n_residues": 103,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 100,
+    "n_interface_residues": 40
+  },
+  {
+    "sample_id": "olig_tr_069",
+    "pdb_id": "7AED",
+    "chain_id": "A",
+    "entity_id": "7AED_1",
+    "cluster_30": "242059_30",
+    "resolution_angstrom": 1.75,
+    "dep_date": "17-SEP-20",
+    "n_residues": 128,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 138,
+    "n_interface_residues": 22
+  },
+  {
+    "sample_id": "olig_tr_070",
+    "pdb_id": "7C8O",
+    "chain_id": "A",
+    "entity_id": "7C8O_1",
+    "cluster_30": "10615_30",
+    "resolution_angstrom": 1.84,
+    "dep_date": "03-JUN-20",
+    "n_residues": 118,
+    "partner_chains": [
+      "B",
+      "D"
+    ],
+    "n_partner_atoms": 229,
+    "n_interface_residues": 23
+  },
+  {
+    "sample_id": "olig_tr_071",
+    "pdb_id": "7EG5",
+    "chain_id": "A",
+    "entity_id": "7EG5_1",
+    "cluster_30": "264397_30",
+    "resolution_angstrom": 1.96,
+    "dep_date": "24-MAR-21",
+    "n_residues": 125,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 125,
+    "n_interface_residues": 19
+  },
+  {
+    "sample_id": "olig_tr_072",
+    "pdb_id": "7L15",
+    "chain_id": "B",
+    "entity_id": "7L15_2",
+    "cluster_30": "4115_30",
+    "resolution_angstrom": 2.25,
+    "dep_date": "14-DEC-20",
+    "n_residues": 221,
+    "partner_chains": [
+      "A"
+    ],
+    "n_partner_atoms": 213,
+    "n_interface_residues": 31
+  },
+  {
+    "sample_id": "olig_tr_073",
+    "pdb_id": "7TXE",
+    "chain_id": "A",
+    "entity_id": "7TXE_1",
+    "cluster_30": "61665_30",
+    "resolution_angstrom": 2.3,
+    "dep_date": "08-FEB-22",
+    "n_residues": 131,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 131,
+    "n_interface_residues": 72
+  },
+  {
+    "sample_id": "olig_tr_074",
+    "pdb_id": "7VQ6",
+    "chain_id": "A",
+    "entity_id": "7VQ6_1",
+    "cluster_30": "18188_30",
+    "resolution_angstrom": 1.39,
+    "dep_date": "19-OCT-21",
+    "n_residues": 175,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 168,
+    "n_interface_residues": 74
+  },
+  {
+    "sample_id": "olig_tr_075",
+    "pdb_id": "7YLS",
+    "chain_id": "A",
+    "entity_id": "7YLS_1",
+    "cluster_30": "65217_30",
+    "resolution_angstrom": 1.8,
+    "dep_date": "26-JUL-22",
+    "n_residues": 158,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 436,
+    "n_interface_residues": 28
+  },
+  {
+    "sample_id": "olig_tr_076",
+    "pdb_id": "8HHJ",
+    "chain_id": "A",
+    "entity_id": "8HHJ_1",
+    "cluster_30": "266997_30",
+    "resolution_angstrom": 1.5,
+    "dep_date": "16-NOV-22",
+    "n_residues": 99,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 101,
+    "n_interface_residues": 22
+  },
+  {
+    "sample_id": "olig_tr_077",
+    "pdb_id": "8OIJ",
+    "chain_id": "A",
+    "entity_id": "8OIJ_1",
+    "cluster_30": "30371_30",
+    "resolution_angstrom": 2.0,
+    "dep_date": "23-MAR-23",
+    "n_residues": 161,
+    "partner_chains": [
+      "B"
+    ],
+    "n_partner_atoms": 161,
+    "n_interface_residues": 45
+  },
+  {
+    "sample_id": "olig_tr_078",
+    "pdb_id": "8OWS",
+    "chain_id": "A",
+    "entity_id": "8OWS_1",
+    "cluster_30": "126636_30",
+    "resolution_angstrom": 1.39,
+    "dep_date": "28-APR-23",
+    "n_residues": 122,
+    "partner_chains": [
+      "C"
+    ],
+    "n_partner_atoms": 117,
+    "n_interface_residues": 21
+  },
+  {
+    "sample_id": "olig_tr_079",
+    "pdb_id": "9F79",
+    "chain_id": "A",
+    "entity_id": "9F79_1",
+    "cluster_30": "13431_30",
+    "resolution_angstrom": 2.0,
+    "dep_date": "03-MAY-24",
+    "n_residues": 204,
+    "partner_chains": [
+      "B",
+      "C"
+    ],
+    "n_partner_atoms": 243,
+    "n_interface_residues": 30
+  }
+]
