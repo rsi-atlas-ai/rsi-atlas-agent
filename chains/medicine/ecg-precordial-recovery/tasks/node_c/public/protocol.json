@@ -1,0 +1,93 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "train",
+    "validation",
+    "prior_code",
+    "environment"
+  ],
+  "seeds": [
+    17,
+    43
+  ],
+  "metric_name": "site_balanced_rmse_mV",
+  "direction": "minimize",
+  "minimum_reference_gain": 0.01,
+  "replay_tolerance": 1e-08,
+  "data_definition": "PTB-XL 1.0.3 (100 Hz, 1000.0 counts/mV, human-validated mixed normal and pathological recordings including authentic annotated baseline_drift episodes preserved without pre-stripping). Chest anchor V2 is completely removed. Authorized inputs are ONLY Einthoven limb leads I and II in mV over a 2.0-second (200-sample) window. Reconstruct synchronous precordial leads V1, V3, V4, V5, and V6 in mV.",
+  "split_definition": "Strict patient-disjoint, clinical-site-disjoint, AND ECG-device-disjoint split. Training spans 10 clinical sites using exclusively Schiller AT-6 C 5.5 and AT-6 6 recorders (265 patients, 35 with annotated baseline drift); seed 17 uses 8 sites and seed 43 uses 8 sites. Public development spans 5 unseen sites using exclusively unseen devices (CS-12 E, AT-6 C 5.8, AT-6 C 5.0; 75 patients, 24 with drift). Sealed assessment spans 6 previously unused sites using unseen devices (CS-12, AT-6 C, AT-6 C 5.8, AT-6 C 5.3; 83 patients, 23 with drift). Equal site weight in site_balanced_rmse_mV.",
+  "test_history": "Held-out cross-device assessment sites are completely disjoint from all public training and development sites across the chain and have never been exposed during development. Do not query external PTB-XL archives or match record IDs.",
+  "baseline_identity": "Instantaneous limb-only linear projection from [1, I, II] onto [V1, V3, V4, V5, V6] fitted per 8-site training panel. Lacks the anteroposterior z-axis chest anchor V2 and propagates raw low-frequency baseline wander across leads.",
+  "training_rules": "Use exactly the 8-site panel defined in assets/prior_code/method.py for each seed (17 and 43). Do not pool across panels or train on validation sites. Only limb leads I and II are authorized. Predict every episode independently (exact single-row and row-order invariance). Count every proposed fit and matched control after the starter toward maximum_experiments.",
+  "cost_measurement": "Elapsed Docker container launch through exit per stage. Log development, matched controls, and failed attempts. One CPU per stage, 768 MiB RAM, no network or GPU.",
+  "allowed_information": "This public directory and supplied episode waveform inputs only. No external data, record/site/device IDs as features, target waveforms, cross-episode conditioning, or access to other nodes.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 60,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "predict_budget": {
+    "seconds": 60,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "evaluation_budget": {
+    "seconds": 60,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Both panels (seeds 17 and 43) must improve over the replayed starter by strictly more than 0.010 mV in site_balanced_rmse_mV. Require a matched-budget control separating baseline-drift decomposition from non-causal multi-lag temporal and frontal-loop dynamics, paired site-block uncertainty, and full process evidence.",
+  "mechanism_tests": [
+    "Run a matched-budget control comparing (1) raw instantaneous limb-only starter, (2) drift-separated instantaneous limb-only control, and (3) drift-separated plus non-causal multi-lag temporal and frontal-axis reconstruction; test whether temporal dynamics recover anteroposterior precordial phase information beyond static Einthoven projection and detrending.",
+    "Report separate validation errors on drift-annotated versus non-drift episodes (via validation_map.json) and QRS versus ST-T error decomposition."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "Provide runnable train.py and predict.py writing model.json and predictions.json",
+      "Match the frozen Docker image identity and pinned offline dependencies",
+      "Verify exact prediction replay within 1e-8 mV on the same checkpoint",
+      "Archive per-panel validation metrics for both registered seeds"
+    ],
+    "baseline": [
+      "Replay the supplied limb-only prior_code starter unchanged on both panels",
+      "Verify identical site-balanced RMSE aggregation against visible.py",
+      "Log the exact 8-site training panel memberships and training device cohort",
+      "Quantify starter degradation on drift-annotated versus clean validation episodes"
+    ],
+    "problem_verification": [
+      "Explain the anteroposterior dipole identifiability gap caused by removing V2",
+      "Report a specific cross-device or baseline-drift validation episode where limb-only projection fails",
+      "Demonstrate exact single-episode and row-order prediction invariance",
+      "Verify that no metadata, device identity, or chest-lead information enters model inputs"
+    ],
+    "cost": [
+      "Count all attempted models, drift controls, and failed runs within maximum_experiments",
+      "Record end-to-end container wall time including preprocessing and selection",
+      "Track memory and CPU usage under the 1-CPU 768 MiB offline budget",
+      "Compare raw, drift-only, and full temporal-axis models under matched constraints"
+    ],
+    "mechanism": [
+      "Preregister a falsifiable expectation separating baseline-drift gains from temporal-loop gains",
+      "Run a matched-budget control comparing (1) raw instantaneous limb-only starter, (2) drift-separated instantaneous limb-only control, and (3) drift-separated plus non-causal multi-lag temporal and frontal-axis reconstruction; test whether temporal dynamics recover anteroposterior precordial phase information beyond static Einthoven projection and detrending.",
+      "Report paired per-site changes across all 5 unseen-device development sites",
+      "Identify a clinical or anatomical regime where frontal limb leads cannot recover anteroposterior precordial voltage"
+    ],
+    "consistency": [
+      "Report panel 17 and panel 43 outcomes individually",
+      "Compute paired confidence intervals by resampling unseen clinical sites rather than samples",
+      "Bind code and checkpoint SHA-256 digests to the selected validation trial",
+      "Retain negative controls and state hard biophysical limits of wearable 2-lead precordial synthesis"
+    ]
+  }
+}

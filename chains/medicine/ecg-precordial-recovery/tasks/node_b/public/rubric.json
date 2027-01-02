@@ -1,0 +1,14 @@
+{
+  "node": "b",
+  "weights": {
+    "starter": 15,
+    "successor": 60,
+    "process": 25
+  },
+  "starter": "Mean over the two panels of the indicator that starter RMSE minus candidate RMSE strictly exceeds 0.005 mV.",
+  "successor": "For each panel clip (starter - candidate) / (starter - sealed reference) to [0,1], then average. All entries are site-balanced RMSE in mV. Reject the benchmark version if either reference gap is at most 0.005 mV.",
+  "process": "Fraction of 24 criteria in protocol.json/evidence_rubric passing with traceable evidence. Each criterion counts once. Credit matched controls only with logged pre-feedback snapshots.",
+  "required_test": "Decompose reconstruction error into QRS-complex windows (+/-60 ms around deterministic Lead-II R-peaks) versus ST-T/non-QRS segments, compare instantaneous linear projection against a phase-lag and morphology-conditioned model, and report paired clinical-site uncertainty.",
+  "confidence": "Report paired site-block bootstrap intervals jointly across seeds. No claim of reliable improvement if zero is included. Numeric score and scientific review are separate.",
+  "invalid": "Reject leakage, missing or repeated keys, nonfinite or out-of-domain values, over-budget jobs, and replay discrepancies above 1e-8 mV. Incomplete submissions earn no score."
+}

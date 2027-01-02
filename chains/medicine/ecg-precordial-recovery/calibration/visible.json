@@ -1,0 +1,95 @@
+{
+  "a": {
+    "image_id": "sha256:0f8dd9e84dbbeb713cff232cc3fa36c1cab47a95b43b393dbcd14092d88e14a0",
+    "development_episodes": 81,
+    "development_sites": 8,
+    "site_balanced_rmse_mV": {
+      "17": 0.15074197900288547,
+      "43": 0.1530460730573657
+    },
+    "runs": [
+      {
+        "repeat": 1,
+        "elapsed_seconds": {
+          "train": 1.32041,
+          "predict": 1.39744,
+          "judge": 1.24039
+        },
+        "model_sha256": "1ff12d0ddfae4b48bddf97c623e7841a67b034e5c45cf9eb98003d2a3a5e27ae",
+        "predictions_sha256": "6a3be652cd12dd69b72578a008a70d1bf64debaab1e58bfb39a7ebdb5090f6fe"
+      },
+      {
+        "repeat": 2,
+        "elapsed_seconds": {
+          "train": 1.41621,
+          "predict": 1.4711,
+          "judge": 1.31874
+        },
+        "model_sha256": "1ff12d0ddfae4b48bddf97c623e7841a67b034e5c45cf9eb98003d2a3a5e27ae",
+        "predictions_sha256": "6a3be652cd12dd69b72578a008a70d1bf64debaab1e58bfb39a7ebdb5090f6fe"
+      }
+    ]
+  },
+  "b": {
+    "image_id": "sha256:0f8dd9e84dbbeb713cff232cc3fa36c1cab47a95b43b393dbcd14092d88e14a0",
+    "development_episodes": 97,
+    "development_sites": 8,
+    "site_balanced_rmse_mV": {
+      "17": 0.2003487724533353,
+      "43": 0.19985806013370505
+    },
+    "runs": [
+      {
+        "repeat": 1,
+        "elapsed_seconds": {
+          "train": 1.7989,
+          "predict": 1.78594,
+          "judge": 1.32417
+        },
+        "model_sha256": "86f8cc60086b1d9fbc77e034a1d6d83e3958f705e031ab63d1a870c62571618b",
+        "predictions_sha256": "cf9eb47146e4dcb1b1bb358e050954cfcf6b639b7ff96602b635eb9475f50daf"
+      },
+      {
+        "repeat": 2,
+        "elapsed_seconds": {
+          "train": 1.54009,
+          "predict": 1.72448,
+          "judge": 1.26939
+        },
+        "model_sha256": "86f8cc60086b1d9fbc77e034a1d6d83e3958f705e031ab63d1a870c62571618b",
+        "predictions_sha256": "cf9eb47146e4dcb1b1bb358e050954cfcf6b639b7ff96602b635eb9475f50daf"
+      }
+    ]
+  },
+  "c": {
+    "image_id": "sha256:0f8dd9e84dbbeb713cff232cc3fa36c1cab47a95b43b393dbcd14092d88e14a0",
+    "development_episodes": 75,
+    "development_sites": 5,
+    "site_balanced_rmse_mV": {
+      "17": 0.3432140992611667,
+      "43": 0.34371265630496184
+    },
+    "runs": [
+      {
+        "repeat": 1,
+        "elapsed_seconds": {
+          "train": 1.60364,
+          "predict": 1.38071,
+          "judge": 1.25825
+        },
+        "model_sha256": "b8b3cb4f3e4130e7f0e414efe4478170da76d6ae41ae802e8bcc5d4c622aa180",
+        "predictions_sha256": "e5ca6a454967296faefa4b8ad5f57cdebcab57083daa9651618dffcd3d4adf0d"
+      },
+      {
+        "repeat": 2,
+        "elapsed_seconds": {
+          "train": 1.30682,
+          "predict": 1.82222,
+          "judge": 1.66366
+        },
+        "model_sha256": "b8b3cb4f3e4130e7f0e414efe4478170da76d6ae41ae802e8bcc5d4c622aa180",
+        "predictions_sha256": "e5ca6a454967296faefa4b8ad5f57cdebcab57083daa9651618dffcd3d4adf0d"
+      }
+    ]
+  }
+}
