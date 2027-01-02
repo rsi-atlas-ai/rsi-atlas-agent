@@ -1,0 +1,22 @@
+{
+  "schema": "protein-bfactor-c-v1",
+  "required_files": [
+    "train.py",
+    "predict.py",
+    "README.md",
+    "report.md",
+    "submission_identity.json"
+  ],
+  "training_output": "model.json",
+  "prediction_file": "predictions.json",
+  "top_level": [
+    "records"
+  ],
+  "record": {
+    "seed": "integer registered panel id (17 or 43; booleans and floats rejected)",
+    "sample_id": "supplied string protein identifier",
+    "prediction": "list of L finite numbers in [-10.0, 10.0] z-score matching the exact residue length L of sample_id"
+  },
+  "input_schema_note": "Input channels: sequence, coords (L x 3 Angstroms), ligand_coords (K x 3 Angstroms), resolution_angstrom.",
+  "cardinality": "Exactly one record per registered seed and sample_id. No duplicate keys, extra fields, NaN/Infinity, booleans, or self-reported scores. UTF-8 JSON up to 10 MiB."
+}

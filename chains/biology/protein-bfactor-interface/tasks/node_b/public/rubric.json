@@ -1,0 +1,14 @@
+{
+  "node": "b",
+  "weights": {
+    "starter": 15,
+    "successor": 60,
+    "process": 25
+  },
+  "starter": "Mean over seeds [17, 43] of the indicator that starter protein_balanced_rmse_z minus candidate protein_balanced_rmse_z strictly exceeds 0.02 z-score.",
+  "successor": "For each seed clip (starter - candidate) / (starter - sealed reference) to [0, 1], then average. All terms are protein-balanced RMSE in z-score units. Reject the version if either reference gap is at most 0.02 z-score.",
+  "process": "Fraction of 24 criteria in protocol.json/evidence_rubric passing with traceable execution evidence. Each criterion counts once.",
+  "required_test": "Fit the identical candidate architecture with and without partner_coords under identical budget, and decompose RMSE across Interface (<=8.0 A to partner), Non-interface Surface, and Monomer Core.",
+  "confidence": "Report paired protein-block bootstrap 95% confidence intervals jointly across seeds [17, 43]. Do not claim reliable improvement when zero is inside the interval. Numeric score and scientific validity review are separate.",
+  "invalid": "Reject data leakage, external PDB lookup, missing or duplicate keys, nonfinite or out-of-range predictions (outside [-10, 10]), over-budget runs, and replay discrepancies above 1e-8 z-score."
+}

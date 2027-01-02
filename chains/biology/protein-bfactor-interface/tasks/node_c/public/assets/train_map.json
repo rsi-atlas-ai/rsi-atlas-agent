@@ -1,0 +1,1214 @@
+[
+  {
+    "sample_id": "lig_tr_000",
+    "pdb_id": "108M",
+    "chain_id": "A",
+    "entity_id": "108M_1",
+    "cluster_30": "181_30",
+    "resolution_angstrom": 2.67,
+    "dep_date": "23-DEC-97",
+    "n_residues": 154,
+    "ligand_names": [
+      "HEM"
+    ],
+    "n_ligand_atoms": 43,
+    "n_pocket_6A": 14
+  },
+  {
+    "sample_id": "lig_tr_001",
+    "pdb_id": "1A4H",
+    "chain_id": "A",
+    "entity_id": "1A4H_1",
+    "cluster_30": "157_30",
+    "resolution_angstrom": 2.5,
+    "dep_date": "29-JAN-98",
+    "n_residues": 214,
+    "ligand_names": [
+      "GDM"
+    ],
+    "n_ligand_atoms": 40,
+    "n_pocket_6A": 16
+  },
+  {
+    "sample_id": "lig_tr_002",
+    "pdb_id": "1AHB",
+    "chain_id": "A",
+    "entity_id": "1AHB_1",
+    "cluster_30": "1903_30",
+    "resolution_angstrom": 2.2,
+    "dep_date": "07-JAN-94",
+    "n_residues": 246,
+    "ligand_names": [
+      "FMP"
+    ],
+    "n_ligand_atoms": 23,
+    "n_pocket_6A": 13
+  },
+  {
+    "sample_id": "lig_tr_003",
+    "pdb_id": "1B0F",
+    "chain_id": "A",
+    "entity_id": "1B0F_1",
+    "cluster_30": "1112_30",
+    "resolution_angstrom": 3.0,
+    "dep_date": "09-NOV-98",
+    "n_residues": 218,
+    "ligand_names": [
+      "FUC",
+      "NAG",
+      "SEI"
+    ],
+    "n_ligand_atoms": 68,
+    "n_pocket_6A": 28
+  },
+  {
+    "sample_id": "lig_tr_004",
+    "pdb_id": "1B87",
+    "chain_id": "A",
+    "entity_id": "1B87_1",
+    "cluster_30": "32913_30",
+    "resolution_angstrom": 2.7,
+    "dep_date": "09-FEB-99",
+    "n_residues": 181,
+    "ligand_names": [
+      "ACO"
+    ],
+    "n_ligand_atoms": 51,
+    "n_pocket_6A": 21
+  },
+  {
+    "sample_id": "lig_tr_005",
+    "pdb_id": "1BOZ",
+    "chain_id": "A",
+    "entity_id": "1BOZ_1",
+    "cluster_30": "119_30",
+    "resolution_angstrom": 2.1,
+    "dep_date": "06-AUG-98",
+    "n_residues": 186,
+    "ligand_names": [
+      "NDP",
+      "PRD"
+    ],
+    "n_ligand_atoms": 73,
+    "n_pocket_6A": 38
+  },
+  {
+    "sample_id": "lig_tr_006",
+    "pdb_id": "1C7E",
+    "chain_id": "A",
+    "entity_id": "1C7E_1",
+    "cluster_30": "2516_30",
+    "resolution_angstrom": 2.25,
+    "dep_date": "16-FEB-00",
+    "n_residues": 147,
+    "ligand_names": [
+      "FMN"
+    ],
+    "n_ligand_atoms": 31,
+    "n_pocket_6A": 22
+  },
+  {
+    "sample_id": "lig_tr_007",
+    "pdb_id": "1CTM",
+    "chain_id": "A",
+    "entity_id": "1CTM_1",
+    "cluster_30": "979_30",
+    "resolution_angstrom": 2.3,
+    "dep_date": "02-JAN-94",
+    "n_residues": 250,
+    "ligand_names": [
+      "HEC"
+    ],
+    "n_ligand_atoms": 43,
+    "n_pocket_6A": 29
+  },
+  {
+    "sample_id": "lig_tr_008",
+    "pdb_id": "1DRE",
+    "chain_id": "A",
+    "entity_id": "1DRE_1",
+    "cluster_30": "894_30",
+    "resolution_angstrom": 2.6,
+    "dep_date": "28-NOV-96",
+    "n_residues": 159,
+    "ligand_names": [
+      "MTX",
+      "NAP"
+    ],
+    "n_ligand_atoms": 81,
+    "n_pocket_6A": 38
+  },
+  {
+    "sample_id": "lig_tr_009",
+    "pdb_id": "1DSY",
+    "chain_id": "A",
+    "entity_id": "1DSY_1",
+    "cluster_30": "2437_30",
+    "resolution_angstrom": 2.6,
+    "dep_date": "10-JAN-00",
+    "n_residues": 137,
+    "ligand_names": [
+      "PSF"
+    ],
+    "n_ligand_atoms": 25,
+    "n_pocket_6A": 11
+  },
+  {
+    "sample_id": "lig_tr_010",
+    "pdb_id": "1G76",
+    "chain_id": "A",
+    "entity_id": "1G76_1",
+    "cluster_30": "695_30",
+    "resolution_angstrom": 2.2,
+    "dep_date": "09-NOV-00",
+    "n_residues": 199,
+    "ligand_names": [
+      "FMN"
+    ],
+    "n_ligand_atoms": 31,
+    "n_pocket_6A": 14
+  },
+  {
+    "sample_id": "lig_tr_011",
+    "pdb_id": "1JAO",
+    "chain_id": "A",
+    "entity_id": "1JAO_1",
+    "cluster_30": "812_30",
+    "resolution_angstrom": 2.4,
+    "dep_date": "11-MAR-96",
+    "n_residues": 158,
+    "ligand_names": [
+      "0D3"
+    ],
+    "n_ligand_atoms": 22,
+    "n_pocket_6A": 14
+  },
+  {
+    "sample_id": "lig_tr_012",
+    "pdb_id": "1LBL",
+    "chain_id": "A",
+    "entity_id": "1LBL_1",
+    "cluster_30": "830_30",
+    "resolution_angstrom": 2.4,
+    "dep_date": "04-APR-02",
+    "n_residues": 247,
+    "ligand_names": [
+      "137"
+    ],
+    "n_ligand_atoms": 23,
+    "n_pocket_6A": 13
+  },
+  {
+    "sample_id": "lig_tr_013",
+    "pdb_id": "1P2S",
+    "chain_id": "A",
+    "entity_id": "1P2S_1",
+    "cluster_30": "87_30",
+    "resolution_angstrom": 2.45,
+    "dep_date": "16-APR-03",
+    "n_residues": 166,
+    "ligand_names": [
+      "GNP"
+    ],
+    "n_ligand_atoms": 32,
+    "n_pocket_6A": 24
+  },
+  {
+    "sample_id": "lig_tr_014",
+    "pdb_id": "1PUB",
+    "chain_id": "A",
+    "entity_id": "1PUB_1",
+    "cluster_30": "15769_30",
+    "resolution_angstrom": 2.51,
+    "dep_date": "24-JUN-03",
+    "n_residues": 162,
+    "ligand_names": [
+      "3PH"
+    ],
+    "n_ligand_atoms": 48,
+    "n_pocket_6A": 19
+  },
+  {
+    "sample_id": "lig_tr_015",
+    "pdb_id": "1QJI",
+    "chain_id": "A",
+    "entity_id": "1QJI_1",
+    "cluster_30": "11310_30",
+    "resolution_angstrom": 2.14,
+    "dep_date": "24-JUN-99",
+    "n_residues": 200,
+    "ligand_names": [
+      "PKF"
+    ],
+    "n_ligand_atoms": 52,
+    "n_pocket_6A": 12
+  },
+  {
+    "sample_id": "lig_tr_016",
+    "pdb_id": "1R6N",
+    "chain_id": "A",
+    "entity_id": "1R6N_1",
+    "cluster_30": "25330_30",
+    "resolution_angstrom": 2.4,
+    "dep_date": "15-OCT-03",
+    "n_residues": 196,
+    "ligand_names": [
+      "434"
+    ],
+    "n_ligand_atoms": 82,
+    "n_pocket_6A": 16
+  },
+  {
+    "sample_id": "lig_tr_017",
+    "pdb_id": "1S0Z",
+    "chain_id": "A",
+    "entity_id": "1S0Z_1",
+    "cluster_30": "603_30",
+    "resolution_angstrom": 2.5,
+    "dep_date": "05-JAN-04",
+    "n_residues": 253,
+    "ligand_names": [
+      "EB1"
+    ],
+    "n_ligand_atoms": 33,
+    "n_pocket_6A": 17
+  },
+  {
+    "sample_id": "lig_tr_018",
+    "pdb_id": "1S7L",
+    "chain_id": "A",
+    "entity_id": "1S7L_1",
+    "cluster_30": "12100_30",
+    "resolution_angstrom": 2.3,
+    "dep_date": "29-JAN-04",
+    "n_residues": 177,
+    "ligand_names": [
+      "COA"
+    ],
+    "n_ligand_atoms": 48,
+    "n_pocket_6A": 18
+  },
+  {
+    "sample_id": "lig_tr_019",
+    "pdb_id": "1SV9",
+    "chain_id": "A",
+    "entity_id": "1SV9_1",
+    "cluster_30": "367_30",
+    "resolution_angstrom": 2.71,
+    "dep_date": "29-MAR-04",
+    "n_residues": 121,
+    "ligand_names": [
+      "DIF"
+    ],
+    "n_ligand_atoms": 19,
+    "n_pocket_6A": 12
+  },
+  {
+    "sample_id": "lig_tr_020",
+    "pdb_id": "1UKE",
+    "chain_id": "A",
+    "entity_id": "1UKE_1",
+    "cluster_30": "14645_30",
+    "resolution_angstrom": 2.2,
+    "dep_date": "07-JAN-98",
+    "n_residues": 193,
+    "ligand_names": [
+      "UP5"
+    ],
+    "n_ligand_atoms": 55,
+    "n_pocket_6A": 30
+  },
+  {
+    "sample_id": "lig_tr_021",
+    "pdb_id": "1UX8",
+    "chain_id": "A",
+    "entity_id": "1UX8_1",
+    "cluster_30": "11493_30",
+    "resolution_angstrom": 2.15,
+    "dep_date": "20-FEB-04",
+    "n_residues": 118,
+    "ligand_names": [
+      "HEM"
+    ],
+    "n_ligand_atoms": 43,
+    "n_pocket_6A": 16
+  },
+  {
+    "sample_id": "lig_tr_022",
+    "pdb_id": "1XBN",
+    "chain_id": "A",
+    "entity_id": "1XBN_1",
+    "cluster_30": "10971_30",
+    "resolution_angstrom": 2.5,
+    "dep_date": "30-AUG-04",
+    "n_residues": 195,
+    "ligand_names": [
+      "HEM"
+    ],
+    "n_ligand_atoms": 43,
+    "n_pocket_6A": 21
+  },
+  {
+    "sample_id": "lig_tr_023",
+    "pdb_id": "1Z0F",
+    "chain_id": "A",
+    "entity_id": "1Z0F_1",
+    "cluster_30": "1939_30",
+    "resolution_angstrom": 2.15,
+    "dep_date": "01-MAR-05",
+    "n_residues": 167,
+    "ligand_names": [
+      "GDP"
+    ],
+    "n_ligand_atoms": 28,
+    "n_pocket_6A": 15
+  },
+  {
+    "sample_id": "lig_tr_024",
+    "pdb_id": "1ZNX",
+    "chain_id": "A",
+    "entity_id": "1ZNX_1",
+    "cluster_30": "4552_30",
+    "resolution_angstrom": 2.35,
+    "dep_date": "12-MAY-05",
+    "n_residues": 182,
+    "ligand_names": [
+      "5GP"
+    ],
+    "n_ligand_atoms": 24,
+    "n_pocket_6A": 9
+  },
+  {
+    "sample_id": "lig_tr_025",
+    "pdb_id": "2GJ5",
+    "chain_id": "A",
+    "entity_id": "2GJ5_1",
+    "cluster_30": "1565_30",
+    "resolution_angstrom": 2.4,
+    "dep_date": "30-MAR-06",
+    "n_residues": 161,
+    "ligand_names": [
+      "VD3"
+    ],
+    "n_ligand_atoms": 56,
+    "n_pocket_6A": 20
+  },
+  {
+    "sample_id": "lig_tr_026",
+    "pdb_id": "2IWC",
+    "chain_id": "A",
+    "entity_id": "2IWC_1",
+    "cluster_30": "4659_30",
+    "resolution_angstrom": 2.1,
+    "dep_date": "27-JUN-06",
+    "n_residues": 255,
+    "ligand_names": [
+      "PNM"
+    ],
+    "n_ligand_atoms": 23,
+    "n_pocket_6A": 11
+  },
+  {
+    "sample_id": "lig_tr_027",
+    "pdb_id": "2JK7",
+    "chain_id": "A",
+    "entity_id": "2JK7_1",
+    "cluster_30": "2800_30",
+    "resolution_angstrom": 2.82,
+    "dep_date": "21-AUG-08",
+    "n_residues": 96,
+    "ligand_names": [
+      "BI6"
+    ],
+    "n_ligand_atoms": 36,
+    "n_pocket_6A": 10
+  },
+  {
+    "sample_id": "lig_tr_028",
+    "pdb_id": "2NSJ",
+    "chain_id": "A",
+    "entity_id": "2NSJ_1",
+    "cluster_30": "319_30",
+    "resolution_angstrom": 2.31,
+    "dep_date": "04-NOV-06",
+    "n_residues": 162,
+    "ligand_names": [
+      "C2R"
+    ],
+    "n_ligand_atoms": 22,
+    "n_pocket_6A": 16
+  },
+  {
+    "sample_id": "lig_tr_029",
+    "pdb_id": "2XKH",
+    "chain_id": "A",
+    "entity_id": "2XKH_1",
+    "cluster_30": "11660_30",
+    "resolution_angstrom": 2.31,
+    "dep_date": "08-JUL-10",
+    "n_residues": 110,
+    "ligand_names": [
+      "HEM"
+    ],
+    "n_ligand_atoms": 43,
+    "n_pocket_6A": 16
+  },
+  {
+    "sample_id": "lig_tr_030",
+    "pdb_id": "2Z0K",
+    "chain_id": "A",
+    "entity_id": "2Z0K_1",
+    "cluster_30": "24986_30",
+    "resolution_angstrom": 2.2,
+    "dep_date": "07-MAY-07",
+    "n_residues": 156,
+    "ligand_names": [
+      "A5A"
+    ],
+    "n_ligand_atoms": 28,
+    "n_pocket_6A": 18
+  },
+  {
+    "sample_id": "lig_tr_031",
+    "pdb_id": "3BKS",
+    "chain_id": "A",
+    "entity_id": "3BKS_1",
+    "cluster_30": "69580_30",
+    "resolution_angstrom": 2.1,
+    "dep_date": "07-DEC-07",
+    "n_residues": 119,
+    "ligand_names": [
+      "PLM"
+    ],
+    "n_ligand_atoms": 18,
+    "n_pocket_6A": 12
+  },
+  {
+    "sample_id": "lig_tr_032",
+    "pdb_id": "3E8W",
+    "chain_id": "A",
+    "entity_id": "3E8W_1",
+    "cluster_30": "68277_30",
+    "resolution_angstrom": 2.5,
+    "dep_date": "20-AUG-08",
+    "n_residues": 219,
+    "ligand_names": [
+      "UQ8"
+    ],
+    "n_ligand_atoms": 53,
+    "n_pocket_6A": 22
+  },
+  {
+    "sample_id": "lig_tr_033",
+    "pdb_id": "3EJ5",
+    "chain_id": "X",
+    "entity_id": "3EJ5_1",
+    "cluster_30": "835_30",
+    "resolution_angstrom": 2.5,
+    "dep_date": "17-SEP-08",
+    "n_residues": 257,
+    "ligand_names": [
+      "EJ5"
+    ],
+    "n_ligand_atoms": 21,
+    "n_pocket_6A": 12
+  },
+  {
+    "sample_id": "lig_tr_034",
+    "pdb_id": "3GLN",
+    "chain_id": "A",
+    "entity_id": "3GLN_1",
+    "cluster_30": "3320_30",
+    "resolution_angstrom": 2.26,
+    "dep_date": "12-MAR-09",
+    "n_residues": 145,
+    "ligand_names": [
+      "HEM"
+    ],
+    "n_ligand_atoms": 43,
+    "n_pocket_6A": 15
+  },
+  {
+    "sample_id": "lig_tr_035",
+    "pdb_id": "3JZK",
+    "chain_id": "A",
+    "entity_id": "3JZK_1",
+    "cluster_30": "1159_30",
+    "resolution_angstrom": 2.1,
+    "dep_date": "23-SEP-09",
+    "n_residues": 93,
+    "ligand_names": [
+      "YIN"
+    ],
+    "n_ligand_atoms": 31,
+    "n_pocket_6A": 13
+  },
+  {
+    "sample_id": "lig_tr_036",
+    "pdb_id": "3L1M",
+    "chain_id": "A",
+    "entity_id": "3L1M_1",
+    "cluster_30": "2236_30",
+    "resolution_angstrom": 2.3,
+    "dep_date": "13-DEC-09",
+    "n_residues": 106,
+    "ligand_names": [
+      "HEM"
+    ],
+    "n_ligand_atoms": 43,
+    "n_pocket_6A": 21
+  },
+  {
+    "sample_id": "lig_tr_037",
+    "pdb_id": "3MHK",
+    "chain_id": "A",
+    "entity_id": "3MHK_1",
+    "cluster_30": "719_30",
+    "resolution_angstrom": 2.3,
+    "dep_date": "08-APR-10",
+    "n_residues": 210,
+    "ligand_names": [
+      "P4L"
+    ],
+    "n_ligand_atoms": 17,
+    "n_pocket_6A": 15
+  },
+  {
+    "sample_id": "lig_tr_038",
+    "pdb_id": "3U3U",
+    "chain_id": "C",
+    "entity_id": "3U3U_1",
+    "cluster_30": "17479_30",
+    "resolution_angstrom": 2.5,
+    "dep_date": "06-OCT-11",
+    "n_residues": 232,
+    "ligand_names": [
+      "EAH"
+    ],
+    "n_ligand_atoms": 23,
+    "n_pocket_6A": 15
+  },
+  {
+    "sample_id": "lig_tr_039",
+    "pdb_id": "3VJ7",
+    "chain_id": "A",
+    "entity_id": "3VJ7_1",
+    "cluster_30": "30307_30",
+    "resolution_angstrom": 2.3,
+    "dep_date": "13-OCT-11",
+    "n_residues": 94,
+    "ligand_names": [
+      "3PD",
+      "UM3"
+    ],
+    "n_ligand_atoms": 42,
+    "n_pocket_6A": 16
+  },
+  {
+    "sample_id": "lig_tr_040",
+    "pdb_id": "3VYA",
+    "chain_id": "A",
+    "entity_id": "3VYA_1",
+    "cluster_30": "15150_30",
+    "resolution_angstrom": 2.4,
+    "dep_date": "22-SEP-12",
+    "n_residues": 120,
+    "ligand_names": [
+      "FMN"
+    ],
+    "n_ligand_atoms": 31,
+    "n_pocket_6A": 13
+  },
+  {
+    "sample_id": "lig_tr_041",
+    "pdb_id": "3ZVA",
+    "chain_id": "A",
+    "entity_id": "3ZVA_1",
+    "cluster_30": "392_30",
+    "resolution_angstrom": 2.2,
+    "dep_date": "24-JUL-11",
+    "n_residues": 188,
+    "ligand_names": [
+      "G75"
+    ],
+    "n_ligand_atoms": 37,
+    "n_pocket_6A": 22
+  },
+  {
+    "sample_id": "lig_tr_042",
+    "pdb_id": "4BOE",
+    "chain_id": "A",
+    "entity_id": "4BOE_1",
+    "cluster_30": "32631_30",
+    "resolution_angstrom": 2.24,
+    "dep_date": "19-MAY-13",
+    "n_residues": 154,
+    "ligand_names": [
+      "CLR",
+      "NAG"
+    ],
+    "n_ligand_atoms": 42,
+    "n_pocket_6A": 15
+  },
+  {
+    "sample_id": "lig_tr_043",
+    "pdb_id": "4DXG",
+    "chain_id": "A",
+    "entity_id": "4DXG_1",
+    "cluster_30": "4814_30",
+    "resolution_angstrom": 2.5,
+    "dep_date": "27-FEB-12",
+    "n_residues": 194,
+    "ligand_names": [
+      "PIN",
+      "SIA"
+    ],
+    "n_ligand_atoms": 38,
+    "n_pocket_6A": 12
+  },
+  {
+    "sample_id": "lig_tr_044",
+    "pdb_id": "4FOF",
+    "chain_id": "A",
+    "entity_id": "4FOF_1",
+    "cluster_30": "20081_30",
+    "resolution_angstrom": 2.42,
+    "dep_date": "20-JUN-12",
+    "n_residues": 168,
+    "ligand_names": [
+      "VRB"
+    ],
+    "n_ligand_atoms": 43,
+    "n_pocket_6A": 11
+  },
+  {
+    "sample_id": "lig_tr_045",
+    "pdb_id": "4IG6",
+    "chain_id": "A",
+    "entity_id": "4IG6_1",
+    "cluster_30": "145_30",
+    "resolution_angstrom": 2.4,
+    "dep_date": "16-DEC-12",
+    "n_residues": 223,
+    "ligand_names": [
+      "SAH"
+    ],
+    "n_ligand_atoms": 26,
+    "n_pocket_6A": 21
+  },
+  {
+    "sample_id": "lig_tr_046",
+    "pdb_id": "4IRA",
+    "chain_id": "A",
+    "entity_id": "4IRA_1",
+    "cluster_30": "2011_30",
+    "resolution_angstrom": 2.2,
+    "dep_date": "14-JAN-13",
+    "n_residues": 162,
+    "ligand_names": [
+      "FAD"
+    ],
+    "n_ligand_atoms": 106,
+    "n_pocket_6A": 19
+  },
+  {
+    "sample_id": "lig_tr_047",
+    "pdb_id": "4O4D",
+    "chain_id": "A",
+    "entity_id": "4O4D_1",
+    "cluster_30": "35207_30",
+    "resolution_angstrom": 2.1,
+    "dep_date": "18-DEC-13",
+    "n_residues": 240,
+    "ligand_names": [
+      "ATP"
+    ],
+    "n_ligand_atoms": 31,
+    "n_pocket_6A": 9
+  },
+  {
+    "sample_id": "lig_tr_048",
+    "pdb_id": "4PGK",
+    "chain_id": "A",
+    "entity_id": "4PGK_1",
+    "cluster_30": "7319_30",
+    "resolution_angstrom": 2.17,
+    "dep_date": "02-MAY-14",
+    "n_residues": 221,
+    "ligand_names": [
+      "Y69"
+    ],
+    "n_ligand_atoms": 21,
+    "n_pocket_6A": 17
+  },
+  {
+    "sample_id": "lig_tr_049",
+    "pdb_id": "4PIS",
+    "chain_id": "A",
+    "entity_id": "4PIS_1",
+    "cluster_30": "19841_30",
+    "resolution_angstrom": 2.1,
+    "dep_date": "09-MAY-14",
+    "n_residues": 204,
+    "ligand_names": [
+      "3FU"
+    ],
+    "n_ligand_atoms": 32,
+    "n_pocket_6A": 22
+  },
+  {
+    "sample_id": "lig_tr_050",
+    "pdb_id": "4TTQ",
+    "chain_id": "A",
+    "entity_id": "4TTQ_1",
+    "cluster_30": "3951_30",
+    "resolution_angstrom": 2.2,
+    "dep_date": "22-JUN-14",
+    "n_residues": 201,
+    "ligand_names": [
+      "ATP"
+    ],
+    "n_ligand_atoms": 31,
+    "n_pocket_6A": 13
+  },
+  {
+    "sample_id": "lig_tr_051",
+    "pdb_id": "4XU5",
+    "chain_id": "A",
+    "entity_id": "4XU5_1",
+    "cluster_30": "49207_30",
+    "resolution_angstrom": 2.1,
+    "dep_date": "25-JAN-15",
+    "n_residues": 189,
+    "ligand_names": [
+      "D10",
+      "LBR"
+    ],
+    "n_ligand_atoms": 76,
+    "n_pocket_6A": 46
+  },
+  {
+    "sample_id": "lig_tr_052",
+    "pdb_id": "4YPQ",
+    "chain_id": "A",
+    "entity_id": "4YPQ_1",
+    "cluster_30": "1146_30",
+    "resolution_angstrom": 2.32,
+    "dep_date": "13-MAR-15",
+    "n_residues": 243,
+    "ligand_names": [
+      "4F1"
+    ],
+    "n_ligand_atoms": 31,
+    "n_pocket_6A": 21
+  },
+  {
+    "sample_id": "lig_tr_053",
+    "pdb_id": "4ZZ3",
+    "chain_id": "A",
+    "entity_id": "4ZZ3_1",
+    "cluster_30": "225_30",
+    "resolution_angstrom": 2.5,
+    "dep_date": "22-MAY-15",
+    "n_residues": 200,
+    "ligand_names": [
+      "4DW",
+      "GAR"
+    ],
+    "n_ligand_atoms": 49,
+    "n_pocket_6A": 26
+  },
+  {
+    "sample_id": "lig_tr_054",
+    "pdb_id": "5CC2",
+    "chain_id": "A",
+    "entity_id": "5CC2_1",
+    "cluster_30": "6769_30",
+    "resolution_angstrom": 2.5,
+    "dep_date": "01-JUL-15",
+    "n_residues": 256,
+    "ligand_names": [
+      "CKA"
+    ],
+    "n_ligand_atoms": 45,
+    "n_pocket_6A": 18
+  },
+  {
+    "sample_id": "lig_tr_055",
+    "pdb_id": "5DIT",
+    "chain_id": "A",
+    "entity_id": "5DIT_1",
+    "cluster_30": "1110_30",
+    "resolution_angstrom": 2.25,
+    "dep_date": "01-SEP-15",
+    "n_residues": 128,
+    "ligand_names": [
+      "5B8"
+    ],
+    "n_ligand_atoms": 49,
+    "n_pocket_6A": 16
+  },
+  {
+    "sample_id": "lig_tr_056",
+    "pdb_id": "5HCH",
+    "chain_id": "A",
+    "entity_id": "5HCH_1",
+    "cluster_30": "2624_30",
+    "resolution_angstrom": 2.9,
+    "dep_date": "04-JAN-16",
+    "n_residues": 114,
+    "ligand_names": [
+      "61J"
+    ],
+    "n_ligand_atoms": 16,
+    "n_pocket_6A": 8
+  },
+  {
+    "sample_id": "lig_tr_057",
+    "pdb_id": "5OR8",
+    "chain_id": "A",
+    "entity_id": "5OR8_1",
+    "cluster_30": "3177_30",
+    "resolution_angstrom": 2.4,
+    "dep_date": "15-AUG-17",
+    "n_residues": 103,
+    "ligand_names": [
+      "JR4"
+    ],
+    "n_ligand_atoms": 25,
+    "n_pocket_6A": 8
+  },
+  {
+    "sample_id": "lig_tr_058",
+    "pdb_id": "5T5G",
+    "chain_id": "A",
+    "entity_id": "5T5G_1",
+    "cluster_30": "7613_30",
+    "resolution_angstrom": 2.1,
+    "dep_date": "30-AUG-16",
+    "n_residues": 143,
+    "ligand_names": [
+      "75P"
+    ],
+    "n_ligand_atoms": 32,
+    "n_pocket_6A": 13
+  },
+  {
+    "sample_id": "lig_tr_059",
+    "pdb_id": "5XUK",
+    "chain_id": "A",
+    "entity_id": "5XUK_1",
+    "cluster_30": "12596_30",
+    "resolution_angstrom": 2.3,
+    "dep_date": "23-JUN-17",
+    "n_residues": 115,
+    "ligand_names": [
+      "COA"
+    ],
+    "n_ligand_atoms": 40,
+    "n_pocket_6A": 10
+  },
+  {
+    "sample_id": "lig_tr_060",
+    "pdb_id": "6A8D",
+    "chain_id": "A",
+    "entity_id": "6A8D_1",
+    "cluster_30": "7930_30",
+    "resolution_angstrom": 2.34,
+    "dep_date": "06-JUL-18",
+    "n_residues": 181,
+    "ligand_names": [
+      "GDP"
+    ],
+    "n_ligand_atoms": 28,
+    "n_pocket_6A": 14
+  },
+  {
+    "sample_id": "lig_tr_061",
+    "pdb_id": "6BSM",
+    "chain_id": "A",
+    "entity_id": "6BSM_1",
+    "cluster_30": "6271_30",
+    "resolution_angstrom": 2.33,
+    "dep_date": "04-DEC-17",
+    "n_residues": 200,
+    "ligand_names": [
+      "E7D"
+    ],
+    "n_ligand_atoms": 29,
+    "n_pocket_6A": 11
+  },
+  {
+    "sample_id": "lig_tr_062",
+    "pdb_id": "6FMF",
+    "chain_id": "A",
+    "entity_id": "6FMF_1",
+    "cluster_30": "3375_30",
+    "resolution_angstrom": 2.81,
+    "dep_date": "31-JAN-18",
+    "n_residues": 155,
+    "ligand_names": [
+      "DUE"
+    ],
+    "n_ligand_atoms": 40,
+    "n_pocket_6A": 13
+  },
+  {
+    "sample_id": "lig_tr_063",
+    "pdb_id": "6HJC",
+    "chain_id": "A",
+    "entity_id": "6HJC_1",
+    "cluster_30": "2496_30",
+    "resolution_angstrom": 2.51,
+    "dep_date": "03-SEP-18",
+    "n_residues": 159,
+    "ligand_names": [
+      "NAG"
+    ],
+    "n_ligand_atoms": 56,
+    "n_pocket_6A": 26
+  },
+  {
+    "sample_id": "lig_tr_064",
+    "pdb_id": "6IBJ",
+    "chain_id": "A",
+    "entity_id": "6IBJ_1",
+    "cluster_30": "45838_30",
+    "resolution_angstrom": 2.1,
+    "dep_date": "30-NOV-18",
+    "n_residues": 150,
+    "ligand_names": [
+      "NAG"
+    ],
+    "n_ligand_atoms": 42,
+    "n_pocket_6A": 21
+  },
+  {
+    "sample_id": "lig_tr_065",
+    "pdb_id": "6IWP",
+    "chain_id": "A",
+    "entity_id": "6IWP_1",
+    "cluster_30": "8215_30",
+    "resolution_angstrom": 2.4,
+    "dep_date": "05-DEC-18",
+    "n_residues": 90,
+    "ligand_names": [
+      "MYR"
+    ],
+    "n_ligand_atoms": 16,
+    "n_pocket_6A": 16
+  },
+  {
+    "sample_id": "lig_tr_066",
+    "pdb_id": "6MV7",
+    "chain_id": "A",
+    "entity_id": "6MV7_1",
+    "cluster_30": "2296_30",
+    "resolution_angstrom": 2.59,
+    "dep_date": "24-OCT-18",
+    "n_residues": 128,
+    "ligand_names": [
+      "AMP"
+    ],
+    "n_ligand_atoms": 23,
+    "n_pocket_6A": 9
+  },
+  {
+    "sample_id": "lig_tr_067",
+    "pdb_id": "6QQK",
+    "chain_id": "A",
+    "entity_id": "6QQK_1",
+    "cluster_30": "3239_30",
+    "resolution_angstrom": 2.4,
+    "dep_date": "18-FEB-19",
+    "n_residues": 101,
+    "ligand_names": [
+      "FMN"
+    ],
+    "n_ligand_atoms": 31,
+    "n_pocket_6A": 14
+  },
+  {
+    "sample_id": "lig_tr_068",
+    "pdb_id": "6RYP",
+    "chain_id": "A",
+    "entity_id": "6RYP_1",
+    "cluster_30": "3144_30",
+    "resolution_angstrom": 2.3,
+    "dep_date": "11-JUN-19",
+    "n_residues": 164,
+    "ligand_names": [
+      "KNH",
+      "OLC"
+    ],
+    "n_ligand_atoms": 102,
+    "n_pocket_6A": 40
+  },
+  {
+    "sample_id": "lig_tr_069",
+    "pdb_id": "6Z1W",
+    "chain_id": "A",
+    "entity_id": "6Z1W_1",
+    "cluster_30": "5291_30",
+    "resolution_angstrom": 2.48,
+    "dep_date": "14-MAY-20",
+    "n_residues": 115,
+    "ligand_names": [
+      "OXN"
+    ],
+    "n_ligand_atoms": 25,
+    "n_pocket_6A": 13
+  },
+  {
+    "sample_id": "lig_tr_070",
+    "pdb_id": "7DYW",
+    "chain_id": "A",
+    "entity_id": "7DYW_1",
+    "cluster_30": "5830_30",
+    "resolution_angstrom": 2.13,
+    "dep_date": "23-JAN-21",
+    "n_residues": 236,
+    "ligand_names": [
+      "HRL"
+    ],
+    "n_ligand_atoms": 22,
+    "n_pocket_6A": 10
+  },
+  {
+    "sample_id": "lig_tr_071",
+    "pdb_id": "7E60",
+    "chain_id": "A",
+    "entity_id": "7E60_1",
+    "cluster_30": "13017_30",
+    "resolution_angstrom": 2.24,
+    "dep_date": "21-FEB-21",
+    "n_residues": 255,
+    "ligand_names": [
+      "HX9"
+    ],
+    "n_ligand_atoms": 25,
+    "n_pocket_6A": 9
+  },
+  {
+    "sample_id": "lig_tr_072",
+    "pdb_id": "7FC7",
+    "chain_id": "A",
+    "entity_id": "7FC7_1",
+    "cluster_30": "14208_30",
+    "resolution_angstrom": 2.2,
+    "dep_date": "14-JUL-21",
+    "n_residues": 96,
+    "ligand_names": [
+      "COA"
+    ],
+    "n_ligand_atoms": 48,
+    "n_pocket_6A": 10
+  },
+  {
+    "sample_id": "lig_tr_073",
+    "pdb_id": "7O2D",
+    "chain_id": "A",
+    "entity_id": "7O2D_1",
+    "cluster_30": "14409_30",
+    "resolution_angstrom": 2.68,
+    "dep_date": "30-MAR-21",
+    "n_residues": 228,
+    "ligand_names": [
+      "HEM",
+      "NAG"
+    ],
+    "n_ligand_atoms": 57,
+    "n_pocket_6A": 29
+  },
+  {
+    "sample_id": "lig_tr_074",
+    "pdb_id": "7U3F",
+    "chain_id": "A",
+    "entity_id": "7U3F_1",
+    "cluster_30": "5991_30",
+    "resolution_angstrom": 2.3,
+    "dep_date": "27-FEB-22",
+    "n_residues": 166,
+    "ligand_names": [
+      "L5L"
+    ],
+    "n_ligand_atoms": 17,
+    "n_pocket_6A": 10
+  },
+  {
+    "sample_id": "lig_tr_075",
+    "pdb_id": "8CL8",
+    "chain_id": "A",
+    "entity_id": "8CL8_1",
+    "cluster_30": "2043_30",
+    "resolution_angstrom": 2.4,
+    "dep_date": "16-FEB-23",
+    "n_residues": 264,
+    "ligand_names": [
+      "LFA",
+      "RET"
+    ],
+    "n_ligand_atoms": 59,
+    "n_pocket_6A": 28
+  },
+  {
+    "sample_id": "lig_tr_076",
+    "pdb_id": "8J98",
+    "chain_id": "A",
+    "entity_id": "8J98_1",
+    "cluster_30": "28207_30",
+    "resolution_angstrom": 2.9,
+    "dep_date": "02-MAY-23",
+    "n_residues": 184,
+    "ligand_names": [
+      "9UY"
+    ],
+    "n_ligand_atoms": 43,
+    "n_pocket_6A": 21
+  },
+  {
+    "sample_id": "lig_tr_077",
+    "pdb_id": "8T8X",
+    "chain_id": "A",
+    "entity_id": "8T8X_1",
+    "cluster_30": "16108_30",
+    "resolution_angstrom": 2.59,
+    "dep_date": "23-JUN-23",
+    "n_residues": 216,
+    "ligand_names": [
+      "ANP"
+    ],
+    "n_ligand_atoms": 31,
+    "n_pocket_6A": 15
+  },
+  {
+    "sample_id": "lig_tr_078",
+    "pdb_id": "8VEZ",
+    "chain_id": "A",
+    "entity_id": "8VEZ_1",
+    "cluster_30": "88273_30",
+    "resolution_angstrom": 2.15,
+    "dep_date": "20-DEC-23",
+    "n_residues": 115,
+    "ligand_names": [
+      "GG2"
+    ],
+    "n_ligand_atoms": 34,
+    "n_pocket_6A": 20
+  },
+  {
+    "sample_id": "lig_tr_079",
+    "pdb_id": "9CTE",
+    "chain_id": "A",
+    "entity_id": "9CTE_1",
+    "cluster_30": "86588_30",
+    "resolution_angstrom": 2.26,
+    "dep_date": "25-JUL-24",
+    "n_residues": 110,
+    "ligand_names": [
+      "WUP"
+    ],
+    "n_ligand_atoms": 37,
+    "n_pocket_6A": 21
+  }
+]

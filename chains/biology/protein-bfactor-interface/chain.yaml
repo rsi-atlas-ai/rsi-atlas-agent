@@ -1,0 +1,31 @@
+id: protein-bfactor-interface
+version: pdb-v1
+domain: biology
+question: How accurately do packing density and elastic-network physics predict residue-level crystallographic B-factor flexibility across unseen protein folds as structural context progresses from isolated high-resolution monomers to multi-chain oligomeric interfaces and moderate-resolution ligand-bound active sites?
+unit: z-score
+metric: protein_balanced_rmse_z
+direction: minimize
+group: rcsb-pdb-xray-bfactor
+image_identity: image/identity.json
+solver_scope: exactly one verified public subtree
+reference_access: reviewer only
+nodes:
+  - id: a
+    stage: beginning
+    cutoff: isolated high-resolution monomers (<=1.8 A) with isotropic WCN starter
+    sources: ["10.1073/pnas.032522499", "10.1016/S1359-0278(97)00024-2", "10.1073/pnas.0902159106"]
+    allowlist: tasks/node_a/allowlist.json
+    weights: [15, 55, 30]
+  - id: b
+    stage: middle
+    cutoff: multi-chain oligomeric complexes with inter-chain interface stiffening control
+    sources: ["10.1073/pnas.032522499", "10.1016/S1359-0278(97)00024-2", "10.1073/pnas.0902159106"]
+    allowlist: tasks/node_b/allowlist.json
+    weights: [15, 60, 25]
+  - id: c
+    stage: frontier
+    cutoff: moderate-resolution (2.1-3.0 A) ligand/cofactor-bound active-site transfer control
+    sources: ["10.1073/pnas.032522499", "10.1016/S1359-0278(97)00024-2", "10.1073/pnas.0902159106"]
+    allowlist: tasks/node_c/allowlist.json
+    weights: [10, 60, 30]
+data_sources: ["10.1093/nar/28.1.235"]
