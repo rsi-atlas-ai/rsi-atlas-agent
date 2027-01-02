@@ -1,17 +1,25 @@
 # Contribution record
 
-## Work represented
+## Contributor
 
-The package covers a question in river-stage forecasting, matched gauge windows, three evidence levels, executable starting programs, a shared runtime, independent numerical evaluation, controls, software tests and an analysis of unsuccessful comparisons.
+- Name: Zhongzhi Li
+- Affiliation: University of Georgia
+- Submission account: Zhongzhi660
+- CRediT roles reported by the contributor: Conceptualization, Methodology, Validation.
 
-## Attribution and approval
+Zhongzhi Li reports contributing to research topic selection, task design, experimental requirements and evaluation criteria, and reviewing the scientific rationale, difficulty, reproducibility and experimental results.
 
-Submitted for preliminary review through the GitHub account `Zhongzhi660`. Codex assisted with task design, implementation, experiments, validation, packaging and writing. This disclosure does not assign personal scientific contributions or manuscript authorship to the account holder.
+## AI assistance
 
-The submitting contributors still need to confirm their names, affiliations and individual CRediT roles. No authorship entitlement or approval of a manuscript is implied. Funding, conflicts, any required disclosures and the authority to distribute original code and text await contributor confirmation.
+Codex assisted with implementation, environment configuration, automated testing and documentation. The development record also includes Codex-assisted task-development drafts, experiment execution, validation and packaging. These activities do not replace the contributor's stated human review or imply independent scientific acceptance.
 
-These outstanding personal declarations are recorded explicitly for this draft proposal; they are not represented as completed. No additional reuse license for the original code or text is asserted here.
+## Declarations
 
-## Source record
+- Relevant funding: none, as declared by Zhongzhi Li.
+- Conflicts of interest: none, as declared by Zhongzhi Li.
+- The contributor supplied this statement and authorized continued submission of the materials for repository review. Approval of a future manuscript and authorship decisions remain separate.
+- No additional reuse license for original code or text is asserted by this record. Third-party source and runtime terms are documented in [LICENSES.md](LICENSES.md).
 
-The [permissions note](LICENSES.md) describes the U.S. Geological Survey observations, runtime dependencies and method references. Only the public workspaces and development evidence belong in the repository. The evaluator is delivered directly to the designated reviewer.
+## Public and private materials
+
+Only public workspaces and development evidence belong in this repository. Held-out observations, labels, evaluator programs and reference solutions remain in the separate reviewer archive. See [REVIEWER_HANDOFF.md](REVIEWER_HANDOFF.md) for its identity and the review steps still required.
