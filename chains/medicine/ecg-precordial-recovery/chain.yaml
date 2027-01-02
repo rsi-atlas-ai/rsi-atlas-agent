@@ -1,0 +1,31 @@
+id: ecg-precordial-recovery
+version: clinical-v1
+domain: medicine
+question: How reliably can standard precordial ECG leads (V1, V3, V4, V5, V6) be reconstructed from reduced limb and chest leads as cardiac physiology shifts from normal sinus rhythm to myocardial infarction and conduction pathology and finally to a wearable limb-only cross-device regime?
+unit: mV
+metric: site_balanced_rmse_mV
+direction: minimize
+group: ptb-xl-1.0.3-precordial
+image_identity: image/identity.json
+solver_scope: exactly one verified public subtree
+reference_access: reviewer only
+nodes:
+  - id: a
+    stage: beginning
+    cutoff: instantaneous linear dipole projection from limb leads I and II plus chest anchor V2 on normal sinus rhythm
+    sources: ["10.1093/oxfordjournals.eurheartj.a059647", "10.1002/clc.1980.3.2.87"]
+    allowlist: tasks/node_a/allowlist.json
+    weights: [15, 55, 30]
+  - id: b
+    stage: middle
+    cutoff: instantaneous linear dipole projection under pathological regime shift across MI, conduction disturbance, hypertrophy, and ST-T abnormalities
+    sources: ["10.1093/oxfordjournals.eurheartj.a059647", "10.1038/s41597-020-0495-6"]
+    allowlist: tasks/node_b/allowlist.json
+    weights: [15, 60, 25]
+  - id: c
+    stage: frontier
+    cutoff: instantaneous limb-only Einthoven projection after removing chest anchor V2 under unseen ECG hardware and authentic baseline drift
+    sources: ["10.1093/oxfordjournals.eurheartj.a059647", "10.1038/s41597-020-0495-6", "10.13026/kfzx-aw45"]
+    allowlist: tasks/node_c/allowlist.json
+    weights: [10, 60, 30]
+data_sources: ["10.1038/s41597-020-0495-6", "10.13026/kfzx-aw45"]

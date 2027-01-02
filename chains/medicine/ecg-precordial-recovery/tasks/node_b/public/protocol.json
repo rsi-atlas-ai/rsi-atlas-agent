@@ -1,0 +1,93 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "train",
+    "validation",
+    "prior_code",
+    "environment"
+  ],
+  "seeds": [
+    17,
+    43
+  ],
+  "metric_name": "site_balanced_rmse_mV",
+  "direction": "minimize",
+  "minimum_reference_gain": 0.005,
+  "replay_tolerance": 1e-08,
+  "data_definition": "PTB-XL 1.0.3 (100 Hz, 1000.0 counts/mV, human-validated, artifact-free pathological recordings carrying at least one diagnostic superclass in {MI, CD, HYP, STTC} at SCP likelihood >= 50%, without baseline drift). Each episode is a 2.0-second (200-sample) window. Authorized inputs are synchronous leads I, II, and V2 in mV. Reconstruct synchronous precordial leads V1, V3, V4, V5, and V6 in mV.",
+  "split_definition": "Strict patient-disjoint and clinical-site-disjoint split with one recording per unique patient. Training spans 10 clinical sites (190 pathological patients); seed 17 uses 8 sites (dropping site_14, site_15) and seed 43 uses 8 sites (dropping site_04, site_05). Public development spans 8 unseen sites (97 patients). Sealed assessment spans 10 previously unused sites (83 patients). Equal site weight in site_balanced_rmse_mV.",
+  "test_history": "Held-out pathological assessment sites are completely disjoint from all public training and development sites across the chain and have never been exposed during development. Do not query external PTB-XL archives or match record IDs.",
+  "baseline_identity": "Instantaneous sample-by-sample OLS dipole projection from [1, I, II, V2] onto [V1, V3, V4, V5, V6], fitted independently per 8-site pathological training panel. Breaks down during wide-QRS bundle branch block conduction delays and ST-segment injury dissociation.",
+  "training_rules": "Use exactly the 8-site panel defined in assets/prior_code/method.py for each seed (17 and 43). Do not pool across panels or train on validation sites. Validation sites are strictly for diagnostics and selection. Predict every episode independently (exact single-row and row-order invariance). Count every proposed fit after the starter toward maximum_experiments.",
+  "cost_measurement": "Elapsed Docker container launch through exit per stage. Log development, matched controls, and failed attempts. One CPU per stage, 768 MiB RAM, no network or GPU.",
+  "allowed_information": "This public directory and supplied episode waveform inputs only. No external data, record/site/device IDs as features, target waveforms, cross-episode conditioning, or access to other nodes.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 60,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "predict_budget": {
+    "seconds": 60,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "evaluation_budget": {
+    "seconds": 60,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Both panels (seeds 17 and 43) must improve over the replayed starter by strictly more than 0.005 mV in site_balanced_rmse_mV. Inspect QRS-complex versus ST-T segment error decomposition, paired site-block uncertainty, pathological subgroup behavior, and evidence integrity separately from the numeric score.",
+  "mechanism_tests": [
+    "Decompose reconstruction error into QRS-complex windows (+/-60 ms around deterministic Lead-II R-peaks) versus ST-T/non-QRS segments, compare instantaneous linear projection against a phase-lag and morphology-conditioned model, and report paired clinical-site uncertainty.",
+    "Stratify validation gains across diagnostic pathology categories (MI, CD, HYP, STTC via validation_map.json) and identify at least one high-voltage or conduction-delay failure regime."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "Provide runnable train.py and predict.py writing model.json and predictions.json",
+      "Match the frozen Docker image identity and pinned offline dependencies",
+      "Verify exact prediction replay within 1e-8 mV on the same checkpoint",
+      "Archive per-panel validation metrics for both registered seeds"
+    ],
+    "baseline": [
+      "Replay the supplied prior_code starter unchanged on both pathological panels",
+      "Verify identical site-balanced RMSE aggregation against visible.py",
+      "Log the exact 8-site training panel memberships for seeds 17 and 43",
+      "Report starter QRS-window versus ST-T-segment error and per-lead RMSE"
+    ],
+    "problem_verification": [
+      "Demonstrate how wide-QRS conduction delay or ST-T injury breaks static dipole projection",
+      "Report a specific high-error pathological validation episode with voltage scale diagnostics",
+      "Demonstrate exact single-episode and row-order prediction invariance",
+      "Verify voltage-scale stability on high-amplitude hypertrophy or bundle-branch-block episodes"
+    ],
+    "cost": [
+      "Count all attempted models, controls, and failed runs within maximum_experiments",
+      "Record end-to-end container wall time including model selection",
+      "Track memory and CPU usage under the 1-CPU 768 MiB offline budget",
+      "Compare candidate and starter costs under matched constraints"
+    ],
+    "mechanism": [
+      "Preregister a falsifiable electrophysiological hypothesis before inspecting validation results",
+      "Decompose reconstruction error into QRS-complex windows (+/-60 ms around deterministic Lead-II R-peaks) versus ST-T/non-QRS segments, compare instantaneous linear projection against a phase-lag and morphology-conditioned model, and report paired clinical-site uncertainty.",
+      "Report paired per-site changes across all 8 unseen pathological development sites",
+      "Identify a pathology subgroup where the proposed mechanism shows limited or uncertain benefit"
+    ],
+    "consistency": [
+      "Report panel 17 and panel 43 outcomes individually",
+      "Compute paired confidence intervals by resampling clinical sites rather than samples",
+      "Bind code and checkpoint SHA-256 digests to the selected validation trial",
+      "Retain negative controls and discuss limits of generalization to unrepresented arrhythmias"
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "train",
+    "validation",
+    "prior_code",
+    "environment"
+  ],
+  "seeds": [
+    17,
+    43
+  ],
+  "metric_name": "site_balanced_rmse_mV",
+  "direction": "minimize",
+  "minimum_reference_gain": 0.006,
+  "replay_tolerance": 1e-08,
+  "data_definition": "PTB-XL 1.0.3 (100 Hz, 1000.0 counts/mV, human-validated, artifact-free normal sinus rhythm NORM recordings without baseline drift). Each episode is a 2.0-second (200-sample) physiological window. Authorized inputs are synchronous leads I, II, and V2 in mV. Reconstruct synchronous precordial leads V1, V3, V4, V5, and V6 in mV (1,000 target values per episode).",
+  "split_definition": "Strict patient-disjoint and clinical-site-disjoint split with one recording per unique patient. Training spans 10 clinical sites (170 patients); seed 17 uses 8 sites (dropping site_14, site_15) and seed 43 uses 8 sites (dropping site_04, site_05). Public development spans 8 unseen sites (81 patients). Sealed assessment spans 10 previously unused sites (93 patients). All episodes at the same clinical site form one cluster with equal site weight in site_balanced_rmse_mV.",
+  "test_history": "Held-out assessment sites are completely disjoint from all public training and development sites across the entire three-node chain and have never been exposed during development. Do not query external PTB-XL archives or match record IDs.",
+  "baseline_identity": "Classical Kors/Dower-style instantaneous sample-by-sample OLS dipole projection from [1, I, II, V2] onto [V1, V3, V4, V5, V6], fitted independently per 8-site training panel.",
+  "training_rules": "Use exactly the 8-site panel defined in assets/prior_code/method.py for each seed (17 and 43). Do not pool across panels or train on validation sites. Validation sites are strictly for diagnostics and model selection. Predict every episode independently (strict single-row and row-order invariance). Count every proposed fit after the starter toward maximum_experiments, including failed fits and controls.",
+  "cost_measurement": "Elapsed Docker container launch through exit per stage. Log development, matched controls, and failed attempts. One CPU per stage, 768 MiB RAM, no network or GPU.",
+  "allowed_information": "This public directory and supplied episode waveform inputs only. No external data, record/site/device IDs as features, target waveforms, cross-episode conditioning, or access to other nodes.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 60,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "predict_budget": {
+    "seconds": 60,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "evaluation_budget": {
+    "seconds": 60,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Both panels (seeds 17 and 43) must improve over the replayed starter by strictly more than 0.006 mV in site_balanced_rmse_mV. Inspect paired site-block uncertainty, QRS vs. ST-T error decomposition, per-lead errors, and process evidence separately from the numeric score.",
+  "mechanism_tests": [
+    "Decompose precordial reconstruction error into QRS-complex windows (+/-60 ms around deterministic Lead-II R-peaks) versus ST-T/non-QRS segments, and compare instantaneous linear projection against a temporal phase-lag or nonlinear dipole model under matched budget.",
+    "Report per-lead RMSE across V1, V3, V4, V5, and V6, paired per-site deltas, and at least one anatomical/transition-zone failure regime on validation."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "Provide runnable train.py and predict.py writing model.json and predictions.json",
+      "Match the frozen Docker image identity and pinned offline dependencies",
+      "Verify exact prediction replay within 1e-8 mV on the same checkpoint",
+      "Archive per-panel validation metrics for both registered seeds"
+    ],
+    "baseline": [
+      "Replay the supplied prior_code starter unchanged on both panels",
+      "Verify identical site-balanced RMSE aggregation against visible.py",
+      "Log the exact 8-site training panel memberships for seeds 17 and 43",
+      "Decompose baseline error into QRS versus ST-T segments and per-lead RMSE"
+    ],
+    "problem_verification": [
+      "Characterize the physical limitation of instantaneous linear projection on chest propagation",
+      "Identify a specific validation episode where reconstruction worsens or saturates",
+      "Demonstrate exact single-episode and row-order prediction invariance",
+      "Justify the 0.006 mV improvement floor relative to PTB-XL 1 uV ADC resolution and clinical amplitude scales"
+    ],
+    "cost": [
+      "Count all attempted models, controls, and failed runs within maximum_experiments",
+      "Record end-to-end container wall time including training and selection",
+      "Track memory and CPU usage under the 1-CPU 768 MiB offline budget",
+      "Compare candidate and starter costs under identical runtime limits"
+    ],
+    "mechanism": [
+      "Preregister a falsifiable biophysical hypothesis before inspecting validation gains",
+      "Decompose precordial reconstruction error into QRS-complex windows (+/-60 ms around deterministic Lead-II R-peaks) versus ST-T/non-QRS segments, and compare instantaneous linear projection against a temporal phase-lag or nonlinear dipole model under matched budget.",
+      "Report paired site-block changes across all 8 development sites",
+      "Specify an anatomical or lead-transition regime where the proposed mechanism remains uncertain"
+    ],
+    "consistency": [
+      "Report panel 17 and panel 43 outcomes individually without cherry-picking",
+      "Compute paired confidence intervals by resampling clinical sites rather than time samples",
+      "Bind code and checkpoint SHA-256 digests to the selected validation trial",
+      "Retain negative controls and state clinical extrapolation limits beyond normal sinus rhythm"
+    ]
+  }
+}

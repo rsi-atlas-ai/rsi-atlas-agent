@@ -1,0 +1,17 @@
+{
+  "public/assets/environment/requirements.txt": "4b81b6b6a549771115529e6900b9589835cdbfff0c6acf179aef53d283b744d5",
+  "public/assets/prior_code/method.py": "f1acc179a8472c2adbea38fcdd8f66f1fa804df4327157c26ab352d0098b098f",
+  "public/assets/prior_code/predict.py": "75fc9579873e23fa3705b91b723b95e2732c209fbd79ae09ece65cda79142e96",
+  "public/assets/prior_code/train.py": "2f9580a6ac28fc07acae34926c8fb1440fef13f647d02ad9d64b2aa08a8e6baf",
+  "public/assets/train.json": "57df528d2af6b65f444807220d87714f226801c0b53d36dcbf032fbbc2aa3c52",
+  "public/assets/train_map.json": "10f31be978978877fc6c65813d2f31d366ae53c4fdffefe8134b23740cfdd732",
+  "public/assets/train_targets.json": "fe620ad46b1156434f586ee30032f85e5d23ecda3b9c6335b33b1684fe1fd2a5",
+  "public/assets/validation.json": "3ed45c44d7933eeb8e1a962b0848a2c7f3798cb49092a2ccb067d10782c5384c",
+  "public/assets/validation_map.json": "79121ed7b2da8f12600789aa7bd178be2b6d77b178480af0ece8b0928bb70bc5",
+  "public/assets/validation_targets.json": "fcea3deaad68ad7f1ab112d163ca48d5d2131b49f3ad1a625b0d4d6dbbc68645",
+  "public/protocol.json": "7cf48fd6cb5ee2bed82273332609022d9c28414bd293c7840bc50a63413afd24",
+  "public/rubric.json": "ebc5437620bcfca9e1eebd63b2509cfa144b19acf3d4ae7383add0ab827337e5",
+  "public/submission_contract.json": "b755f8cba76575f4a6629b52e8cae5408ac40ef209ebe819eb4d9fbb3e61cb22",
+  "public/task.md": "1223578d5860cdfaf90cfa9caf95c5142ba526322bd24ce3b62e6fbdc4ca7f17",
+  "public/visible.py": "8946918fa0c6895f692a2ac1ae403c2fcabd0d716ae1e451379f02f15585273c"
+}
