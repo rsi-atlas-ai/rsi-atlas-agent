@@ -1,0 +1,92 @@
+{
+  "a": {
+    "image_id": "sha256:b39cf364f615567159c413dd59835bdf5580e892ab2c84b6a874d8978e188005",
+    "development_episodes": 32,
+    "rmse_degC": {
+      "17": 0.173969538374491,
+      "43": 0.164488633714673
+    },
+    "runs": [
+      {
+        "repeat": 1,
+        "elapsed_seconds": {
+          "train": 0.41011,
+          "predict": 0.40891,
+          "judge": 0.205
+        },
+        "train_sha256": "2656e1d9001f0e49efd6de51d7f630d86a24cfb05cd58a4de1fa30ada9de17d0",
+        "predictions_sha256": "b3c45f7ed5174217f63af13f6f7664440902bd40fe44b6a95b1f2c1e13f70855"
+      },
+      {
+        "repeat": 2,
+        "elapsed_seconds": {
+          "train": 0.4082,
+          "predict": 0.40737,
+          "judge": 0.20714
+        },
+        "train_sha256": "2656e1d9001f0e49efd6de51d7f630d86a24cfb05cd58a4de1fa30ada9de17d0",
+        "predictions_sha256": "b3c45f7ed5174217f63af13f6f7664440902bd40fe44b6a95b1f2c1e13f70855"
+      }
+    ]
+  },
+  "b": {
+    "image_id": "sha256:b39cf364f615567159c413dd59835bdf5580e892ab2c84b6a874d8978e188005",
+    "development_episodes": 31,
+    "rmse_degC": {
+      "17": 0.33312498010385294,
+      "43": 0.3135110686808538
+    },
+    "runs": [
+      {
+        "repeat": 1,
+        "elapsed_seconds": {
+          "train": 0.60824,
+          "predict": 0.40692,
+          "judge": 0.2069
+        },
+        "train_sha256": "fc99e91c5cc5c853d022579880a12102164f158d22393349cb9ab8dd90b2fa97",
+        "predictions_sha256": "34e445001767b1b55620120cfa3315f137daad10b08754fee5a3f0183f9a5513"
+      },
+      {
+        "repeat": 2,
+        "elapsed_seconds": {
+          "train": 0.61152,
+          "predict": 0.40691,
+          "judge": 0.20786
+        },
+        "train_sha256": "fc99e91c5cc5c853d022579880a12102164f158d22393349cb9ab8dd90b2fa97",
+        "predictions_sha256": "34e445001767b1b55620120cfa3315f137daad10b08754fee5a3f0183f9a5513"
+      }
+    ]
+  },
+  "c": {
+    "image_id": "sha256:b39cf364f615567159c413dd59835bdf5580e892ab2c84b6a874d8978e188005",
+    "development_episodes": 33,
+    "rmse_degC": {
+      "17": 0.2467512385478082,
+      "43": 0.24456139651502212
+    },
+    "runs": [
+      {
+        "repeat": 1,
+        "elapsed_seconds": {
+          "train": 0.4073,
+          "predict": 0.4198,
+          "judge": 0.20815
+        },
+        "train_sha256": "790bcc86fe38078c2e47dcd31a70f70f1aaedd3a3a42627d1a6119a0e3d1437f",
+        "predictions_sha256": "1f89610022e1d67ff5ba63968c9d3ceea721d1220dd75fd04d6c75bfcb11b011"
+      },
+      {
+        "repeat": 2,
+        "elapsed_seconds": {
+          "train": 0.40892,
+          "predict": 0.41662,
+          "judge": 0.2064
+        },
+        "train_sha256": "790bcc86fe38078c2e47dcd31a70f70f1aaedd3a3a42627d1a6119a0e3d1437f",
+        "predictions_sha256": "1f89610022e1d67ff5ba63968c9d3ceea721d1220dd75fd04d6c75bfcb11b011"
+      }
+    ]
+  }
+}

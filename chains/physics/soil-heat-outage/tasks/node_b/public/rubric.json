@@ -1,0 +1,14 @@
+{
+  "node": "b",
+  "weights": {
+    "starter": 15,
+    "successor": 60,
+    "process": 25
+  },
+  "starter": "Mean over the two panels of the indicator that starter RMSE minus candidate RMSE strictly exceeds 0.02 deg C.",
+  "successor": "For each panel clip (starter - candidate) / (starter - sealed reference) to [0,1], then average. All entries are station-balanced RMSE. Reject the benchmark version if either reference gap is at most 0.02 deg C.",
+  "process": "Fraction of 24 criteria in protocol.json/evidence_rubric passing with traceable evidence. Each criterion counts once. Credit the frozen control only with the logged pre-feedback snapshot.",
+  "required_test": "Compare a common response time with a locally varying one using the same level correction and budget. Estimate their paired gain separately when the 5 cm daily range increases and when it does not, then take the difference.",
+  "confidence": "Use the paired station bootstrap in task.md. Report uncertainty separately from the numerical score. A zero-crossing interval does not establish a sign. Mechanism results do not change selection.",
+  "invalid": "Reject leakage, missing or repeated keys, nonfinite or out-of-domain values, over-budget jobs and replay discrepancies above tolerance. Incomplete submissions earn no score."
+}

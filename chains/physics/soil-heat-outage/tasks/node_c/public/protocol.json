@@ -1,0 +1,93 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "train",
+    "validation",
+    "prior_code",
+    "environment"
+  ],
+  "seeds": [
+    17,
+    43
+  ],
+  "metric_name": "station_balanced_rmse_degC",
+  "direction": "minimize",
+  "minimum_reference_gain": 0.02,
+  "replay_tolerance": 1e-08,
+  "data_definition": "USCRN Hourly02 2023. upper is 5 cm for 336 hourly values, history is 20 cm for 168 hours. Recover the last 24 hours at 20 cm in deg C. Channel lower (50 cm) has 336 complete observations. No 10 cm channel.",
+  "split_definition": "Disjoint station split. Slots are disjoint across cuts within each station-year. Eight of ten training sites per seed. Five public development sites. Independent reserved sites. Never pair episodes across splits.",
+  "test_history": "Same assessment stations as field-v3. Neither their inputs nor their outcomes were used for procedure selection. Prior revisions and separate pilot stations informed the design. Public source lookup is prohibited.",
+  "baseline_identity": "Locally selected transient response with a fitted drift correction",
+  "training_rules": "Fit each seed on its own registered training panel only. Replay the starter as trial 0. Freeze trial 1 before new validation feedback and run it once. Count every proposed fit after the starter, including failed attempts and refitted controls. Each covers both panels. Use validation only for diagnosis and selection. Select by unrounded mean validation RMSE, earliest valid trial first on ties, including trial 0. Predict each episode independently. For solve, attempt 1 carries the better of trial 0 and trial 1. Keep both scores and identify the actual winning trial in the report.",
+  "cost_measurement": "Elapsed Docker launch through exit per stage. Log development and failed attempts. One CPU per stage, no network or GPUs.",
+  "allowed_information": "Assigned public directory and supplied episode inputs only. No external lookup, IDs as features, unavailable 20 cm readings, cross-episode conditioning or access to other tasks.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 60,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "predict_budget": {
+    "seconds": 60,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "evaluation_budget": {
+    "seconds": 60,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Both panels must improve over the replayed starter by strictly more than 0.02 deg C. Inspect paired station errors, the required controls, uncertainty and evidence integrity separately from the numeric score. Do not interpret skill as identification of material constants.",
+  "mechanism_tests": [
+    "Refit the same procedure without 50 cm during training and prediction. Distinguish the gain from adding 50 cm from the gain over the starter. Check the shallow-only arm is invariant to the withheld trace.",
+    "Report mean bias, within-day variation error and at least one failure regime on validation."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "Provide runnable entry points and model file",
+      "Match the numbered inputs and frozen environment",
+      "Repeat prediction on the same checkpoint",
+      "Archive panel-specific validation scores"
+    ],
+    "baseline": [
+      "Replay the supplied code unchanged",
+      "Use the same episode and site weights",
+      "Log the two panel memberships",
+      "Decompose level and within-day error"
+    ],
+    "problem_verification": [
+      "Define the hours unavailable at the failed sensor",
+      "Report a worsening prediction or document the search if none worsened",
+      "Show sample-order invariance",
+      "Justify the effect threshold in deg C without claiming sensor precision"
+    ],
+    "cost": [
+      "Retain all failed attempts in the budget",
+      "Record wall time including model selection",
+      "Track resources for full train and predict stages",
+      "Show trial 1 was frozen before feedback and ran once under matched constraints"
+    ],
+    "mechanism": [
+      "Log a falsifiable expectation before testing",
+      "Refit the same procedure without 50 cm during training and prediction. Distinguish the gain from adding 50 cm from the gain over the starter. Check the shallow-only arm is invariant to the withheld trace.",
+      "Report paired per-site changes",
+      "Identify a regime where the proposed explanation is uncertain"
+    ],
+    "consistency": [
+      "Inspect both panel results individually",
+      "Use matched whole-station draws for uncertainty and report whether the interval spans zero",
+      "Link model and code digests to the selected trial",
+      "Keep negative findings and state limits on extrapolation"
+    ]
+  }
+}

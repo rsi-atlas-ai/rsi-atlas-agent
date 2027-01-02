@@ -1,0 +1,10 @@
+{
+  "image_id": "sha256:b39cf364f615567159c413dd59835bdf5580e892ab2c84b6a874d8978e188005",
+  "config_id": "sha256:b617bc40ca47a3d99b09c93f04e392539c6604e05423bd10e0e12db5d39a5060",
+  "platform": "linux/arm64",
+  "runtime": "Docker Engine 29.5.2",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "image_tar_sha256": "4c9f0608498f65460d510969cf3b8543c6a68f81ddb5238d839ad2c8e3bc8178",
+  "base_index": "sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2"
+}
