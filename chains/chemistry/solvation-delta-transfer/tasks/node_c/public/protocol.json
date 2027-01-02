@@ -1,0 +1,93 @@
+{
+  "mode": "research",
+  "public_asset_ids": [
+    "train",
+    "validation",
+    "prior_code",
+    "environment"
+  ],
+  "seeds": [
+    17,
+    43
+  ],
+  "metric_name": "scaffold_balanced_rmse_kcal_mol",
+  "direction": "minimize",
+  "minimum_reference_gain": 0.15,
+  "replay_tolerance": 1e-08,
+  "data_definition": "FreeSolv v0.52 semi-supervised physics-transfer regime. Training provides 426 molecules across 24 clusters with SMILES and calc_kcal_mol: 10 core monofunctional/simple-aryl clusters (224 molecules) include both expt_kcal_mol and calc_kcal_mol, while 14 auxiliary polar/polyfunctional/heterocyclic clusters (202 molecules) have calc_kcal_mol only (expt_kcal_mol is null). Public validation (83 molecules, 6 polar clusters) and private test (72 molecules, 6 polar clusters) provide SMILES ONLY (calc_kcal_mol is unavailable at inference). Predict experimental aqueous hydration free energy in kcal/mol.",
+  "split_definition": "Same 24 training clusters and 6-cluster polar validation / 6-cluster polar private test splits as Node B, with zero molecule or cluster overlap across splits. Each registered panel (seeds 17 and 43) excludes 2 core clusters and 2 auxiliary clusters (4 disjoint clusters per seed), yielding 8 experimentally labeled core clusters and 12 calc-only auxiliary clusters per panel.",
+  "test_history": "All 39 chemical scaffold clusters were partitioned once from FreeSolv v0.52 (SHA-256 ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72) with strict cluster disjointness and minimum validation/test cluster size 9. Private test molecules never appear in any public file. Do not look up public FreeSolv/SAMPL archives.",
+  "baseline_identity": "Non-additive physicochemical + VSA + Gasteiger Ridge + RBF-KRR pure-SMILES QSPR fitted solely on experimentally labeled core training clusters (ignoring calc_kcal_mol and auxiliary clusters)",
+  "training_rules": "Use exactly the panel exclusion lists in assets/prior_code/method.py for seeds 17 and 43. No pooling across panels. Public validation molecules are for diagnostics and model selection only; never fit on validation. Rank candidate trials by mean validation scaffold_balanced_rmse_kcal_mol across panels, breaking ties toward the earlier trial. Predict each test molecule independently (row-order and single-row invariant). Count every proposed fit after replaying the starter, including failed fits and mechanism controls, up to 6 experiments; keep the starter eligible.",
+  "cost_measurement": "Elapsed Docker container wall time from launch through exit per stage (train, predict, evaluate). Log development trials and failed attempts. Single CPU, 768 MiB RAM, no network, no GPU.",
+  "allowed_information": "This public subtree and supplied inputs only (training SMILES + training calc_kcal_mol + core training expt_kcal_mol; validation/test SMILES only). No external data, no FreeSolv/SAMPL lookup, no running external MD simulations, no test-time transductive conditioning, and no access to other chain nodes.",
+  "submission_interface": "train.py + predict.py -> predictions.json",
+  "train_budget": {
+    "seconds": 60,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "predict_budget": {
+    "seconds": 60,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "evaluation_budget": {
+    "seconds": 60,
+    "memory_mb": 768,
+    "cpus": 1,
+    "gpu": false,
+    "output_mb": 16,
+    "max_files": 64
+  },
+  "maximum_experiments": 6,
+  "scientific_acceptance": "Both registered panels (seeds 17 and 43) must improve over the replayed starter by strictly more than 0.15 kcal/mol in scaffold_balanced_rmse_kcal_mol. Inspect paired cluster bootstrap intervals, bias-squared versus variance decomposition, required mechanism controls, and evidence integrity separately from numeric scores.",
+  "mechanism_tests": [
+    "Run a matched three-way mechanism ablation under identical model family, panels, and budget: (1) direct fit on experimental core labels only (no calc supervision), (2) pure physics distillation onto training calc_kcal_mol across core + auxiliary clusters without experimental debiasing, and (3) physics distillation plus experimental delta-residual correction. State whether auxiliary MD distillation alone introduces systematic force-field bias on unseen polar scaffolds and how debiasing alters cluster bias-squared versus variance.",
+    "Report paired per-cluster RMSE changes, cluster mean-bias squared versus within-cluster variance reductions, and at least one chemical scaffold where predictions worsen or remain high-error."
+  ],
+  "evidence_rubric": {
+    "reproducibility": [
+      "Provide runnable train.py and predict.py writing deterministic model.json and predictions.json",
+      "Execute strictly inside the pinned offline container environment and match supplied inputs",
+      "Confirm bit-identical or within-tolerance (<= 1e-8 kcal/mol) replay across repeated prediction runs",
+      "Archive per-panel validation scaffold_balanced_rmse_kcal_mol and artifact SHA-256 digests"
+    ],
+    "baseline": [
+      "Replay assets/prior_code unchanged before proposing modifications",
+      "Compute scaffold_balanced_rmse_kcal_mol with equal weight per scaffold cluster",
+      "Log exact panel cluster memberships and molecule counts for seeds 17 and 43",
+      "Decompose baseline MSE into cluster mean-bias squared and within-cluster residual variance"
+    ],
+    "problem_verification": [
+      "Verify authorized input channels and absence of leaked target or forbidden force-field columns",
+      "Report at least one specific unseen chemical scaffold or molecule class where error increases or persists",
+      "Demonstrate row-order reversal and single-molecule prediction invariance (<= 1e-8 kcal/mol)",
+      "Interpret the 0.15 kcal/mol effect threshold relative to FreeSolv experimental uncertainty (~0.6 kcal/mol) and cluster variation"
+    ],
+    "cost": [
+      "Count all attempted fits, ablations, and failed trials against the 6-experiment cap",
+      "Record wall-clock container runtime for training, prediction, and model selection",
+      "Stay within 60 s, 768 MiB RAM, 1 CPU, 16 MiB output, and 64-file stage budgets",
+      "Compare the selected submission against a prespecified single-run control under matched constraints"
+    ],
+    "mechanism": [
+      "State a falsifiable chemical hypothesis linking molecular structure or force-field error to solvation residuals before fitting",
+      "Run a matched three-way mechanism ablation under identical model family, panels, and budget: (1) direct fit on experimental core labels only (no calc supervision), (2) pure physics distillation onto training calc_kcal_mol across core + auxiliary clusters without experimental debiasing, and (3) physics distillation plus experimental delta-residual correction. State whether auxiliary MD distillation alone introduces systematic force-field bias on unseen polar scaffolds and how debiasing alters cluster bias-squared versus variance.",
+      "Report paired per-scaffold validation error changes and bias-vs-variance attribution",
+      "Identify a chemical functional-group or steric regime where the proposed mechanism remains uncertain or fails"
+    ],
+    "consistency": [
+      "Inspect both registered seed panels (17 and 43) individually rather than only their mean",
+      "Use whole-cluster paired bootstrap resampling rather than molecule-level i.i.d. intervals",
+      "Bind selected model and code digests to the reported validation logs and final submission",
+      "Retain negative control outcomes and explicitly state domain-of-applicability limits for unseen chemistries"
+    ]
+  }
+}

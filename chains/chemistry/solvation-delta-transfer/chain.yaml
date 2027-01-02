@@ -1,0 +1,31 @@
+id: solvation-delta-transfer
+version: solvation-v1
+domain: chemistry
+question: Why do additive functional-group models and classical explicit-solvent molecular dynamics force fields systematically mispredict experimental aqueous hydration free energies across unseen molecular scaffolds, and how well can physics-grounded residual models transfer when force-field calculations are unavailable at inference?
+unit: kcal/mol
+metric: scaffold_balanced_rmse_kcal_mol
+direction: minimize
+group: freesolv-v0.52-hydration
+image_identity: image/identity.json
+solver_scope: exactly one verified public subtree
+reference_access: reviewer only
+nodes:
+  - id: a
+    stage: beginning
+    cutoff: additive atom and H-bond functional-group ridge QSPR
+    sources: ["10.1007/BF00646936", "10.1021/ci034243x"]
+    allowlist: tasks/node_a/allowlist.json
+    weights: [15, 55, 30]
+  - id: b
+    stage: middle
+    cutoff: global linear recalibration of GAFF/AM1-BCC/TIP3P alchemical MD hydration free energies
+    sources: ["10.1007/s10822-014-9747-x", "10.1002/jcc.10128"]
+    allowlist: tasks/node_b/allowlist.json
+    weights: [15, 60, 25]
+  - id: c
+    stage: frontier
+    cutoff: non-additive topological QSPR trained on experimental core scaffolds without auxiliary MD supervision
+    sources: ["10.1007/s10822-014-9747-x", "10.1021/acs.jctc.5b00099", "10.1021/acs.jced.7b00104"]
+    allowlist: tasks/node_c/allowlist.json
+    weights: [10, 60, 30]
+data_sources: ["10.1007/s10822-014-9747-x", "10.1021/acs.jced.7b00104"]

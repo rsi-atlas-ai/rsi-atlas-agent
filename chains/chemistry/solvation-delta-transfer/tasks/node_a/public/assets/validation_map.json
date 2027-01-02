@@ -1,0 +1,954 @@
+[
+  {
+    "sample_id": "fs_0009",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 9,
+    "iupac": "1,2-dimethylcyclohexane",
+    "cluster": "cycloalkane_ene",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0017",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 17,
+    "iupac": "indane",
+    "cluster": "cycloalkane_ene",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0018",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 18,
+    "iupac": "ethoxybenzene",
+    "cluster": "aryl_ether_alcohol",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0023",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 23,
+    "iupac": "cycloheptanol",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0024",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 24,
+    "iupac": "methyl cyclopropanecarboxylate",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0025",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 25,
+    "iupac": "benzonitrile",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0047",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 47,
+    "iupac": "2-hydroxybenzaldehyde",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0048",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 48,
+    "iupac": "azetidine",
+    "cluster": "aliph_N_heterocycle",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0060",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 60,
+    "iupac": "2,3-dichlorodibenzo-p-dioxin",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0064",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 64,
+    "iupac": "methyl paraben",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0072",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 72,
+    "iupac": "1-(2-hydroxyethylamino)-9,10-anthraquinone",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0075",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 75,
+    "iupac": "1-methylpiperazine",
+    "cluster": "aliph_N_heterocycle",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0077",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 77,
+    "iupac": "cyclohepta-1,3,5-triene",
+    "cluster": "cycloalkane_ene",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0083",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 83,
+    "iupac": "phenylmethanol",
+    "cluster": "aryl_ether_alcohol",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0090",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 90,
+    "iupac": "imidazole",
+    "cluster": "heteroaromatic_5ring_fused",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0091",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 91,
+    "iupac": "1,2,3,7-tetrachlorodibenzo-p-dioxin",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0097",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 97,
+    "iupac": "2-chloro-1,1,1-trimethoxy-ethane",
+    "cluster": "acyclic_halo_oxygenate",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0106",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 106,
+    "iupac": "2-chloro-2-(difluoromethoxy)-1,1,1-trifluoro-ethane",
+    "cluster": "acyclic_halo_oxygenate",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0110",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 110,
+    "iupac": "trimethoxymethylbenzene",
+    "cluster": "aryl_ether_alcohol",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0111",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 111,
+    "iupac": "ethyl benzoate",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0118",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 118,
+    "iupac": "4-methylmorpholine",
+    "cluster": "aliph_N_heterocycle",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0119",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 119,
+    "iupac": "3-hydroxybenzonitrile",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0126",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 126,
+    "iupac": "piperidine",
+    "cluster": "aliph_N_heterocycle",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0141",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 141,
+    "iupac": "cyclopropane",
+    "cluster": "cycloalkane_ene",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0152",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 152,
+    "iupac": "1-methylimidazole",
+    "cluster": "heteroaromatic_5ring_fused",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0157",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 157,
+    "iupac": "2-chlorodibenzo-p-dioxin",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0161",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 161,
+    "iupac": "cyclohexene",
+    "cluster": "cycloalkane_ene",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0162",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 162,
+    "iupac": "1,4-dimethylpiperazine",
+    "cluster": "aliph_N_heterocycle",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0164",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 164,
+    "iupac": "quinone",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0170",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 170,
+    "iupac": "1,2,3,4,7-pentachlorodibenzo-p-dioxin",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0173",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 173,
+    "iupac": "benzaldehyde",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0176",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 176,
+    "iupac": "1-(p-tolyl)ethanone",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0184",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 184,
+    "iupac": "1,2,3,4,6,7,8,9-octachlorodibenzo-p-dioxin",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0193",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 193,
+    "iupac": "1,2,4-trichlorodibenzo-p-dioxin",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0199",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 199,
+    "iupac": "butyl paraben",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0201",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 201,
+    "iupac": "cyclopentanone",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0207",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 207,
+    "iupac": "1-methylcyclohexene",
+    "cluster": "cycloalkane_ene",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0211",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 211,
+    "iupac": "2-propoxyethanol",
+    "cluster": "acyclic_halo_oxygenate",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0212",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 212,
+    "iupac": "phenyl formate",
+    "cluster": "aryl_ether_alcohol",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0215",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 215,
+    "iupac": "1,1,1-trifluoro-2,2,2-trimethoxyethane",
+    "cluster": "acyclic_halo_oxygenate",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0223",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 223,
+    "iupac": "heptachlor",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0233",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 233,
+    "iupac": "2,7-dichlorodibenzo-p-dioxin",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0235",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 235,
+    "iupac": "methylcyclopentane",
+    "cluster": "cycloalkane_ene",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0239",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 239,
+    "iupac": "3-hydroxybenzaldehyde",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0247",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 247,
+    "iupac": "1-amino-4-hydroxy-9,10-anthracenedione",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0248",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 248,
+    "iupac": "1,4-diamino-9,10-anthracenedione",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0267",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 267,
+    "iupac": "3-methyl-1H-indole",
+    "cluster": "heteroaromatic_5ring_fused",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0269",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 269,
+    "iupac": "cyclohexane",
+    "cluster": "cycloalkane_ene",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0276",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 276,
+    "iupac": "1,2,3,4-tetrachlorodibenzo-p-dioxin",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0277",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 277,
+    "iupac": "2,6-dichlorosyringaldehyde",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0278",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 278,
+    "iupac": "cyclohexanamine",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0289",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 289,
+    "iupac": "methylcyclohexane",
+    "cluster": "cycloalkane_ene",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0290",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 290,
+    "iupac": "2-methylthiophene",
+    "cluster": "heteroaromatic_5ring_fused",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0295",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 295,
+    "iupac": "chlordane",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0298",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 298,
+    "iupac": "ethyl paraben",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0307",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 307,
+    "iupac": "2,2-dichloro-1,1-difluoro-1-methoxy-ethane",
+    "cluster": "acyclic_halo_oxygenate",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0313",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 313,
+    "iupac": "1-methylpyrrole",
+    "cluster": "heteroaromatic_5ring_fused",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0319",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 319,
+    "iupac": "3,5,5-trimethylcyclohex-2-en-1-one",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0324",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 324,
+    "iupac": "4-hydroxybenzonitrile",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0327",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 327,
+    "iupac": "(1S,5R)-2-methyl-5-(1-methylethenyl)-2-cyclohexen-1-ol",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0332",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 332,
+    "iupac": "1,2-dimethoxybenzene",
+    "cluster": "aryl_ether_alcohol",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0336",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 336,
+    "iupac": "anisole",
+    "cluster": "aryl_ether_alcohol",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0348",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 348,
+    "iupac": "cyclohexanone",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0351",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 351,
+    "iupac": "1-chloro-2-(2-chloroethoxy)ethane",
+    "cluster": "acyclic_halo_oxygenate",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0359",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 359,
+    "iupac": "1-methylpiperidine",
+    "cluster": "aliph_N_heterocycle",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0362",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 362,
+    "iupac": "(2S,5R)-2-isopropyl-5-methylcyclohexanone",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0366",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 366,
+    "iupac": "dibenzo-p-dioxin",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0381",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 381,
+    "iupac": "methyl cyclohexanecarboxylate",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0384",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 384,
+    "iupac": "1-chlorodibenzo-p-dioxin",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0388",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 388,
+    "iupac": "2-chlorosyringaldehyde",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0390",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 390,
+    "iupac": "1-benzylimidazole",
+    "cluster": "heteroaromatic_5ring_fused",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0393",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 393,
+    "iupac": "1-cyclopropylethanone",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0394",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 394,
+    "iupac": "pyrrole",
+    "cluster": "heteroaromatic_5ring_fused",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0396",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 396,
+    "iupac": "1,4-dimethylcyclohexane",
+    "cluster": "cycloalkane_ene",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0397",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 397,
+    "iupac": "cyclohexanol",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0403",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 403,
+    "iupac": "(2R,5R)-2-methyl-5-(1-methylethenyl)-cyclohexanone",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0411",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 411,
+    "iupac": "cyclopentanol",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0419",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 419,
+    "iupac": "methyl benzoate",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0420",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 420,
+    "iupac": "4-methylbenzaldehyde",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0422",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 422,
+    "iupac": "piperazine",
+    "cluster": "aliph_N_heterocycle",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0424",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 424,
+    "iupac": "2-ethoxyethanol",
+    "cluster": "acyclic_halo_oxygenate",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0432",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 432,
+    "iupac": "2,3,7,8-tetrachlorodibenzo-p-dioxin",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0433",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 433,
+    "iupac": "dichlobenil",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0436",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 436,
+    "iupac": "diethoxymethoxybenzene",
+    "cluster": "aryl_ether_alcohol",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0441",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 441,
+    "iupac": "2-phenylethanol",
+    "cluster": "aryl_ether_alcohol",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0453",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 453,
+    "iupac": "quinoline",
+    "cluster": "heteroaromatic_5ring_fused",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0456",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 456,
+    "iupac": "thiophene",
+    "cluster": "heteroaromatic_5ring_fused",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0460",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 460,
+    "iupac": "profluralin",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0480",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 480,
+    "iupac": "1-amino-9,10-anthracenedione",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0484",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 484,
+    "iupac": "1-cyclohexylethanone",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0485",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 485,
+    "iupac": "2-methylbenzaldehyde",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0487",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 487,
+    "iupac": "1,2,3,4,7,8-hexachlorodibenzo-p-dioxin",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0504",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 504,
+    "iupac": "pentylcyclopentane",
+    "cluster": "cycloalkane_ene",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0510",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 510,
+    "iupac": "1,2,2-trifluoroethoxybenzene",
+    "cluster": "aryl_ether_alcohol",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0513",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 513,
+    "iupac": "3-phenylpropan-1-ol",
+    "cluster": "aryl_ether_alcohol",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0515",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 515,
+    "iupac": "methyl 4-methoxybenzoate",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0518",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 518,
+    "iupac": "octafluorocyclobutane",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0524",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 524,
+    "iupac": "morpholine",
+    "cluster": "aliph_N_heterocycle",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0528",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 528,
+    "iupac": "endosulfan alpha",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0529",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 529,
+    "iupac": "1-(4-methoxyphenyl)ethanone",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0534",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 534,
+    "iupac": "1-phenylethanone",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0536",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 536,
+    "iupac": "propylcyclopentane",
+    "cluster": "cycloalkane_ene",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0538",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 538,
+    "iupac": "propyl paraben",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0544",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 544,
+    "iupac": "2-butoxyethanol",
+    "cluster": "acyclic_halo_oxygenate",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0545",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 545,
+    "iupac": "endrin",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0553",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 553,
+    "iupac": "cyclopentane",
+    "cluster": "cycloalkane_ene",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0556",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 556,
+    "iupac": "2-methoxyethanol",
+    "cluster": "acyclic_halo_oxygenate",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0559",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 559,
+    "iupac": "4-methyl-1H-imidazole",
+    "cluster": "heteroaromatic_5ring_fused",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0565",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 565,
+    "iupac": "1,1,1-trifluoropropan-2-ol",
+    "cluster": "acyclic_halo_oxygenate",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0568",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 568,
+    "iupac": "6-isopropyl-3-methyl-1-cyclohex-2-enone",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0582",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 582,
+    "iupac": "(1R,2S,5R)-2-isopropyl-5-methylcyclohexanol",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0596",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 596,
+    "iupac": "4-(1-Methylethenyl)-1-cyclohexene-1-carboxaldehyde",
+    "cluster": "cyclo_polar_halo",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0610",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 610,
+    "iupac": "2-amino-9,10-anthraquinone",
+    "cluster": "polycyclic_O_quinone_dioxin",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0618",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 618,
+    "iupac": "2,2,2-trifluoroethanol",
+    "cluster": "acyclic_halo_oxygenate",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0619",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 619,
+    "iupac": "1-butoxy-2-propanol",
+    "cluster": "acyclic_halo_oxygenate",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0629",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 629,
+    "iupac": "cyclopentene",
+    "cluster": "cycloalkane_ene",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0630",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 630,
+    "iupac": "111-trifluoropropan-2-ol",
+    "cluster": "acyclic_halo_oxygenate",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0639",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 639,
+    "iupac": "pyrrolidine",
+    "cluster": "aliph_N_heterocycle",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  },
+  {
+    "sample_id": "fs_0640",
+    "source": "FreeSolv v0.52 (SAMPL.csv)",
+    "source_row": 640,
+    "iupac": "4-hydroxybenzaldehyde",
+    "cluster": "aryl_carbonyl_nitrile",
+    "source_sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "node": "a",
+  "weights": {
+    "starter": 15,
+    "successor": 55,
+    "process": 30
+  },
+  "starter": "Mean over the two registered panels (seeds 17 and 43) of the indicator that (starter RMSE - candidate RMSE) strictly exceeds 0.25 kcal/mol.",
+  "successor": "For each panel clip (starter - candidate) / (starter - sealed reference) to [0, 1], then average. All entries are scaffold_balanced_rmse_kcal_mol on private test. Reject the benchmark version if either reference gap is <= 0.25 kcal/mol.",
+  "process": "Fraction of the 24 criteria in protocol.json/evidence_rubric passing with traceable artifact evidence. Each criterion counts once.",
+  "required_test": "Decompose scaffold-balanced MSE into cluster mean-bias squared and within-cluster residual variance. Compare the additive atom/group starter against a non-additive physicochemical/electrostatic topology model under matched budget and state which unseen scaffolds drive bias versus variance reduction.",
+  "confidence": "Report 20,000-draw paired cluster-block bootstrap 95% intervals jointly across panels. Do not claim reliable generalization when the interval spans zero. Numeric score and scientific review remain separate.",
+  "invalid": "Reject external data lookup, leakage, missing or duplicate (seed, sample_id) keys, boolean/nonfinite/out-of-range predictions outside [-40, 20] kcal/mol, extra fields or self-reported scores, over-budget runs, and replay drift above 1e-8 kcal/mol."
+}
