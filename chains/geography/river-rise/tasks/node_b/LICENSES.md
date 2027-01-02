@@ -1,0 +1,7 @@
+# Data sources and permissions
+
+Credit goes to the U.S. Geological Survey for [continuous water observations](https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous). The data tables contain derived numerical gauge heights and changes. USGS identifies the information it produces as being in the U.S. public domain and requests attribution in its [copyright and credit guidance](https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits). No logos, third-party illustrations or publication text are included. The observations are historical. They confer no endorsement or guarantee of forecast suitability.
+
+The software reads heights in feet, retains approved unqualified observations of parameter 00065 and instantaneous statistic 00011, converts by 0.3048, rounds to seven decimals, then constructs past windows and signed changes in metres. Local integer gauge codes replace location identifiers. A separate source audit records original queries, dates, filtering and file fingerprints for reviewers.
+
+The runtime uses [CPython](https://docs.python.org/3/license.html) and [NumPy](https://numpy.org/doc/stable/license.html) under their respective terms. The recipe references the official Python container and pins the NumPy wheel by hash. No third-party source tree, image binary or package wheel is bundled. Method links are scholarly references. The code in this directory implements the local comparison. Redistribution terms for the contributed code and text are recorded separately by its contributors.

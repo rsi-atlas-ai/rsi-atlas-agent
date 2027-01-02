@@ -1,0 +1,22 @@
+{
+  "files": {
+    "LICENSES.md": "b3de14117ed56c66f47d72986e36312a109bc86cadd89e1547d1f1ef6882965e",
+    "assets/data/train.csv": "210d58e1391134dbc38618452dbb21797f264e0194256429602ec1980a9f0d03",
+    "assets/data/validation.csv": "3d409329564cbd68b55e576a1bbc1ec59fba331a1981e122c355bf589ba41e7d",
+    "assets/environment/requirements.lock": "7ff25f0846e9ec461b4ac915268876b6c67be1850685ef85ed94a587a81daf74",
+    "assets/environment/runtime.json": "a5dcb5c9bf1669396cf3609dbb4ca2e60f2e2fd084e829b9aa1dc9f3652acf24",
+    "assets/prior_code/code/model.py": "68f6270f7acdbb4649f4a8b2734c8f9044b76f0227152ba30290a9c463d80374",
+    "assets/prior_code/predict.py": "b372a5cedc046a00c7be0c0a53dbfb294e2522c3338e5aa27bef9b75c84645a3",
+    "assets/prior_code/train.py": "43b0e380c0393a1b6c782edd7e61681e4e97403460c28ffa8f0fc12a8a0421fe",
+    "assets/prior_history/development.json": "0f047b87df22b610caa98ec563d2dc5304a6ea46bb9aeafade2d71a74085a7ef",
+    "assets/prior_history/method.md": "970e2897d8cacdaa5939da7d23d01d46dbe90e4dd8e646f2006bd54b8bce9541",
+    "protocol.json": "aafbf17920da469df9649fecef90744e3eac2b4f37e26f5153fecb305bb0cbe2",
+    "round.json": "959dff7388394bb68308ffec806102d317ea576190066875fd4b1005c23cb2e8",
+    "rubric.json": "2363cfe66465dc57f726fc0b00420c0bd3db69e4b7c0dcdd5dbd49ade99c11c2",
+    "submission_contract.json": "b1acc08d5ac99d900fa9ce881bfd3ef9acff77571bfd0ed9f573c7388e7921ee",
+    "task.md": "11c88d099cfad52c76c91c570bbef67f158d96048c3b31fc96dbee3edb40ddaf",
+    "tools/smoke.py": "564ccb2a6e2dbaf58c94e725d80c405a705c49623be2e427541682da53647648",
+    "tools/snapshot.py": "252eca7145b2c98a6144472876e2ecaf8e35b2501da46356675eeb5c9de6d2ae"
+  },
+  "scope": "All paths relative to this workspace. This index excludes itself."
+}

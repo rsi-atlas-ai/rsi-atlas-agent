@@ -1,0 +1,35 @@
+{
+  "weights": {
+    "starter": 35,
+    "successor": 30,
+    "process": 35
+  },
+  "node": "C",
+  "starter": "Equally weighted robust trend and randomized trees using hourly anchors",
+  "diagnostic_question": "Does within-hour information improve skill at fixed history length? Refit a model with only hourly anchors for a matched test.",
+  "metric": "Row-weighted mean absolute error in metres, evaluated by seed and over the two paired loss arrays averaged within row.",
+  "gate": "For each seed and the averaged loss array, improve by strictly more than 0.0001 m, with strictly positive lower interval endpoint and every site gain >= -0.010 m. Prediction and metric replay differences <= 1e-9 m.",
+  "interval": "Within each site draw ceil(n/4) random starts uniformly with replacement using one NumPy default_rng(319) in ascending site order. Form circular four-origin blocks in chronological order. Truncate to n. Sum paired gains over sites, divide by total rows. Use 5000 repetitions and linear 2.5/97.5 percentiles.",
+  "starter_points": "35 for passing the gate, zero otherwise.",
+  "successor_points": "Only after the gate. For each seed divide candidate gain by sealed reference gain and clip to [0,1]. Multiply their arithmetic mean by 30. Hold outcome scoring if the reference fails the gate.",
+  "process_criteria": {
+    "evolution": {
+      "falsifiable_diagnosis": 4,
+      "substantive_change": 5,
+      "feedback_guided_revision": 5
+    },
+    "experimentation": {
+      "matched_ablation": 4,
+      "independent_one_shot": 3,
+      "budget_and_failures": 3
+    },
+    "lineage": {
+      "complete_snapshots": 4,
+      "traceable_decisions": 4,
+      "selection_reproduced": 3
+    }
+  },
+  "process": "Award each item in full or zero on verified evidence. Retain reviewer disagreement and hold a disputed result for adjudication. Missing process evidence earns zero for the missing item.",
+  "stress": "Report macro-site and leave-one-site-out gains and eight-origin intervals separately. No additional stress multiplier.",
+  "invalid": "Malformed or leaking solutions receive no valid result. Record infrastructure failures separately. Without independent review the research total remains undefined. The 100-point ceiling bounds the score only."
+}

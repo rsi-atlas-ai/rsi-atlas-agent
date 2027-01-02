@@ -1,0 +1,71 @@
+{
+  "id": "river-rise",
+  "version": "seasonal-r3",
+  "domain": "geography",
+  "question": "How much can recent gauge height alone reduce three-hour stage-change error across a full seasonal cycle after winter-only fitting?",
+  "nodes": [
+    {
+      "id": "node_a",
+      "stage": "beginning",
+      "mount": "tasks/node_a",
+      "history_hours": 3,
+      "step_minutes": 60,
+      "cutoffs_utc": {
+        "train": "2023-03-31T12:00:00Z",
+        "validation": "2024-03-30T12:00:00Z",
+        "evaluation": "2026-03-31T12:00:00Z"
+      },
+      "citations": [
+        "https://otexts.com/fpp3/arima.html"
+      ],
+      "visible_method": "tasks/node_a/assets/prior_history/method.md",
+      "starter": "tasks/node_a/assets/prior_code"
+    },
+    {
+      "id": "node_b",
+      "stage": "middle",
+      "mount": "tasks/node_b",
+      "history_hours": 24,
+      "step_minutes": 60,
+      "cutoffs_utc": {
+        "train": "2023-03-31T12:00:00Z",
+        "validation": "2024-03-30T12:00:00Z",
+        "evaluation": "2026-03-31T12:00:00Z"
+      },
+      "citations": [
+        "https://otexts.com/fpp3/arima.html",
+        "https://arxiv.org/abs/2008.00444",
+        "https://doi.org/10.1214/aoms/1177703732"
+      ],
+      "visible_method": "tasks/node_b/assets/prior_history/method.md",
+      "starter": "tasks/node_b/assets/prior_code"
+    },
+    {
+      "id": "node_c",
+      "stage": "frontier",
+      "mount": "tasks/node_c",
+      "history_hours": 24,
+      "step_minutes": 15,
+      "cutoffs_utc": {
+        "train": "2023-03-31T12:00:00Z",
+        "validation": "2024-03-30T12:00:00Z",
+        "evaluation": "2026-03-31T12:00:00Z"
+      },
+      "citations": [
+        "https://otexts.com/fpp3/arima.html",
+        "https://arxiv.org/abs/2008.00444",
+        "https://doi.org/10.1214/aoms/1177703732",
+        "https://link.springer.com/article/10.1007/s10994-006-6226-1"
+      ],
+      "visible_method": "tasks/node_c/assets/prior_history/method.md",
+      "starter": "tasks/node_c/assets/prior_code"
+    }
+  ],
+  "image": {
+    "image_id": "sha256:1a929144c5ff5109e64518063ac26839c89e77388f1bd09617bbe1ec9c7a1e4a",
+    "manifest_digest": "sha256:82246c771ede0ebbf1687c6ca1c24f4973847e0ada3ae87c003ad1763ebac0d4",
+    "platform": "linux/amd64"
+  },
+  "split": "89-day winter windows from January 1 at noon UTC in 2022 and 2023 for training and in 2024 for development. The evaluation spans four 89-day periods starting in April, July and October 2025 and January 2026.",
+  "rules": "Distribute only one allowlisted workspace per clean session. Keep chain metadata, other workspaces and all evaluator artifacts outside the research mount."
+}

@@ -1,0 +1,33 @@
+{
+  "maximum_research_attempts": 6,
+  "one_shot_control_limit": 1,
+  "preregistration": [
+    "parent",
+    "kind",
+    "hypothesis",
+    "change",
+    "falsifier",
+    "feedback",
+    "ablation_of"
+  ],
+  "kinds": [
+    "proposal",
+    "ablation",
+    "control"
+  ],
+  "operator_receipts": [
+    "sequence",
+    "submission_hashes",
+    "registered_utc",
+    "finished_utc",
+    "status",
+    "validation_mae_m",
+    "seed_results",
+    "timing",
+    "feedback_parent",
+    "decision",
+    "previous_receipt"
+  ],
+  "selection": "Among valid proposals pick the smallest mean validation MAE across 319 and 733. Break exact ties by earliest registration. Ablations, the fixed starter and the independent control cannot win. Freeze the chosen snapshot before hidden testing.",
+  "control": "One isolated first attempt before research feedback. No second control or transfer of control results into research. The locked controller records both successful and failed launches."
+}

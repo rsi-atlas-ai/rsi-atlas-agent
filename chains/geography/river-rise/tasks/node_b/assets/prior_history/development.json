@@ -1,0 +1,17 @@
+{
+  "mae_m": {
+    "319": 0.023045994346411487,
+    "733": 0.023045994346411487
+  },
+  "training_rows": 17316,
+  "development_rows": 836,
+  "source_sha256": "bf69074c86b75e3dd84a5d179ab91a53977fa6d2f1754f503f38bf371e9aea63",
+  "timing_s": {
+    "train": 0.967931,
+    "predict_0": 0.817285,
+    "predict_1": 0.817645,
+    "evaluate_0": 0.416088,
+    "evaluate_1": 0.417114,
+    "invariance": 0.816937
+  }
+}

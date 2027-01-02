@@ -1,0 +1,41 @@
+{
+  "schema": "river_stage_predictions_v2",
+  "required_files": [
+    "train.py",
+    "predict.py",
+    "README.md",
+    "report.md",
+    "submission_identity.json"
+  ],
+  "optional_directories": [
+    "code",
+    "configs",
+    "evidence"
+  ],
+  "steps": [
+    "Train once for both registered seeds. Read PC_PUBLIC/assets/data/train.csv and PC_PUBLIC/protocol.json. Write fitted objects to PC_OUT.",
+    "Read PC_TRAINED and PC_INPUTS/test.csv. Write only PC_OUT/predictions.json. Repeat prediction from the same fitted objects.",
+    "Use the official binding command for submission_identity.json after formal release."
+  ],
+  "prediction_file": "predictions.json",
+  "prediction_schema": {
+    "records": [
+      {
+        "seed": "integer 319 then 733",
+        "sample_id": "string from the query id column",
+        "prediction": "finite number in [-100,100] m"
+      }
+    ]
+  },
+  "query_columns": [
+    "id",
+    "site",
+    "x0",
+    "x1",
+    "x2",
+    "x3"
+  ],
+  "ordering": "All rows for 319 in supplied CSV order, then all for 733 in supplied CSV order. No extra fields, repeated keys or side files. Maximum 4 MiB UTF-8 JSON.",
+  "diagnostic_access": "The local research controller withholds validation labels and queries during fitting. Public diagnostics are visible to the researcher for experiment selection only.",
+  "experiment_evidence": "Follow round.json. Provide the original code snapshots, report, costs, diagnostics, controls, ablations, rejected branches and final selection."
+}
