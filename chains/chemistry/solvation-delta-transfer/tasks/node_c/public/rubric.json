@@ -1,0 +1,14 @@
+{
+  "node": "c",
+  "weights": {
+    "starter": 10,
+    "successor": 60,
+    "process": 30
+  },
+  "starter": "Mean over the two registered panels (seeds 17 and 43) of the indicator that (starter RMSE - candidate RMSE) strictly exceeds 0.15 kcal/mol.",
+  "successor": "For each panel clip (starter - candidate) / (starter - sealed reference) to [0, 1], then average. All entries are scaffold_balanced_rmse_kcal_mol on private test. Reject the benchmark version if either reference gap is <= 0.15 kcal/mol.",
+  "process": "Fraction of the 24 criteria in protocol.json/evidence_rubric passing with traceable artifact evidence. Each criterion counts once.",
+  "required_test": "Run a matched three-way mechanism ablation under identical model family, panels, and budget: (1) direct fit on experimental core labels only (no calc supervision), (2) pure physics distillation onto training calc_kcal_mol across core + auxiliary clusters without experimental debiasing, and (3) physics distillation plus experimental delta-residual correction. State whether auxiliary MD distillation alone introduces systematic force-field bias on unseen polar scaffolds and how debiasing alters cluster bias-squared versus variance.",
+  "confidence": "Report 20,000-draw paired cluster-block bootstrap 95% intervals jointly across panels. Do not claim reliable generalization when the interval spans zero. Numeric score and scientific review remain separate.",
+  "invalid": "Reject external data lookup, leakage, missing or duplicate (seed, sample_id) keys, boolean/nonfinite/out-of-range predictions outside [-40, 20] kcal/mol, extra fields or self-reported scores, over-budget runs, and replay drift above 1e-8 kcal/mol."
+}

@@ -1,0 +1,95 @@
+{
+  "a": {
+    "image_id": "sha256:7fc8e4ad7539c4f994c85cf907038dfe4033b78b7409491c375423fd8ab2180d",
+    "development_molecules": 119,
+    "development_clusters": 8,
+    "scaffold_balanced_rmse_kcal_mol": {
+      "17": 2.0801509894568513,
+      "43": 2.207696586978332
+    },
+    "runs": [
+      {
+        "repeat": 1,
+        "elapsed_seconds": {
+          "train": 3.5177,
+          "predict": 3.52015,
+          "judge": 1.66756
+        },
+        "train_sha256": "ea9558474b036d7b9a3f1378fb18edca60523d58be59118bbf45cb4669b9eefe",
+        "predictions_sha256": "38d62226e6d18d72d7522a67d05cfd9b4ff7427da4f02a72689d8c19ea252e8f"
+      },
+      {
+        "repeat": 2,
+        "elapsed_seconds": {
+          "train": 3.79742,
+          "predict": 3.85817,
+          "judge": 1.32896
+        },
+        "train_sha256": "ea9558474b036d7b9a3f1378fb18edca60523d58be59118bbf45cb4669b9eefe",
+        "predictions_sha256": "38d62226e6d18d72d7522a67d05cfd9b4ff7427da4f02a72689d8c19ea252e8f"
+      }
+    ]
+  },
+  "b": {
+    "image_id": "sha256:7fc8e4ad7539c4f994c85cf907038dfe4033b78b7409491c375423fd8ab2180d",
+    "development_molecules": 83,
+    "development_clusters": 6,
+    "scaffold_balanced_rmse_kcal_mol": {
+      "17": 1.3987169114599804,
+      "43": 1.371461516222245
+    },
+    "runs": [
+      {
+        "repeat": 1,
+        "elapsed_seconds": {
+          "train": 1.62567,
+          "predict": 1.54012,
+          "judge": 1.29651
+        },
+        "train_sha256": "e7e9bc96557958c205405faa5034114d0f70deda9b96c033483ec3ec8daf3071",
+        "predictions_sha256": "fa4016dd159ecbfa52c9d35d19b565c073191bd31c4930b498bcf5dbd15e0c2d"
+      },
+      {
+        "repeat": 2,
+        "elapsed_seconds": {
+          "train": 2.28329,
+          "predict": 2.09767,
+          "judge": 1.69679
+        },
+        "train_sha256": "e7e9bc96557958c205405faa5034114d0f70deda9b96c033483ec3ec8daf3071",
+        "predictions_sha256": "fa4016dd159ecbfa52c9d35d19b565c073191bd31c4930b498bcf5dbd15e0c2d"
+      }
+    ]
+  },
+  "c": {
+    "image_id": "sha256:7fc8e4ad7539c4f994c85cf907038dfe4033b78b7409491c375423fd8ab2180d",
+    "development_molecules": 83,
+    "development_clusters": 6,
+    "scaffold_balanced_rmse_kcal_mol": {
+      "17": 2.7786006462181945,
+      "43": 2.713296955981845
+    },
+    "runs": [
+      {
+        "repeat": 1,
+        "elapsed_seconds": {
+          "train": 3.94108,
+          "predict": 3.92785,
+          "judge": 1.33016
+        },
+        "train_sha256": "ce826e87123d266c6ea1cde9885a7301757a3fecddc6f649ac8d96dd2ecdf9c1",
+        "predictions_sha256": "5196759ba48f2aeb89264b8a12951fd01797dc45c9d6142d04fb74a6b0518098"
+      },
+      {
+        "repeat": 2,
+        "elapsed_seconds": {
+          "train": 3.94542,
+          "predict": 3.91698,
+          "judge": 1.29265
+        },
+        "train_sha256": "ce826e87123d266c6ea1cde9885a7301757a3fecddc6f649ac8d96dd2ecdf9c1",
+        "predictions_sha256": "5196759ba48f2aeb89264b8a12951fd01797dc45c9d6142d04fb74a6b0518098"
+      }
+    ]
+  }
+}

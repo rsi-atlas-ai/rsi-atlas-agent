@@ -1,0 +1,419 @@
+{
+  "samples": [
+    {
+      "sample_id": "fs_0018",
+      "smiles": "CCOc1ccccc1",
+      "calc_kcal_mol": -2.254
+    },
+    {
+      "sample_id": "fs_0025",
+      "smiles": "c1ccc(cc1)C#N",
+      "calc_kcal_mol": -3.238
+    },
+    {
+      "sample_id": "fs_0047",
+      "smiles": "c1ccc(c(c1)C=O)O",
+      "calc_kcal_mol": -8.809
+    },
+    {
+      "sample_id": "fs_0048",
+      "smiles": "C1CNC1",
+      "calc_kcal_mol": -3.861
+    },
+    {
+      "sample_id": "fs_0060",
+      "smiles": "c1ccc2c(c1)Oc3cc(c(cc3O2)Cl)Cl",
+      "calc_kcal_mol": -3.59
+    },
+    {
+      "sample_id": "fs_0064",
+      "smiles": "COC(=O)c1ccc(cc1)O",
+      "calc_kcal_mol": -9.785
+    },
+    {
+      "sample_id": "fs_0072",
+      "smiles": "c1ccc2c(c1)C(=O)c3cccc(c3C2=O)NCCO",
+      "calc_kcal_mol": -13.599
+    },
+    {
+      "sample_id": "fs_0075",
+      "smiles": "CN1CCNCC1",
+      "calc_kcal_mol": -8.173
+    },
+    {
+      "sample_id": "fs_0083",
+      "smiles": "c1ccc(cc1)CO",
+      "calc_kcal_mol": -5.133
+    },
+    {
+      "sample_id": "fs_0090",
+      "smiles": "c1cnc[nH]1",
+      "calc_kcal_mol": -7.972
+    },
+    {
+      "sample_id": "fs_0091",
+      "smiles": "c1cc2c(cc1Cl)Oc3cc(c(c(c3O2)Cl)Cl)Cl",
+      "calc_kcal_mol": -2.66
+    },
+    {
+      "sample_id": "fs_0097",
+      "smiles": "COC(CCl)(OC)OC",
+      "calc_kcal_mol": -3.638
+    },
+    {
+      "sample_id": "fs_0106",
+      "smiles": "[C@@H](C(F)(F)F)(OC(F)F)Cl",
+      "calc_kcal_mol": -1.156
+    },
+    {
+      "sample_id": "fs_0110",
+      "smiles": "COC(c1ccccc1)(OC)OC",
+      "calc_kcal_mol": -5.559
+    },
+    {
+      "sample_id": "fs_0111",
+      "smiles": "CCOC(=O)c1ccccc1",
+      "calc_kcal_mol": -4.597
+    },
+    {
+      "sample_id": "fs_0118",
+      "smiles": "CN1CCOCC1",
+      "calc_kcal_mol": -5.774
+    },
+    {
+      "sample_id": "fs_0119",
+      "smiles": "c1cc(cc(c1)O)C#N",
+      "calc_kcal_mol": -7.739
+    },
+    {
+      "sample_id": "fs_0126",
+      "smiles": "C1CCNCC1",
+      "calc_kcal_mol": -3.873
+    },
+    {
+      "sample_id": "fs_0152",
+      "smiles": "Cn1ccnc1",
+      "calc_kcal_mol": -6.282
+    },
+    {
+      "sample_id": "fs_0157",
+      "smiles": "c1ccc2c(c1)Oc3ccc(cc3O2)Cl",
+      "calc_kcal_mol": -4.054
+    },
+    {
+      "sample_id": "fs_0162",
+      "smiles": "CN1CCN(CC1)C",
+      "calc_kcal_mol": -7.874
+    },
+    {
+      "sample_id": "fs_0170",
+      "smiles": "c1cc2c(cc1Cl)Oc3c(c(c(c(c3Cl)Cl)Cl)Cl)O2",
+      "calc_kcal_mol": -2.31
+    },
+    {
+      "sample_id": "fs_0173",
+      "smiles": "c1ccc(cc1)C=O",
+      "calc_kcal_mol": -5.058
+    },
+    {
+      "sample_id": "fs_0176",
+      "smiles": "Cc1ccc(cc1)C(=O)C",
+      "calc_kcal_mol": -4.91
+    },
+    {
+      "sample_id": "fs_0184",
+      "smiles": "c12c(c(c(c(c1Cl)Cl)Cl)Cl)Oc3c(c(c(c(c3Cl)Cl)Cl)Cl)O2",
+      "calc_kcal_mol": -1.147
+    },
+    {
+      "sample_id": "fs_0193",
+      "smiles": "c1ccc2c(c1)Oc3c(cc(c(c3O2)Cl)Cl)Cl",
+      "calc_kcal_mol": -3.16
+    },
+    {
+      "sample_id": "fs_0199",
+      "smiles": "CCCCOC(=O)c1ccc(cc1)O",
+      "calc_kcal_mol": -8.771
+    },
+    {
+      "sample_id": "fs_0211",
+      "smiles": "CCCOCCO",
+      "calc_kcal_mol": -3.94
+    },
+    {
+      "sample_id": "fs_0212",
+      "smiles": "c1ccc(cc1)OC=O",
+      "calc_kcal_mol": -5.442
+    },
+    {
+      "sample_id": "fs_0215",
+      "smiles": "COC(C(F)(F)F)(OC)OC",
+      "calc_kcal_mol": -2.319
+    },
+    {
+      "sample_id": "fs_0233",
+      "smiles": "c1cc2c(cc1Cl)Oc3ccc(cc3O2)Cl",
+      "calc_kcal_mol": -3.321
+    },
+    {
+      "sample_id": "fs_0239",
+      "smiles": "c1cc(cc(c1)O)C=O",
+      "calc_kcal_mol": -9.369
+    },
+    {
+      "sample_id": "fs_0247",
+      "smiles": "c1ccc2c(c1)C(=O)c3c(ccc(c3C2=O)O)N",
+      "calc_kcal_mol": -10.984
+    },
+    {
+      "sample_id": "fs_0248",
+      "smiles": "c1ccc2c(c1)C(=O)c3c(ccc(c3C2=O)N)N",
+      "calc_kcal_mol": -15.252
+    },
+    {
+      "sample_id": "fs_0267",
+      "smiles": "Cc1c[nH]c2c1cccc2",
+      "calc_kcal_mol": -8.161
+    },
+    {
+      "sample_id": "fs_0276",
+      "smiles": "c1ccc2c(c1)Oc3c(c(c(c(c3Cl)Cl)Cl)Cl)O2",
+      "calc_kcal_mol": -2.775
+    },
+    {
+      "sample_id": "fs_0277",
+      "smiles": "COc1c(c(c(c(c1Cl)C=O)Cl)OC)O",
+      "calc_kcal_mol": -9.846
+    },
+    {
+      "sample_id": "fs_0290",
+      "smiles": "Cc1cccs1",
+      "calc_kcal_mol": -0.3
+    },
+    {
+      "sample_id": "fs_0298",
+      "smiles": "CCOC(=O)c1ccc(cc1)O",
+      "calc_kcal_mol": -9.535
+    },
+    {
+      "sample_id": "fs_0307",
+      "smiles": "COC(C(Cl)Cl)(F)F",
+      "calc_kcal_mol": -0.685
+    },
+    {
+      "sample_id": "fs_0313",
+      "smiles": "Cn1cccc1",
+      "calc_kcal_mol": -2.374
+    },
+    {
+      "sample_id": "fs_0324",
+      "smiles": "c1cc(ccc1C#N)O",
+      "calc_kcal_mol": -8.39
+    },
+    {
+      "sample_id": "fs_0332",
+      "smiles": "COc1ccccc1OC",
+      "calc_kcal_mol": -4.055
+    },
+    {
+      "sample_id": "fs_0336",
+      "smiles": "COc1ccccc1",
+      "calc_kcal_mol": -2.318
+    },
+    {
+      "sample_id": "fs_0351",
+      "smiles": "C(CCl)OCCCl",
+      "calc_kcal_mol": -2.248
+    },
+    {
+      "sample_id": "fs_0359",
+      "smiles": "CN1CCCCC1",
+      "calc_kcal_mol": -3.467
+    },
+    {
+      "sample_id": "fs_0366",
+      "smiles": "c1ccc2c(c1)Oc3ccccc3O2",
+      "calc_kcal_mol": -4.9
+    },
+    {
+      "sample_id": "fs_0384",
+      "smiles": "c1ccc2c(c1)Oc3cccc(c3O2)Cl",
+      "calc_kcal_mol": -4.473
+    },
+    {
+      "sample_id": "fs_0388",
+      "smiles": "COc1cc(c(c(c1O)OC)Cl)C=O",
+      "calc_kcal_mol": -8.292
+    },
+    {
+      "sample_id": "fs_0390",
+      "smiles": "c1ccc(cc1)Cn2ccnc2",
+      "calc_kcal_mol": -7.997
+    },
+    {
+      "sample_id": "fs_0394",
+      "smiles": "c1cc[nH]c1",
+      "calc_kcal_mol": -4.014
+    },
+    {
+      "sample_id": "fs_0419",
+      "smiles": "COC(=O)c1ccccc1",
+      "calc_kcal_mol": -4.921
+    },
+    {
+      "sample_id": "fs_0420",
+      "smiles": "Cc1ccc(cc1)C=O",
+      "calc_kcal_mol": -5.014
+    },
+    {
+      "sample_id": "fs_0422",
+      "smiles": "C1CNCCN1",
+      "calc_kcal_mol": -8.481
+    },
+    {
+      "sample_id": "fs_0424",
+      "smiles": "CCOCCO",
+      "calc_kcal_mol": -4.407
+    },
+    {
+      "sample_id": "fs_0432",
+      "smiles": "c1c2c(cc(c1Cl)Cl)Oc3cc(c(cc3O2)Cl)Cl",
+      "calc_kcal_mol": -2.54
+    },
+    {
+      "sample_id": "fs_0433",
+      "smiles": "c1cc(c(c(c1)Cl)C#N)Cl",
+      "calc_kcal_mol": -3.32
+    },
+    {
+      "sample_id": "fs_0436",
+      "smiles": "CCOC(OCC)Oc1ccccc1",
+      "calc_kcal_mol": -5.203
+    },
+    {
+      "sample_id": "fs_0441",
+      "smiles": "c1ccc(cc1)CCO",
+      "calc_kcal_mol": -5.28
+    },
+    {
+      "sample_id": "fs_0453",
+      "smiles": "c1ccc2c(c1)cccn2",
+      "calc_kcal_mol": -4.989
+    },
+    {
+      "sample_id": "fs_0456",
+      "smiles": "c1ccsc1",
+      "calc_kcal_mol": -0.359
+    },
+    {
+      "sample_id": "fs_0480",
+      "smiles": "c1ccc2c(c1)C(=O)c3cccc(c3C2=O)N",
+      "calc_kcal_mol": -12.214
+    },
+    {
+      "sample_id": "fs_0485",
+      "smiles": "Cc1ccccc1C=O",
+      "calc_kcal_mol": -4.554
+    },
+    {
+      "sample_id": "fs_0487",
+      "smiles": "c1c2c(cc(c1Cl)Cl)Oc3c(c(c(c(c3Cl)Cl)Cl)Cl)O2",
+      "calc_kcal_mol": -1.878
+    },
+    {
+      "sample_id": "fs_0510",
+      "smiles": "c1ccc(cc1)O[C@@H](C(F)F)F",
+      "calc_kcal_mol": -3.043
+    },
+    {
+      "sample_id": "fs_0513",
+      "smiles": "c1ccc(cc1)CCCO",
+      "calc_kcal_mol": -5.771
+    },
+    {
+      "sample_id": "fs_0515",
+      "smiles": "COc1ccc(cc1)C(=O)OC",
+      "calc_kcal_mol": -6.462
+    },
+    {
+      "sample_id": "fs_0524",
+      "smiles": "C1COCCN1",
+      "calc_kcal_mol": -6.116
+    },
+    {
+      "sample_id": "fs_0528",
+      "smiles": "C1[C@@H]2[C@H](COS(=O)O1)[C@@]3(C(=C([C@]2(C3(Cl)Cl)Cl)Cl)Cl)Cl",
+      "calc_kcal_mol": -9.785
+    },
+    {
+      "sample_id": "fs_0529",
+      "smiles": "CC(=O)c1ccc(cc1)OC",
+      "calc_kcal_mol": -6.575
+    },
+    {
+      "sample_id": "fs_0534",
+      "smiles": "CC(=O)c1ccccc1",
+      "calc_kcal_mol": -5.078
+    },
+    {
+      "sample_id": "fs_0538",
+      "smiles": "CCCOC(=O)c1ccc(cc1)O",
+      "calc_kcal_mol": -8.945
+    },
+    {
+      "sample_id": "fs_0544",
+      "smiles": "CCCCOCCO",
+      "calc_kcal_mol": -3.85
+    },
+    {
+      "sample_id": "fs_0545",
+      "smiles": "C1[C@@H]2[C@H]3[C@@H]([C@H]1[C@H]4[C@@H]2O4)[C@@]5(C(=C([C@]3(C5(Cl)Cl)Cl)Cl)Cl)Cl",
+      "calc_kcal_mol": -5.179
+    },
+    {
+      "sample_id": "fs_0556",
+      "smiles": "COCCO",
+      "calc_kcal_mol": -4.686
+    },
+    {
+      "sample_id": "fs_0559",
+      "smiles": "Cc1c[nH]cn1",
+      "calc_kcal_mol": -8.205
+    },
+    {
+      "sample_id": "fs_0565",
+      "smiles": "C[C@@H](C(F)(F)F)O",
+      "calc_kcal_mol": -3.518
+    },
+    {
+      "sample_id": "fs_0610",
+      "smiles": "c1ccc2c(c1)C(=O)c3ccc(cc3C2=O)N",
+      "calc_kcal_mol": -13.895
+    },
+    {
+      "sample_id": "fs_0618",
+      "smiles": "C(C(F)(F)F)O",
+      "calc_kcal_mol": -3.809
+    },
+    {
+      "sample_id": "fs_0619",
+      "smiles": "CCCCOC[C@H](C)O",
+      "calc_kcal_mol": -3.891
+    },
+    {
+      "sample_id": "fs_0630",
+      "smiles": "C[C@H](C(F)(F)F)O",
+      "calc_kcal_mol": -3.486
+    },
+    {
+      "sample_id": "fs_0639",
+      "smiles": "C1CCNC1",
+      "calc_kcal_mol": -4.278
+    },
+    {
+      "sample_id": "fs_0640",
+      "smiles": "c1cc(ccc1C=O)O",
+      "calc_kcal_mol": -10.05
+    }
+  ]
+}

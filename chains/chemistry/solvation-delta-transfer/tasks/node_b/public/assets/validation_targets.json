@@ -1,0 +1,336 @@
+{
+  "labels": {
+    "fs_0018": {
+      "cluster": "aryl_ether_alcohol",
+      "expt_kcal_mol": -2.22
+    },
+    "fs_0025": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -4.1
+    },
+    "fs_0047": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -4.68
+    },
+    "fs_0048": {
+      "cluster": "aliph_N_heterocycle",
+      "expt_kcal_mol": -5.56
+    },
+    "fs_0060": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -3.56
+    },
+    "fs_0064": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -9.51
+    },
+    "fs_0072": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -14.21
+    },
+    "fs_0075": {
+      "cluster": "aliph_N_heterocycle",
+      "expt_kcal_mol": -7.77
+    },
+    "fs_0083": {
+      "cluster": "aryl_ether_alcohol",
+      "expt_kcal_mol": -6.62
+    },
+    "fs_0090": {
+      "cluster": "heteroaromatic_5ring_fused",
+      "expt_kcal_mol": -9.63
+    },
+    "fs_0091": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -3.84
+    },
+    "fs_0097": {
+      "cluster": "acyclic_halo_oxygenate",
+      "expt_kcal_mol": -4.59
+    },
+    "fs_0106": {
+      "cluster": "acyclic_halo_oxygenate",
+      "expt_kcal_mol": 0.1
+    },
+    "fs_0110": {
+      "cluster": "aryl_ether_alcohol",
+      "expt_kcal_mol": -4.04
+    },
+    "fs_0111": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -3.64
+    },
+    "fs_0118": {
+      "cluster": "aliph_N_heterocycle",
+      "expt_kcal_mol": -6.32
+    },
+    "fs_0119": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -9.65
+    },
+    "fs_0126": {
+      "cluster": "aliph_N_heterocycle",
+      "expt_kcal_mol": -5.11
+    },
+    "fs_0152": {
+      "cluster": "heteroaromatic_5ring_fused",
+      "expt_kcal_mol": -8.41
+    },
+    "fs_0157": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -3.1
+    },
+    "fs_0162": {
+      "cluster": "aliph_N_heterocycle",
+      "expt_kcal_mol": -7.58
+    },
+    "fs_0170": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -4.15
+    },
+    "fs_0173": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -4.02
+    },
+    "fs_0176": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -4.7
+    },
+    "fs_0184": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -4.53
+    },
+    "fs_0193": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -4.05
+    },
+    "fs_0199": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -8.72
+    },
+    "fs_0211": {
+      "cluster": "acyclic_halo_oxygenate",
+      "expt_kcal_mol": -6.4
+    },
+    "fs_0212": {
+      "cluster": "aryl_ether_alcohol",
+      "expt_kcal_mol": -3.82
+    },
+    "fs_0215": {
+      "cluster": "acyclic_halo_oxygenate",
+      "expt_kcal_mol": -0.8
+    },
+    "fs_0233": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -3.67
+    },
+    "fs_0239": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -9.52
+    },
+    "fs_0247": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -9.53
+    },
+    "fs_0248": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -11.85
+    },
+    "fs_0267": {
+      "cluster": "heteroaromatic_5ring_fused",
+      "expt_kcal_mol": -5.88
+    },
+    "fs_0276": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -3.81
+    },
+    "fs_0277": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -8.68
+    },
+    "fs_0290": {
+      "cluster": "heteroaromatic_5ring_fused",
+      "expt_kcal_mol": -1.38
+    },
+    "fs_0298": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -9.2
+    },
+    "fs_0307": {
+      "cluster": "acyclic_halo_oxygenate",
+      "expt_kcal_mol": -1.12
+    },
+    "fs_0313": {
+      "cluster": "heteroaromatic_5ring_fused",
+      "expt_kcal_mol": -2.89
+    },
+    "fs_0324": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -10.17
+    },
+    "fs_0332": {
+      "cluster": "aryl_ether_alcohol",
+      "expt_kcal_mol": -5.33
+    },
+    "fs_0336": {
+      "cluster": "aryl_ether_alcohol",
+      "expt_kcal_mol": -2.45
+    },
+    "fs_0351": {
+      "cluster": "acyclic_halo_oxygenate",
+      "expt_kcal_mol": -4.23
+    },
+    "fs_0359": {
+      "cluster": "aliph_N_heterocycle",
+      "expt_kcal_mol": -3.88
+    },
+    "fs_0366": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -3.15
+    },
+    "fs_0384": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -3.52
+    },
+    "fs_0388": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -7.78
+    },
+    "fs_0390": {
+      "cluster": "heteroaromatic_5ring_fused",
+      "expt_kcal_mol": -7.63
+    },
+    "fs_0394": {
+      "cluster": "heteroaromatic_5ring_fused",
+      "expt_kcal_mol": -4.78
+    },
+    "fs_0419": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -3.92
+    },
+    "fs_0420": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -4.27
+    },
+    "fs_0422": {
+      "cluster": "aliph_N_heterocycle",
+      "expt_kcal_mol": -7.4
+    },
+    "fs_0424": {
+      "cluster": "acyclic_halo_oxygenate",
+      "expt_kcal_mol": -6.69
+    },
+    "fs_0432": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -3.37
+    },
+    "fs_0433": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -4.71
+    },
+    "fs_0436": {
+      "cluster": "aryl_ether_alcohol",
+      "expt_kcal_mol": -5.23
+    },
+    "fs_0441": {
+      "cluster": "aryl_ether_alcohol",
+      "expt_kcal_mol": -6.79
+    },
+    "fs_0453": {
+      "cluster": "heteroaromatic_5ring_fused",
+      "expt_kcal_mol": -5.72
+    },
+    "fs_0456": {
+      "cluster": "heteroaromatic_5ring_fused",
+      "expt_kcal_mol": -1.4
+    },
+    "fs_0480": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -9.44
+    },
+    "fs_0485": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -3.93
+    },
+    "fs_0487": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -3.71
+    },
+    "fs_0510": {
+      "cluster": "aryl_ether_alcohol",
+      "expt_kcal_mol": -1.29
+    },
+    "fs_0513": {
+      "cluster": "aryl_ether_alcohol",
+      "expt_kcal_mol": -6.92
+    },
+    "fs_0515": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -5.33
+    },
+    "fs_0524": {
+      "cluster": "aliph_N_heterocycle",
+      "expt_kcal_mol": -7.17
+    },
+    "fs_0528": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -4.23
+    },
+    "fs_0529": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -4.4
+    },
+    "fs_0534": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -4.58
+    },
+    "fs_0538": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -9.37
+    },
+    "fs_0544": {
+      "cluster": "acyclic_halo_oxygenate",
+      "expt_kcal_mol": -6.25
+    },
+    "fs_0545": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -4.82
+    },
+    "fs_0556": {
+      "cluster": "acyclic_halo_oxygenate",
+      "expt_kcal_mol": -6.619999999999999
+    },
+    "fs_0559": {
+      "cluster": "heteroaromatic_5ring_fused",
+      "expt_kcal_mol": -10.27
+    },
+    "fs_0565": {
+      "cluster": "acyclic_halo_oxygenate",
+      "expt_kcal_mol": -4.16
+    },
+    "fs_0610": {
+      "cluster": "polycyclic_O_quinone_dioxin",
+      "expt_kcal_mol": -11.53
+    },
+    "fs_0618": {
+      "cluster": "acyclic_halo_oxygenate",
+      "expt_kcal_mol": -4.31
+    },
+    "fs_0619": {
+      "cluster": "acyclic_halo_oxygenate",
+      "expt_kcal_mol": -5.73
+    },
+    "fs_0630": {
+      "cluster": "acyclic_halo_oxygenate",
+      "expt_kcal_mol": -4.2
+    },
+    "fs_0639": {
+      "cluster": "aliph_N_heterocycle",
+      "expt_kcal_mol": -5.48
+    },
+    "fs_0640": {
+      "cluster": "aryl_carbonyl_nitrile",
+      "expt_kcal_mol": -8.83
+    }
+  }
+}

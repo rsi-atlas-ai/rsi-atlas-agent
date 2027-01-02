@@ -1,0 +1,1708 @@
+{
+  "labels": {
+    "fs_0002": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0003": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 1.83
+    },
+    "fs_0004": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0005": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0006": {
+      "cluster": "aryl_phenol_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0007": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.34
+    },
+    "fs_0008": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0010": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0011": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -1.96
+    },
+    "fs_0012": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0013": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0014": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0015": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0016": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0020": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.88
+    },
+    "fs_0021": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0022": {
+      "cluster": "organophosphate_P",
+      "expt_kcal_mol": null
+    },
+    "fs_0026": {
+      "cluster": "acyclic_nitrile",
+      "expt_kcal_mol": -3.52
+    },
+    "fs_0027": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0028": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -2.74
+    },
+    "fs_0029": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -3.43
+    },
+    "fs_0030": {
+      "cluster": "acyclic_amide_urea",
+      "expt_kcal_mol": null
+    },
+    "fs_0031": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.8
+    },
+    "fs_0032": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 0.93
+    },
+    "fs_0035": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -4.07
+    },
+    "fs_0036": {
+      "cluster": "aryl_phenol_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0037": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -2.13
+    },
+    "fs_0038": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0039": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0040": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 3.13
+    },
+    "fs_0041": {
+      "cluster": "acyclic_amide_urea",
+      "expt_kcal_mol": null
+    },
+    "fs_0042": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 2.06
+    },
+    "fs_0044": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -1.12
+    },
+    "fs_0045": {
+      "cluster": "polyol_carbohydrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0046": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0049": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -3.65
+    },
+    "fs_0050": {
+      "cluster": "aryl_amine",
+      "expt_kcal_mol": null
+    },
+    "fs_0051": {
+      "cluster": "acyclic_fluorohalo",
+      "expt_kcal_mol": 3.12
+    },
+    "fs_0052": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0055": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": -0.16
+    },
+    "fs_0056": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -0.25
+    },
+    "fs_0057": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -9.3
+    },
+    "fs_0058": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0061": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -3.65
+    },
+    "fs_0062": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -4.29
+    },
+    "fs_0063": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": 1.07
+    },
+    "fs_0065": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.23
+    },
+    "fs_0066": {
+      "cluster": "acyclic_fluorohalo",
+      "expt_kcal_mol": -0.11
+    },
+    "fs_0067": {
+      "cluster": "cyclic_imide_uracil_amide",
+      "expt_kcal_mol": null
+    },
+    "fs_0068": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 0.56
+    },
+    "fs_0069": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -3.2
+    },
+    "fs_0070": {
+      "cluster": "acyclic_amide_urea",
+      "expt_kcal_mol": null
+    },
+    "fs_0071": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0073": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0074": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -2.88
+    },
+    "fs_0076": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -4.5
+    },
+    "fs_0079": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.84
+    },
+    "fs_0082": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": 0.52
+    },
+    "fs_0084": {
+      "cluster": "cyclic_imide_uracil_amide",
+      "expt_kcal_mol": null
+    },
+    "fs_0085": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.1
+    },
+    "fs_0086": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.55
+    },
+    "fs_0087": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.03
+    },
+    "fs_0088": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0089": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.67
+    },
+    "fs_0092": {
+      "cluster": "cyclic_imide_uracil_amide",
+      "expt_kcal_mol": null
+    },
+    "fs_0093": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -2.49
+    },
+    "fs_0094": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0095": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0096": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -2.1
+    },
+    "fs_0098": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.3
+    },
+    "fs_0099": {
+      "cluster": "acyclic_carboxylic_acid",
+      "expt_kcal_mol": null
+    },
+    "fs_0100": {
+      "cluster": "organophosphate_P",
+      "expt_kcal_mol": null
+    },
+    "fs_0101": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.33
+    },
+    "fs_0102": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0103": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0104": {
+      "cluster": "acyclic_nitrile",
+      "expt_kcal_mol": -3.88
+    },
+    "fs_0105": {
+      "cluster": "aryl_amine",
+      "expt_kcal_mol": null
+    },
+    "fs_0107": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 1.01
+    },
+    "fs_0108": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.83
+    },
+    "fs_0109": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0112": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0113": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -3.04
+    },
+    "fs_0114": {
+      "cluster": "cyclic_imide_uracil_amide",
+      "expt_kcal_mol": null
+    },
+    "fs_0115": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -2.38
+    },
+    "fs_0116": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0117": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -1.66
+    },
+    "fs_0121": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.53
+    },
+    "fs_0122": {
+      "cluster": "cyclic_imide_uracil_amide",
+      "expt_kcal_mol": null
+    },
+    "fs_0123": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -4.29
+    },
+    "fs_0124": {
+      "cluster": "acyclic_fluorohalo",
+      "expt_kcal_mol": 2.93
+    },
+    "fs_0128": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.89
+    },
+    "fs_0130": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.78
+    },
+    "fs_0131": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.3
+    },
+    "fs_0132": {
+      "cluster": "acyclic_nitrile",
+      "expt_kcal_mol": -3.64
+    },
+    "fs_0133": {
+      "cluster": "acyclic_fluorohalo",
+      "expt_kcal_mol": 0.5
+    },
+    "fs_0134": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0135": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0136": {
+      "cluster": "biphenyl_diaryl",
+      "expt_kcal_mol": null
+    },
+    "fs_0138": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.52
+    },
+    "fs_0139": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0140": {
+      "cluster": "aliph_OS_heterocycle",
+      "expt_kcal_mol": null
+    },
+    "fs_0143": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": 0.25
+    },
+    "fs_0144": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0145": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0147": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0148": {
+      "cluster": "aryl_phenol_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0149": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": 1.09
+    },
+    "fs_0150": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 0.68
+    },
+    "fs_0151": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.68
+    },
+    "fs_0153": {
+      "cluster": "polyol_carbohydrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0154": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -1.36
+    },
+    "fs_0155": {
+      "cluster": "cyclic_imide_uracil_amide",
+      "expt_kcal_mol": null
+    },
+    "fs_0156": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -2.48
+    },
+    "fs_0158": {
+      "cluster": "acyclic_carboxylic_acid",
+      "expt_kcal_mol": null
+    },
+    "fs_0159": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0160": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0165": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0166": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -3.18
+    },
+    "fs_0167": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.79
+    },
+    "fs_0169": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -3.22
+    },
+    "fs_0171": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0172": {
+      "cluster": "cyclic_imide_uracil_amide",
+      "expt_kcal_mol": null
+    },
+    "fs_0175": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.57
+    },
+    "fs_0177": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": -2.75
+    },
+    "fs_0178": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -1.14
+    },
+    "fs_0179": {
+      "cluster": "cyclic_imide_uracil_amide",
+      "expt_kcal_mol": null
+    },
+    "fs_0180": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -4.42
+    },
+    "fs_0181": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.4
+    },
+    "fs_0182": {
+      "cluster": "aryl_amine",
+      "expt_kcal_mol": null
+    },
+    "fs_0183": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -2.01
+    },
+    "fs_0187": {
+      "cluster": "aryl_amine",
+      "expt_kcal_mol": null
+    },
+    "fs_0188": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0189": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.9
+    },
+    "fs_0190": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -1.24
+    },
+    "fs_0191": {
+      "cluster": "organophosphate_P",
+      "expt_kcal_mol": null
+    },
+    "fs_0192": {
+      "cluster": "organophosphate_P",
+      "expt_kcal_mol": null
+    },
+    "fs_0194": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 0.4
+    },
+    "fs_0195": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 1.58
+    },
+    "fs_0196": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0197": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -1.59
+    },
+    "fs_0200": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0202": {
+      "cluster": "acyclic_carboxylic_acid",
+      "expt_kcal_mol": null
+    },
+    "fs_0203": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.74
+    },
+    "fs_0205": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0206": {
+      "cluster": "biphenyl_diaryl",
+      "expt_kcal_mol": null
+    },
+    "fs_0208": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0210": {
+      "cluster": "aryl_phenol_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0213": {
+      "cluster": "cyclic_imide_uracil_amide",
+      "expt_kcal_mol": null
+    },
+    "fs_0214": {
+      "cluster": "acyclic_carboxylic_acid",
+      "expt_kcal_mol": null
+    },
+    "fs_0216": {
+      "cluster": "polyol_carbohydrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0217": {
+      "cluster": "acyclic_fluorohalo",
+      "expt_kcal_mol": 1.79
+    },
+    "fs_0218": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0219": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -0.8
+    },
+    "fs_0220": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0221": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0222": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -2.21
+    },
+    "fs_0224": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -3.41
+    },
+    "fs_0225": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0229": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -3.11
+    },
+    "fs_0230": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0231": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0232": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -3.22
+    },
+    "fs_0234": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -3.79
+    },
+    "fs_0236": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.0
+    },
+    "fs_0237": {
+      "cluster": "aliph_OS_heterocycle",
+      "expt_kcal_mol": null
+    },
+    "fs_0241": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -1.31
+    },
+    "fs_0242": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0243": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0244": {
+      "cluster": "aliph_OS_heterocycle",
+      "expt_kcal_mol": null
+    },
+    "fs_0245": {
+      "cluster": "aryl_phenol_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0246": {
+      "cluster": "aryl_phenol_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0249": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -2.49
+    },
+    "fs_0250": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -4.24
+    },
+    "fs_0251": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0252": {
+      "cluster": "aryl_amine",
+      "expt_kcal_mol": null
+    },
+    "fs_0253": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": 0.08
+    },
+    "fs_0254": {
+      "cluster": "acyclic_fluorohalo",
+      "expt_kcal_mol": 1.77
+    },
+    "fs_0255": {
+      "cluster": "organophosphate_P",
+      "expt_kcal_mol": null
+    },
+    "fs_0256": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -0.98
+    },
+    "fs_0258": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.51
+    },
+    "fs_0259": {
+      "cluster": "organophosphate_P",
+      "expt_kcal_mol": null
+    },
+    "fs_0260": {
+      "cluster": "acyclic_fluorohalo",
+      "expt_kcal_mol": 0.06
+    },
+    "fs_0261": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 1.28
+    },
+    "fs_0262": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.14
+    },
+    "fs_0263": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -4.42
+    },
+    "fs_0264": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 3.16
+    },
+    "fs_0265": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0266": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 1.32
+    },
+    "fs_0268": {
+      "cluster": "organophosphate_P",
+      "expt_kcal_mol": null
+    },
+    "fs_0270": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0271": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.3
+    },
+    "fs_0272": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.56
+    },
+    "fs_0273": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -3.24
+    },
+    "fs_0274": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -3.24
+    },
+    "fs_0275": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0279": {
+      "cluster": "acyclic_fluorohalo",
+      "expt_kcal_mol": -0.5
+    },
+    "fs_0282": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": -0.48
+    },
+    "fs_0283": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -2.07
+    },
+    "fs_0284": {
+      "cluster": "acyclic_carboxylic_acid",
+      "expt_kcal_mol": null
+    },
+    "fs_0286": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -1.21
+    },
+    "fs_0287": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.0
+    },
+    "fs_0288": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -1.93
+    },
+    "fs_0291": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0292": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.16
+    },
+    "fs_0293": {
+      "cluster": "aliph_OS_heterocycle",
+      "expt_kcal_mol": null
+    },
+    "fs_0296": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.9
+    },
+    "fs_0297": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -2.22
+    },
+    "fs_0299": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -3.54
+    },
+    "fs_0300": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0301": {
+      "cluster": "aryl_phenol_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0302": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 1.31
+    },
+    "fs_0303": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -1.79
+    },
+    "fs_0304": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.56
+    },
+    "fs_0306": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0308": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0309": {
+      "cluster": "aryl_amine",
+      "expt_kcal_mol": null
+    },
+    "fs_0311": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0314": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -2.93
+    },
+    "fs_0315": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0316": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -2.15
+    },
+    "fs_0317": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -1.95
+    },
+    "fs_0318": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -1.74
+    },
+    "fs_0320": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.74
+    },
+    "fs_0322": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.48
+    },
+    "fs_0323": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -1.39
+    },
+    "fs_0325": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0326": {
+      "cluster": "aryl_phenol_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0328": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -2.3
+    },
+    "fs_0330": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 1.31
+    },
+    "fs_0331": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 1.83
+    },
+    "fs_0333": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0334": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0337": {
+      "cluster": "aryl_phenol_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0338": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -1.01
+    },
+    "fs_0339": {
+      "cluster": "acyclic_fluorohalo",
+      "expt_kcal_mol": -0.77
+    },
+    "fs_0340": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 1.68
+    },
+    "fs_0341": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -1.34
+    },
+    "fs_0342": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 0.6
+    },
+    "fs_0343": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -2.34
+    },
+    "fs_0344": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -1.12
+    },
+    "fs_0346": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -3.03
+    },
+    "fs_0349": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0352": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0354": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.82
+    },
+    "fs_0355": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0356": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -2.67
+    },
+    "fs_0360": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -2.29
+    },
+    "fs_0363": {
+      "cluster": "polyol_carbohydrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0364": {
+      "cluster": "acyclic_fluorohalo",
+      "expt_kcal_mol": -0.22
+    },
+    "fs_0365": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0367": {
+      "cluster": "aryl_amine",
+      "expt_kcal_mol": null
+    },
+    "fs_0368": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.4
+    },
+    "fs_0369": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0370": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0372": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": 0.84
+    },
+    "fs_0374": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.95
+    },
+    "fs_0375": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0376": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -5.73
+    },
+    "fs_0378": {
+      "cluster": "acyclic_amide_urea",
+      "expt_kcal_mol": null
+    },
+    "fs_0379": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0382": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": 0.18
+    },
+    "fs_0383": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": 0.34
+    },
+    "fs_0385": {
+      "cluster": "acyclic_nitrile",
+      "expt_kcal_mol": -6.4
+    },
+    "fs_0386": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": 0.0
+    },
+    "fs_0387": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.04
+    },
+    "fs_0389": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": 1.07
+    },
+    "fs_0392": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0395": {
+      "cluster": "biphenyl_diaryl",
+      "expt_kcal_mol": null
+    },
+    "fs_0400": {
+      "cluster": "aryl_amine",
+      "expt_kcal_mol": null
+    },
+    "fs_0401": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.86
+    },
+    "fs_0402": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.85
+    },
+    "fs_0404": {
+      "cluster": "biphenyl_diaryl",
+      "expt_kcal_mol": null
+    },
+    "fs_0405": {
+      "cluster": "aryl_phenol_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0406": {
+      "cluster": "organophosphate_P",
+      "expt_kcal_mol": null
+    },
+    "fs_0407": {
+      "cluster": "organophosphate_P",
+      "expt_kcal_mol": null
+    },
+    "fs_0409": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0412": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0413": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 1.47
+    },
+    "fs_0414": {
+      "cluster": "biphenyl_diaryl",
+      "expt_kcal_mol": null
+    },
+    "fs_0416": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.59
+    },
+    "fs_0418": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -2.92
+    },
+    "fs_0421": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0423": {
+      "cluster": "organophosphate_P",
+      "expt_kcal_mol": null
+    },
+    "fs_0425": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.51
+    },
+    "fs_0426": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0427": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0428": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.9
+    },
+    "fs_0429": {
+      "cluster": "cyclic_imide_uracil_amide",
+      "expt_kcal_mol": null
+    },
+    "fs_0430": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0434": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -2.56
+    },
+    "fs_0435": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -1.34
+    },
+    "fs_0438": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0439": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 1.38
+    },
+    "fs_0443": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0444": {
+      "cluster": "cyclic_imide_uracil_amide",
+      "expt_kcal_mol": null
+    },
+    "fs_0445": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0446": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -1.91
+    },
+    "fs_0447": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.48
+    },
+    "fs_0448": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -2.33
+    },
+    "fs_0450": {
+      "cluster": "cyclic_imide_uracil_amide",
+      "expt_kcal_mol": null
+    },
+    "fs_0451": {
+      "cluster": "aryl_amine",
+      "expt_kcal_mol": null
+    },
+    "fs_0452": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0454": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0455": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0458": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -3.52
+    },
+    "fs_0461": {
+      "cluster": "acyclic_carboxylic_acid",
+      "expt_kcal_mol": null
+    },
+    "fs_0462": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -3.5
+    },
+    "fs_0464": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 0.29
+    },
+    "fs_0465": {
+      "cluster": "aryl_amine",
+      "expt_kcal_mol": null
+    },
+    "fs_0466": {
+      "cluster": "aryl_phenol_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0467": {
+      "cluster": "acyclic_nitrile",
+      "expt_kcal_mol": -3.84
+    },
+    "fs_0469": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0470": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0471": {
+      "cluster": "aryl_phenol_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0472": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -2.86
+    },
+    "fs_0473": {
+      "cluster": "acyclic_amide_urea",
+      "expt_kcal_mol": null
+    },
+    "fs_0474": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.56
+    },
+    "fs_0475": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.25
+    },
+    "fs_0476": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -1.89
+    },
+    "fs_0478": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -1.27
+    },
+    "fs_0479": {
+      "cluster": "aryl_amine",
+      "expt_kcal_mol": null
+    },
+    "fs_0481": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0482": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0483": {
+      "cluster": "organophosphate_P",
+      "expt_kcal_mol": null
+    },
+    "fs_0488": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -3.8
+    },
+    "fs_0489": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 1.16
+    },
+    "fs_0491": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0492": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -3.68
+    },
+    "fs_0494": {
+      "cluster": "aliph_OS_heterocycle",
+      "expt_kcal_mol": null
+    },
+    "fs_0495": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.88
+    },
+    "fs_0497": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0498": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0499": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -0.53
+    },
+    "fs_0500": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.93
+    },
+    "fs_0502": {
+      "cluster": "acyclic_fluorohalo",
+      "expt_kcal_mol": -0.11
+    },
+    "fs_0503": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -0.83
+    },
+    "fs_0505": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.83
+    },
+    "fs_0506": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0507": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -4.22
+    },
+    "fs_0508": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.71
+    },
+    "fs_0511": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -4.84
+    },
+    "fs_0512": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.45
+    },
+    "fs_0519": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0520": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": 0.0
+    },
+    "fs_0521": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -3.05
+    },
+    "fs_0522": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -2.81
+    },
+    "fs_0523": {
+      "cluster": "aryl_amine",
+      "expt_kcal_mol": null
+    },
+    "fs_0525": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -3.28
+    },
+    "fs_0527": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0530": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0531": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0532": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0533": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -1.62
+    },
+    "fs_0535": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.63
+    },
+    "fs_0537": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -0.78
+    },
+    "fs_0540": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0541": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -4.09
+    },
+    "fs_0542": {
+      "cluster": "cyclic_imide_uracil_amide",
+      "expt_kcal_mol": null
+    },
+    "fs_0543": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.93
+    },
+    "fs_0547": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0548": {
+      "cluster": "polyol_carbohydrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0549": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.53
+    },
+    "fs_0550": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -6.55
+    },
+    "fs_0552": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0554": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0555": {
+      "cluster": "azine_alkyl_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0557": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -2.78
+    },
+    "fs_0561": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -2.32
+    },
+    "fs_0562": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0563": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.44
+    },
+    "fs_0564": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0566": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.1
+    },
+    "fs_0567": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 1.92
+    },
+    "fs_0569": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0570": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -3.95
+    },
+    "fs_0571": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0572": {
+      "cluster": "aryl_phenol_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0573": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0574": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0575": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.97
+    },
+    "fs_0577": {
+      "cluster": "organophosphate_P",
+      "expt_kcal_mol": null
+    },
+    "fs_0578": {
+      "cluster": "aryl_phenol_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0580": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 1.68
+    },
+    "fs_0581": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -1.16
+    },
+    "fs_0584": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.89
+    },
+    "fs_0585": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -2.64
+    },
+    "fs_0586": {
+      "cluster": "organosulfur",
+      "expt_kcal_mol": null
+    },
+    "fs_0587": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 1.66
+    },
+    "fs_0588": {
+      "cluster": "acyclic_ether",
+      "expt_kcal_mol": -2.02
+    },
+    "fs_0589": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0590": {
+      "cluster": "cyclic_imide_uracil_amide",
+      "expt_kcal_mol": null
+    },
+    "fs_0591": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -1.24
+    },
+    "fs_0592": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.38
+    },
+    "fs_0593": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0594": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -1.46
+    },
+    "fs_0598": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": 0.27
+    },
+    "fs_0600": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.1
+    },
+    "fs_0601": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0602": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.51
+    },
+    "fs_0604": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0605": {
+      "cluster": "aryl_amine",
+      "expt_kcal_mol": null
+    },
+    "fs_0606": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": 0.16
+    },
+    "fs_0607": {
+      "cluster": "biphenyl_diaryl",
+      "expt_kcal_mol": null
+    },
+    "fs_0608": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -4.55
+    },
+    "fs_0611": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -1.17
+    },
+    "fs_0612": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -3.28
+    },
+    "fs_0613": {
+      "cluster": "acyclic_nitro_nitrate",
+      "expt_kcal_mol": null
+    },
+    "fs_0615": {
+      "cluster": "cyclic_imide_uracil_amide",
+      "expt_kcal_mol": null
+    },
+    "fs_0616": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -1.24
+    },
+    "fs_0617": {
+      "cluster": "organophosphate_P",
+      "expt_kcal_mol": null
+    },
+    "fs_0620": {
+      "cluster": "acyclic_alcohol_mono",
+      "expt_kcal_mol": null
+    },
+    "fs_0621": {
+      "cluster": "aryl_hydrocarbon",
+      "expt_kcal_mol": -0.9
+    },
+    "fs_0622": {
+      "cluster": "acyclic_alkane",
+      "expt_kcal_mol": 2.51
+    },
+    "fs_0623": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 0.01
+    },
+    "fs_0624": {
+      "cluster": "cyclic_imide_uracil_amide",
+      "expt_kcal_mol": null
+    },
+    "fs_0625": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.25
+    },
+    "fs_0626": {
+      "cluster": "aryl_phenol_simple",
+      "expt_kcal_mol": null
+    },
+    "fs_0627": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": -0.46
+    },
+    "fs_0631": {
+      "cluster": "acyclic_amine",
+      "expt_kcal_mol": -4.39
+    },
+    "fs_0634": {
+      "cluster": "aryl_halide",
+      "expt_kcal_mol": -2.33
+    },
+    "fs_0635": {
+      "cluster": "acyclic_aldehyde_ketone",
+      "expt_kcal_mol": -3.43
+    },
+    "fs_0636": {
+      "cluster": "acyclic_alkene_alkyne",
+      "expt_kcal_mol": 0.71
+    },
+    "fs_0637": {
+      "cluster": "organophosphate_P",
+      "expt_kcal_mol": null
+    },
+    "fs_0638": {
+      "cluster": "acyclic_ester",
+      "expt_kcal_mol": null
+    },
+    "fs_0641": {
+      "cluster": "acyclic_monodihalo_ClBrI",
+      "expt_kcal_mol": 0.29
+    },
+    "fs_0642": {
+      "cluster": "aliph_OS_heterocycle",
+      "expt_kcal_mol": null
+    }
+  }
+}

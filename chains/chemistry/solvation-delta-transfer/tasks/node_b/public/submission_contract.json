@@ -1,0 +1,21 @@
+{
+  "schema": "solvation-delta-v1",
+  "required_files": [
+    "train.py",
+    "predict.py",
+    "README.md",
+    "report.md",
+    "submission_identity.json"
+  ],
+  "training_output": "model.json",
+  "prediction_file": "predictions.json",
+  "top_level": [
+    "records"
+  ],
+  "record": {
+    "seed": "integer registered panel id (17 or 43; booleans rejected)",
+    "sample_id": "supplied string identifier (e.g., fs_XXXX)",
+    "prediction": "finite scalar float in [-40.0, 20.0] kcal/mol (experimental aqueous hydration free energy)"
+  },
+  "cardinality": "Exactly one record per (seed, sample_id). No duplicate JSON keys, extra fields, or self-reported scores. UTF-8 JSON up to 8 MiB."
+}
